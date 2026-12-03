@@ -88,8 +88,8 @@ Also read from worksheet code `S100000` at the same line and column. CMS files W
 | `total_beds` | 1400 | 200 | nmrc | int | Total beds including swing beds and special-care units (ICU, CCU, NICU, etc.). |
 | `total_beds_grand` | 2700 | 200 | nmrc | int | Grand total beds including subprovider, SNF, nursing facility, and hospice beds. |
 | `total_discharges` | 100 | 1500 | nmrc | int | Total inpatient discharges for adults, pediatrics, and specialty units. |
-| `total_bed_days_available` | 100 | 300 | nmrc | int | Total bed-days available during the reporting period. |
-| `inpatient_bed_days_utilized` | 100 | 800 | nmrc | int | Total inpatient bed-days utilized during the reporting period. |
+| `total_bed_days_available` | 100 | 300 | nmrc | int | Bed-days available for adults and pediatrics (S-3 Part I line 1). Excludes intensive care, nursery and subprovider beds, so it is not the hospital total (line 14). |
+| `inpatient_bed_days_utilized` | 100 | 800 | nmrc | int | Inpatient days for adults and pediatrics, all payers (S-3 Part I line 1 column 8). Excludes intensive care, nursery and subprovider days, so it is not the hospital total (line 14). |
 | `beds_adult_and_pediatric` | 100 | 200 | nmrc | int | Adult and pediatric beds (Worksheet S-3 Part I line 1). |
 | `icu_beds` | 800–899 (sum) | 200 | nmrc | int | Total intensive-care-unit beds, summed across all ICU subcategory lines. |
 | `ccu_beds` | 900–999 (sum) | 200 | nmrc | int | Total coronary-care-unit beds, summed across all CCU subcategory lines. |
