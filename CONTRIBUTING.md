@@ -67,6 +67,30 @@ A few conventions worth knowing before you edit:
   to the filing line it came from and avoid asserting that anyone misreported. Please keep
   that register; it's what makes the project safe to publish.
 
+### Adding HCRIS variables
+
+New entries in `packages/hcris/src/hcris/dictionaries/2552-10.yaml` are welcome, one
+worksheet per PR. The rules, as settled in
+[#6](https://github.com/cbetz/trove/issues/6):
+
+- **Names.** snake_case, named for what the figure is and not where it sits on the form.
+  When a line covers only part of the hospital, the name says so
+  (`beds_adult_and_pediatric`, not `beds`).
+- **Existing names stay.** The published bundles and the skill use them. If a name turns
+  out to be misleading, fix the description and add a correctly named variable alongside.
+- **A golden value.** Each new variable gets a test that pins a value read off a real
+  report.
+- **Checked against CMS's file.** If CMS's Hospital Provider Cost Report file has a column
+  for the same cell, add the pair to `PUF_COLUMNS` in `hcris/puf.py` and run
+  `uv run python scripts/validate_hcris_against_puf.py 2023`. It must report no
+  differences.
+- **No CMS files in the repo.** Download and cache them under `data/raw/`, and skip the
+  test when they are absent, the way `test_puf_integration.py` does.
+- **S-10 Part II stays separate.** It is welcome as its own variables, never combined
+  with Part I.
+- **Regenerate the skill reference.** Run `uv run python scripts/build_skill_references.py`
+  and commit `skills/hcris-analyst/references/dictionary.md` with the YAML change.
+
 ## Security
 
 Nothing here handles credentials or personal data — every input is a public government
