@@ -3,6 +3,36 @@
 Release and milestone history for [trove](https://github.com/cbetz/trove). Milestone dates
 are approximate to the month; see `git log` for exact commits.
 
+## Unreleased
+
+An independent check on the HCRIS dictionary, contributed by Brian Thompson
+([#7](https://github.com/cbetz/trove/pull/7), first step of
+[#6](https://github.com/cbetz/trove/issues/6)). No published figure changed.
+
+**Checked against CMS's own file.** CMS publishes a one-row-per-report Hospital Provider Cost
+Report file built from the same extract, with a data dictionary naming the cell behind each
+column. The new `hcris.puf` module and `scripts/validate_hcris_against_puf.py` compare
+`pivot_wide` output with it for the 21 of 52 dictionary variables that read the same cells.
+Reports are joined on `rpt_rec_num`, numbers must match exactly, and text must match after
+trimming.
+
+**Result for FY2023.** On the files CMS published 2026-10-05, 5,146 reports are in both files
+and all 21 variables agree on every one of them. Another 963 reports are in each file alone:
+CMS's file holds earlier versions of reports the HCRIS ZIP has since reprocessed under new
+record numbers. Those are counted and never compared. `total_patient_revenue` reads G-2
+line 28 column 3 where CMS reads G-3 line 1, and the two agree on all 4,913 reports that
+have a value.
+
+**Two descriptions corrected.** `total_bed_days_available` and `inpatient_bed_days_utilized`
+read S-3 Part I line 1, which covers adults and pediatrics only, not the hospital total
+(line 14). Their descriptions now say so. The names and values are unchanged, and
+`skills/hcris-analyst/references/dictionary.md` is regenerated from the YAML.
+
+**Running it.** `uv run python scripts/validate_hcris_against_puf.py 2023` downloads and
+caches both files under `data/raw/` and exits non-zero if any compared value differs. No CMS
+file is committed, and the real-data test skips when either file is absent, so CI does not
+run it.
+
 ## 1.3.0 — 2026-11-28
 
 2026 approvals, and every document link re-read from FDA. Nothing in the hospital data changed.
