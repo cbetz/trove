@@ -85,7 +85,9 @@ variables:
     wksht_cd: S300001
     line_num: 100
     clmn_num: 300
-    description: Total bed-days available during the reporting period.
+    description: >-
+      Bed-days available for adults and pediatrics (S-3 Part I line 1). Excludes
+      intensive care, nursery and subprovider beds, so it is not the hospital total (line 14).
 
   - name: inpatient_bed_days_utilized
     source: nmrc
@@ -93,7 +95,10 @@ variables:
     wksht_cd: S300001
     line_num: 100
     clmn_num: 800
-    description: Total inpatient bed-days utilized during the reporting period.
+    description: >-
+      Inpatient days for adults and pediatrics, all payers (S-3 Part I line 1 column 8).
+      Excludes intensive care, nursery and subprovider days, so it is not the hospital
+      total (line 14).
 
   # --- Revenue and expense (Worksheet G-3) ---
 

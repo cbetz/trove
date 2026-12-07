@@ -36,6 +36,16 @@ CMS groups cost reports into fiscal-year files by the date the reporting period 
 
 CMS's numeric file stores no zero values, so a missing dollar value means the cell was blank or zero, not a reported $0. `s10_filed` is true when the report has any Worksheet S-10 cell; false means the hospital filed no S-10 at all. Keep missing values missing downstream.
 
+## Checking against CMS's own summary file
+
+CMS publishes a one-row-per-report [Hospital Provider Cost Report](https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report) file built from the same extract, with a data dictionary that names the cell behind each column. `hcris.puf` compares the dictionary variables that read those same cells (21 of them, listed in `PUF_COLUMNS`) with CMS's values:
+
+```bash
+uv run python scripts/validate_hcris_against_puf.py 2023
+```
+
+Reports are joined on `rpt_rec_num`. CMS's file can hold an earlier version of a report that the ZIP has since reprocessed under a new record number, so the script prints the reports found in only one file separately and compares only the ones in both. On the files CMS published 2026-10-05, FY2023 has 5,146 reports in both and 963 in each file alone, and all 21 variables agree on every shared report. Variables with no column in CMS's file are not covered by this check.
+
 ## Dictionary
 
 52 variables in `hcris/dictionaries/2552-10.yaml`. Variable codes (worksheet, line, column) come from CMS Provider Reimbursement Manual Chapter 40 — public domain. Names and descriptions are trove's authorship. Add more by appending entries to the YAML.
