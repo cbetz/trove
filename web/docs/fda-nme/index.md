@@ -45,7 +45,7 @@ The specific pathways used for a given approval are documented in the medical re
 
 ## How to find an approval's documents
 
-FDA's front door for CDER products is the **Drugs@FDA** database at [accessdata.fda.gov/scripts/cder/daf/](https://www.accessdata.fda.gov/scripts/cder/daf/). Each approval has an application-overview page that lists every document FDA released — original approval plus any post-approval supplements. The application-overview URL has the form `?event=overview.process&ApplNo=XXXXXX`. For CBER cell and gene therapies, each product has its own page under `fda.gov/vaccines-blood-biologics/` that links to the package insert, approval letter, clinical review memo, and Summary Basis for Regulatory Action. The trove FDA index gives you the right URL for each of 331 novel drug approvals from 2021–2026 (295 CDER + 36 CBER) so you don't have to guess at it.
+FDA's front door for CDER products is the **Drugs@FDA** database at [accessdata.fda.gov/scripts/cder/daf/](https://www.accessdata.fda.gov/scripts/cder/daf/). Each approval has an application-overview page that lists every document FDA released — original approval plus any post-approval supplements. The application-overview URL has the form `?event=overview.process&ApplNo=XXXXXX`. For CBER cell and gene therapies, each product has its own page under `fda.gov/vaccines-blood-biologics/` that links to the package insert, approval letter, clinical review memo, and Summary Basis for Regulatory Action. The trove FDA index gives you the right URL for each of 332 novel drug approvals from 2021–2026 (296 CDER + 36 CBER) so you don't have to guess at it.
 
 ## What's not on FDA's approval-package page
 
@@ -56,7 +56,7 @@ FDA's front door for CDER products is the **Drugs@FDA** database at [accessdata.
 
 ## How to use FDA approval-package data
 
-- **Use trove's FDA novel drug approvals index** — search any of 331 approvals from 2021–2026 (295 CDER NMEs and novel BLAs + 36 CBER cell/gene therapies) and click straight through to the approval package: [/drugs/](https://troveproject.com/drugs/). Each drug has its own permalink, e.g. [/drugs/lenmeldy/](https://troveproject.com/drugs/lenmeldy/), [/drugs/leqembi/](https://troveproject.com/drugs/leqembi/), [/drugs/casgevy/](https://troveproject.com/drugs/casgevy/).
+- **Use trove's FDA novel drug approvals index** — search any of 332 approvals from 2021–2026 (296 CDER NMEs and novel BLAs + 36 CBER cell/gene therapies) and click straight through to the approval package: [/drugs/](https://troveproject.com/drugs/). Each drug has its own permalink, e.g. [/drugs/lenmeldy/](https://troveproject.com/drugs/lenmeldy/), [/drugs/leqembi/](https://troveproject.com/drugs/leqembi/), [/drugs/casgevy/](https://troveproject.com/drugs/casgevy/).
 - **Install the [fda-analyst Claude Code skill](https://troveproject.com/skills/fda-analyst/)** to ask natural-language questions like *"What was the basis for Lenmeldy's approval?"* or *"What adverse events did the FDA flag in the Elahere medical review?"* The skill fetches and reads the relevant PDF at query time.
 - **Browse Drugs@FDA directly** at [accessdata.fda.gov](https://www.accessdata.fda.gov/scripts/cder/daf/) if you want to dig through everything yourself.
 - **Read the source.** The index, the scraper and the skill are at [github.com/cbetz/trove](https://github.com/cbetz/trove), MIT-licensed. Approval dates are the date of original approval; the index covers original approvals dated 2021 through 2026.

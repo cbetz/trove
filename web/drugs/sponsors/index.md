@@ -1,6 +1,6 @@
 # FDA novel drug approvals by sponsor (1985–2026)
 
-Across the 331 novel drug approvals from 2021 through 2026, FDA recorded 257 distinct sponsor names as written on each application. Below are sponsors with two or more recent approvals (linking to every drug page), followed by the top 50 applicants across FDA's 1985–2025 CDER compilation (1,387 approvals).
+Across the 332 novel drug approvals from 2021 through 2026, FDA recorded 258 distinct sponsor names as written on each application. Below are sponsors with two or more recent approvals (linking to every drug page), followed by the top 50 applicants across FDA's 1985–2025 CDER compilation (1,387 approvals).
 
 ## Sponsors with 2+ novel approvals (2021–2026)
 
@@ -19,7 +19,6 @@ Across the 331 novel drug approvals from 2021 through 2026, FDA recorded 257 dis
 | Gilead Sciences INC | 3 | [Hepcludex](https://troveproject.com/drugs/hepcludex/index.md) (2026), [Livdelzi](https://troveproject.com/drugs/livdelzi/index.md) (2024), [Sunlenca](https://troveproject.com/drugs/sunlenca/index.md) (2022) |
 | Ipsen | 3 | [Iqirvo](https://troveproject.com/drugs/iqirvo/index.md) (2024), [Sohonos](https://troveproject.com/drugs/sohonos/index.md) (2023), [Bylvay](https://troveproject.com/drugs/bylvay/index.md) (2021) |
 | Msd | 3 | [Lipfendra](https://troveproject.com/drugs/lipfendra/index.md) (2026), [Idvynso](https://troveproject.com/drugs/idvynso/index.md) (2026), [Verquvo](https://troveproject.com/drugs/verquvo/index.md) (2021) |
-| Regeneron Pharmaceuticals | 3 | [Livsayis](https://troveproject.com/drugs/livsayis/index.md) (2026), [Veopoz](https://troveproject.com/drugs/veopoz/index.md) (2023), [Evkeeza](https://troveproject.com/drugs/evkeeza/index.md) (2021) |
 | Ucb INC | 3 | [Zilbrysq](https://troveproject.com/drugs/zilbrysq/index.md) (2023), [Bimzelx](https://troveproject.com/drugs/bimzelx/index.md) (2023), [Rystiggo](https://troveproject.com/drugs/rystiggo/index.md) (2023) |
 | Abbvie | 2 | [Juvmo](https://troveproject.com/drugs/juvmo/index.md) (2026), [Qulipta](https://troveproject.com/drugs/qulipta/index.md) (2021) |
 | Amgen INC | 2 | [Imdelltra](https://troveproject.com/drugs/imdelltra/index.md) (2024), [Lumakras](https://troveproject.com/drugs/lumakras/index.md) (2021) |
@@ -31,6 +30,7 @@ Across the 331 novel drug approvals from 2021 through 2026, FDA recorded 257 dis
 | Boehringer Ingelheim Pharmaceuticals, Inc. | 2 | [Jascayd](https://troveproject.com/drugs/jascayd/index.md) (2025), [Hernexeos](https://troveproject.com/drugs/hernexeos/index.md) (2025) |
 | Bristol Myers Squibb | 2 | [Zenbexus](https://troveproject.com/drugs/zenbexus/index.md) (2026), [Opdualag](https://troveproject.com/drugs/opdualag/index.md) (2022) |
 | Chiesi Farmaceutici SPA | 2 | [Elfabrio](https://troveproject.com/drugs/elfabrio/index.md) (2023), [Lamzede](https://troveproject.com/drugs/lamzede/index.md) (2023) |
+| Emd Serono INC | 2 | [Pimjetmi](https://troveproject.com/drugs/pimjetmi/index.md) (2026), [Tepmetko](https://troveproject.com/drugs/tepmetko/index.md) (2021) |
 | Genzyme CORP | 2 | [Xenpozyme](https://troveproject.com/drugs/xenpozyme/index.md) (2022), [Nexviazyme](https://troveproject.com/drugs/nexviazyme/index.md) (2021) |
 | Genzyme Corporation | 2 | [Wayrilz](https://troveproject.com/drugs/wayrilz/index.md) (2025), [Qfitlia](https://troveproject.com/drugs/qfitlia/index.md) (2025) |
 | Idorsia | 2 | [Tryvio](https://troveproject.com/drugs/tryvio/index.md) (2024), [Quviviq](https://troveproject.com/drugs/quviviq/index.md) (2022) |
@@ -43,6 +43,7 @@ Across the 331 novel drug approvals from 2021 through 2026, FDA recorded 257 dis
 | Novo Nordisk INC | 2 | [Awiqli](https://troveproject.com/drugs/awiqli/index.md) (2026), [Alhemo](https://troveproject.com/drugs/alhemo/index.md) (2024) |
 | Nuvalent | 2 | [Nelkarmi](https://troveproject.com/drugs/nelkarmi/index.md) (2026), [Jideytro](https://troveproject.com/drugs/jideytro/index.md) (2026) |
 | Pfizer INC | 2 | [Hympavzi](https://troveproject.com/drugs/hympavzi/index.md) (2024), [Elrexfio](https://troveproject.com/drugs/elrexfio/index.md) (2023) |
+| Regeneron Pharmaceuticals | 2 | [Veopoz](https://troveproject.com/drugs/veopoz/index.md) (2023), [Evkeeza](https://troveproject.com/drugs/evkeeza/index.md) (2021) |
 | Rigel Pharms | 2 | [Veppanu](https://troveproject.com/drugs/veppanu/index.md) (2026), [Rezlidhia](https://troveproject.com/drugs/rezlidhia/index.md) (2022) |
 | Sentynl Theraps INC | 2 | [Zycubo](https://troveproject.com/drugs/zycubo/index.md) (2026), [Nulibry](https://troveproject.com/drugs/nulibry/index.md) (2021) |
 | Ultragenyx Pharmaceutical Inc | 2 | [Fayuvi](https://troveproject.com/drugs/fayuvi/index.md) (2026), [Genglycos](https://troveproject.com/drugs/genglycos/index.md) (2026) |

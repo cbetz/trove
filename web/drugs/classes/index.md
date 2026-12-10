@@ -1,6 +1,6 @@
 # FDA novel drug approvals by pharmacologic class (2021–2026)
 
-openFDA labeling data assigns an established pharmacologic class (EPC) to 116 of the 331 novel drug approvals in trove's 2021–2026 index, spanning 94 classes. A drug can belong to more than one class.
+openFDA labeling data assigns an established pharmacologic class (EPC) to 116 of the 332 novel drug approvals in trove's 2021–2026 index, spanning 94 classes. A drug can belong to more than one class.
 
 | Pharmacologic class (EPC) | Drugs | Approved drugs |
 |---|---:|---|

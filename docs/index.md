@@ -30,7 +30,7 @@ The plain-language explainers for each dataset live on the site rather than here
   [`artifacts/community_benefit_gap_2022.csv`](../artifacts/community_benefit_gap_2022.csv)
 - **Method, funnel and caveats** —
   [`artifacts/community_benefit_gap_2022_summary.md`](../artifacts/community_benefit_gap_2022_summary.md)
-- **FDA novel drug approvals** — 331 approvals, 2021–2026 (295 CDER + 36 CBER):
+- **FDA novel drug approvals** — 332 approvals, 2021–2026 (296 CDER + 36 CBER):
   [`artifacts/fda_approvals_nme_recent.csv`](../artifacts/fda_approvals_nme_recent.csv)
 - **Parquet files over HTTPS**, queryable directly from DuckDB — see the
   [README](../README.md).

@@ -6,7 +6,7 @@ Updated November 27, 2026.
 
 **An FDA approval package is the set of documents FDA releases after it approves a drug: the approval letter, the approved label, and FDA's own reviews of the application.** FDA posts them on Drugs@FDA for products approved by its Center for Drug Evaluation and Research (CDER). The reviews are the most detailed public record of why a drug was approved.
 
-For any of the 331 novel approvals in trove's index, the drug page links each document directly. Example: [Filsuvez](https://troveproject.com/drugs/filsuvez/) has its label, approval letter, review documents and Drug Trials Snapshot one click away.
+For any of the 332 novel approvals in trove's index, the drug page links each document directly. Example: [Filsuvez](https://troveproject.com/drugs/filsuvez/) has its label, approval letter, review documents and Drug Trials Snapshot one click away.
 
 ## What is in an approval package
 
@@ -47,7 +47,7 @@ letter   .../drugsatfda_docs/appletter/2023/215064Orig1s000ltr.pdf
 reviews  .../drugsatfda_docs/nda/2023/215064Orig1s000TOC.html
 ```
 
-Reviews are posted some time after approval, so a recent approval can have a letter and label but no review link yet. Of the 295 CDER approvals from 2021–2026 in trove's index, 237 have an approval letter posted and 236 have review documents, as FDA's records stood when trove read them in November 2026. Twelve of the 14 without review documents were approved in 2026.
+Reviews are posted some time after approval, so a recent approval can have a letter and label but no review link yet. Of the 296 CDER approvals from 2021–2026 in trove's index, 237 have an approval letter posted and 236 have review documents, as FDA's records stood when trove read them in November 2026. Twelve of the 14 without review documents were approved in 2026.
 
 ## Approval packages for cell and gene therapies (CBER)
 

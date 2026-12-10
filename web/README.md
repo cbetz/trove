@@ -15,7 +15,7 @@ and this way there's nothing to build and nothing to break.
 | `index.html` | Homepage — leads with the hospital side-by-side, then the dataset areas |
 | `notes/` | Write-ups from the published tables. `notes/index.html` is the hub |
 | `hospitals/` | IRS Schedule H line 7a and CMS S-10 line 23 side by side: lookup over 2,099 matched systems, 51 generated state pages, and 493 generated per-hospital pages |
-| `drugs/` | FDA novel approvals: search page plus 331 generated per-drug pages, 42 year lists, statistics, compilation, CBER cell & gene therapies, classes, and sponsors |
+| `drugs/` | FDA novel approvals: search page plus 332 generated per-drug pages, 42 year lists, statistics, compilation, CBER cell & gene therapies, classes, and sponsors |
 | `docs/` | Plain-language explainers — HCRIS, 990 Schedule H, FDA NMEs |
 | `skills/` | Install pages for the two Claude Code skills |
 | `data/` | Published JSON/CSV/Parquet files the pages and skills read over HTTPS |

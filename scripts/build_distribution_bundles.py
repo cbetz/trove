@@ -47,7 +47,7 @@ PARQUET_CONFIGS: list[tuple[str, str, str]] = [
     (
         "fda_approvals_nme_recent",
         "fda_approvals_nme_recent.parquet",
-        "331 FDA novel drug approvals (2021-2026: 295 CDER + 36 CBER cell/gene therapies) with document links",
+        "332 FDA novel drug approvals (2021-2026: 296 CDER + 36 CBER cell/gene therapies) with document links",
     ),
     (
         "fda_nme_compilation",
@@ -101,7 +101,7 @@ Mirror of the open-source Parquet tables published by **[trove](https://trovepro
 
 Public-domain U.S. healthcare data that is widely cited but difficult to work with raw:
 1. **Nonprofit hospital charity care (TY2022):** IRS Form 990 Schedule H (Part I, line 7a) set side by side with CMS Medicare Cost Report Worksheet S-10 (line 23) across **2,099 matched hospital systems**, with the filing components (IRS columns c/d/e, S-10 uninsured/insured columns, S-10 line 5 Medicaid DSH/provider taxes, fiscal periods, cost report status, and home-county CDC SVI). Also includes pivoted wide HCRIS FY2022/FY2023 and IRS Schedule H TY2022 tables.
-2. **FDA novel drug approvals (1985–2026):** All **1,387 CDER novel approvals (1985–2025)** converted from FDA's Excel compilation plus **331 detailed recent approvals (2021–2026: 295 CDER + 36 CBER cell & gene therapies)** with direct links to FDA labels, approval letters, review packages, and Drug Trials Snapshots.
+2. **FDA novel drug approvals (1985–2026):** All **1,387 CDER novel approvals (1985–2025)** converted from FDA's Excel compilation plus **332 detailed recent approvals (2021–2026: 296 CDER + 36 CBER cell & gene therapies)** with direct links to FDA labels, approval letters, review packages, and Drug Trials Snapshots.
 
 - **Web lookups & 51 state tables:** [troveproject.com/hospitals/](https://troveproject.com/hospitals/) · [troveproject.com/drugs/](https://troveproject.com/drugs/)
 - **Source code, parsers & Claude Code skills (MIT):** [github.com/cbetz/trove](https://github.com/cbetz/trove)
@@ -196,7 +196,7 @@ def build_kaggle() -> Path:
             "side with CMS Medicare Cost Report Worksheet S-10 line 23 for 2,099 matched nonprofit "
             "hospital systems, plus wide HCRIS FY2022/FY2023 and Schedule H TY2022 Parquet tables.\n"
             "2. FDA novel drug approvals: 1,387 CDER novel approvals (1985-2025) converted from "
-            "FDA's Excel compilation plus 331 detailed recent approvals (2021-2026: 295 CDER + 36 "
+            "FDA's Excel compilation plus 332 detailed recent approvals (2021-2026: 296 CDER + 36 "
             "CBER cell and gene therapies) with direct links to FDA labels, approval letters, and "
             "review packages.\n\n"
             "All underlying federal filings are public-domain U.S. government works; parsers and "

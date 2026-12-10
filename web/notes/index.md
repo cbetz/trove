@@ -10,7 +10,7 @@ trove exists to make widely cited but hard-to-use public healthcare data queryab
 ## The tools behind them
 
 - [Hospital reporting](https://troveproject.com/hospitals/) — a lookup of 2,099 matched nonprofit hospital systems with the IRS and CMS figures side by side, plus a ranked index of 493 hospitals.
-- [FDA drug approvals](https://troveproject.com/drugs/) — 331 novel approvals, 2021–2026, each with its approval package.
+- [FDA drug approvals](https://troveproject.com/drugs/) — 332 novel approvals, 2021–2026, each with its approval package.
 - [Claude Code skills](https://troveproject.com/skills/) — ask questions over both datasets in plain English.
 - [Docs](https://troveproject.com/docs/) — plain-language explainers for each dataset.
 

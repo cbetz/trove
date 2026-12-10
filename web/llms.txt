@@ -6,14 +6,14 @@ Every figure on the site comes from a named federal source and links back to it.
 
 ## FDA drug approvals
 
-- [FDA drug approvals: list and lookup](https://troveproject.com/drugs/index.md): 1,387 CDER novel approvals by year, 1985–2025, and a page for each of 331 novel approvals from 2021–2026
+- [FDA drug approvals: list and lookup](https://troveproject.com/drugs/index.md): 1,387 CDER novel approvals by year, 1985–2025, and a page for each of 332 novel approvals from 2021–2026
 - [FDA drug approval statistics, 1985–2025](https://troveproject.com/drugs/statistics/index.md): approvals per year, NDA and BLA counts, priority review, orphan, accelerated approval, breakthrough and fast track counts, receipt-to-approval times
 - [FDA approved cell and gene therapies (2021–2026)](https://troveproject.com/drugs/cell-and-gene-therapies/index.md): all 36 CBER cellular and gene therapy approvals with package inserts and FDA product pages
 - [FDA novel drug approvals by pharmacologic class](https://troveproject.com/drugs/classes/index.md): approvals grouped by openFDA established pharmacologic class (EPC)
 - [FDA novel drug approvals by sponsor](https://troveproject.com/drugs/sponsors/index.md): approvals grouped by sponsor (2021–2026) and top 50 CDER applicants (1985–2025)
 - [FDA NME compilation as CSV and Parquet](https://troveproject.com/drugs/compilation/index.md): FDA's Compilation of CDER NME and New Biologic Approvals, converted from Excel, with column definitions
 - Per-year lists: [2026](https://troveproject.com/drugs/2026/index.md) [2025](https://troveproject.com/drugs/2025/index.md) [2024](https://troveproject.com/drugs/2024/index.md) [2023](https://troveproject.com/drugs/2023/index.md) [2022](https://troveproject.com/drugs/2022/index.md) [2021](https://troveproject.com/drugs/2021/index.md) [2020](https://troveproject.com/drugs/2020/index.md) [2019](https://troveproject.com/drugs/2019/index.md) (pattern: https://troveproject.com/drugs/YYYY/index.md, 1985 onward)
-- Per-drug pages: https://troveproject.com/drugs/<brand-name>/index.md, for example [Ekitna](https://troveproject.com/drugs/ekitna/index.md), [Welgemda](https://troveproject.com/drugs/welgemda/index.md), [Livsayis](https://troveproject.com/drugs/livsayis/index.md). Each gives the approval date, application number, sponsor, review designation, pharmacologic class where FDA records one, and links to the FDA label, approval letter, review documents and Drug Trials Snapshot
+- Per-drug pages: https://troveproject.com/drugs/<brand-name>/index.md, for example [Velexbru](https://troveproject.com/drugs/velexbru/index.md), [Ekitna](https://troveproject.com/drugs/ekitna/index.md), [Welgemda](https://troveproject.com/drugs/welgemda/index.md). Each gives the approval date, application number, sponsor, review designation, pharmacologic class where FDA records one, and links to the FDA label, approval letter, review documents and Drug Trials Snapshot
 
 ## Hospital charity care (IRS and CMS)
 
@@ -38,7 +38,7 @@ Every figure on the site comes from a named federal source and links back to it.
 - [hcris_2022_wide.parquet](https://troveproject.com/data/hcris_2022_wide.parquet): CMS HCRIS Hospital 2552-10 FY2022 wide table, 52 semantic variables, one row per cost report (6,069 rows)
 - [hcris_2023_wide.parquet](https://troveproject.com/data/hcris_2023_wide.parquet): CMS HCRIS Hospital 2552-10 FY2023 wide table, 52 semantic variables, one row per cost report (6,109 rows)
 - [schedule_h_2022.parquet](https://troveproject.com/data/schedule_h_2022.parquet): IRS Form 990 Schedule H returns, tax year 2022, Part I columns (c), (d), and (e) (2,360 rows)
-- [fda_approvals_nme_recent.json](https://troveproject.com/data/fda_approvals_nme_recent.json): 331 FDA novel approvals, 2021–2026, one object per drug, with document URLs, review designations and pharmacologic class (also [.parquet](https://troveproject.com/data/fda_approvals_nme_recent.parquet))
+- [fda_approvals_nme_recent.json](https://troveproject.com/data/fda_approvals_nme_recent.json): 332 FDA novel approvals, 2021–2026, one object per drug, with document URLs, review designations and pharmacologic class (also [.parquet](https://troveproject.com/data/fda_approvals_nme_recent.parquet))
 - [fda_nme_compilation.csv](https://troveproject.com/data/fda_nme_compilation.csv): 1,387 CDER novel approvals, 1985–2025 (also [.parquet](https://troveproject.com/data/fda_nme_compilation.parquet))
 
 ## Optional

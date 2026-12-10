@@ -2,7 +2,7 @@
 
 FDA's Center for Drug Evaluation and Research (CDER) approved 1,387 novel drugs from 1985 through 2025: 1,108 under new drug applications (NDAs) and 279 under biologics license applications (BLAs). That is an average of 33.8 a year. The most in one year was 59 (1996 and 2018); the fewest was 18 (2007). In 2025 CDER approved 46.
 
-2026 is not in FDA's compilation yet, so it is not in these figures. FDA's running list showed 57 CDER novel approvals in 2026 as of November 24, 2026.
+2026 is not in FDA's compilation yet, so it is not in these figures. FDA's running list showed 58 CDER novel approvals in 2026 as of December 7, 2026.
 
 ## How many novel drugs does the FDA approve each year?
 

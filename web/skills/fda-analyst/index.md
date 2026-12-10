@@ -88,7 +88,7 @@ From there the skill reads the benefit-risk section and the efficacy tables it p
 
 ## What this skill does
 
-- **Finds the application.** The skill queries trove's [FDA approvals index](https://troveproject.com/drugs/) (a Parquet bundle with 331 novel drug approvals from 2021–2026: 295 from CDER and 36 CBER cell & gene therapies) to locate the application number, sponsor, and approval-package URL for the drug in question.
+- **Finds the application.** The skill queries trove's [FDA approvals index](https://troveproject.com/drugs/) (a Parquet bundle with 332 novel drug approvals from 2021–2026: 296 from CDER and 36 CBER cell & gene therapies) to locate the application number, sponsor, and approval-package URL for the drug in question.
 - **Picks the right document.** Different questions need different documents — the medical review for "basis for approval" and "adverse events", the statistical review for endpoint analyses, the pharmacology review for ADME, the chemistry review for manufacturing. The skill knows the mapping.
 - **Reads it at query time.** No pre-extracted summaries. The skill fetches the PDF from FDA's site, checks its size, reads the relevant section (in page ranges when the review is large), and quotes back with a citation.
 - **Cites the source.** Answers reference the specific document and page so users can verify.
@@ -102,7 +102,7 @@ From there the skill reads the benefit-risk section and the efficacy tables it p
 
 ## Coverage
 
-331 FDA novel drug approvals with an original approval date in 2021–2026: 295 CDER (small molecules and most antibody biologics) plus 36 CBER (cell & gene therapies). Browse the index at [/drugs/](https://troveproject.com/drugs/) — each drug has its own permalink page with the approval-package URL, e.g. [/drugs/elahere/](https://troveproject.com/drugs/elahere/), [/drugs/leqembi/](https://troveproject.com/drugs/leqembi/), [/drugs/lenmeldy/](https://troveproject.com/drugs/lenmeldy/), [/drugs/casgevy/](https://troveproject.com/drugs/casgevy/).
+332 FDA novel drug approvals with an original approval date in 2021–2026: 296 CDER (small molecules and most antibody biologics) plus 36 CBER (cell & gene therapies). Browse the index at [/drugs/](https://troveproject.com/drugs/) — each drug has its own permalink page with the approval-package URL, e.g. [/drugs/elahere/](https://troveproject.com/drugs/elahere/), [/drugs/leqembi/](https://troveproject.com/drugs/leqembi/), [/drugs/lenmeldy/](https://troveproject.com/drugs/lenmeldy/), [/drugs/casgevy/](https://troveproject.com/drugs/casgevy/).
 
 ## Source and license
 

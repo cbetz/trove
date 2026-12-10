@@ -84,8 +84,8 @@ Code-execution sandboxes often allow only a short list of domains. By default `t
 
 - **Calendar years 2021–2026** of FDA novel drug approvals (NMEs and novel BLAs from FDA's annual lists), by date of original approval. 2026 is in progress and runs to November 24, 2026, the date on FDA's list when the index was built.
 - **2026 rows have fewer designation fields.** FDA's compilation stops at 2025, so for 2026 `review_designation` and `orphan_drug_designation` come from Drugs@FDA (`designations_source` = `openfda`) and accelerated approval, breakthrough, fast track and the receipt date are null. Null there means "not recorded yet", not "no". Drugs@FDA's orphan flag belongs to the application and can reflect a use other than the approved one.
-- 331 drugs total (295 CDER + 36 CBER cell & gene therapies). Each row carries a `regulatory_center` column.
-- Each drug has the metadata index plus a direct link to the drugs@FDA application overview where every approval-document PDF lives. For CDER approvals the index also carries direct `approval_letter_url` and `review_url` links (294 and 281 of 295; reviews for the newest approvals are not posted yet), with the date they were read in `documents_read`; start from `review_url` rather than probing for filenames.
+- 332 drugs total (296 CDER + 36 CBER cell & gene therapies). Each row carries a `regulatory_center` column.
+- Each drug has the metadata index plus a direct link to the drugs@FDA application overview where every approval-document PDF lives. For CDER approvals the index also carries direct `approval_letter_url` and `review_url` links (294 and 282 of 296; reviews for the newest approvals are not posted yet), with the date they were read in `documents_read`; start from `review_url` rather than probing for filenames.
 - Review designation, orphan, accelerated approval, breakthrough and fast track status (CDER rows) and the pharmacologic class where FDA records one are columns in the index: answer those from the data and cite FDA's NME compilation or openFDA, not memory.
 
 ## Sources and citations

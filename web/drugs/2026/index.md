@@ -1,8 +1,8 @@
 # FDA novel drug approvals in 2026 so far
 
-FDA's Center for Drug Evaluation and Research (CDER) has approved 57 novel drugs in 2026 as of November 24, 2026, the date on FDA's running list when trove read it: 45 under new drug applications (NDAs) and 12 under biologics license applications (BLAs).
+FDA's Center for Drug Evaluation and Research (CDER) has approved 58 novel drugs in 2026 as of December 7, 2026, the date on FDA's running list when trove read it: 46 under new drug applications (NDAs) and 12 under biologics license applications (BLAs).
 
-37 of the 57 (65%) had priority review, and 30 of the applications carry an orphan flag in FDA's Drugs@FDA data. Counts of accelerated approvals, breakthrough therapy and fast track designations are not available yet: FDA's compilation of novel approvals, which records them, does not cover 2026.
+37 of the 58 (64%) had priority review, and 31 of the applications carry an orphan flag in FDA's Drugs@FDA data. Counts of accelerated approvals, breakthrough therapy and fast track designations are not available yet: FDA's compilation of novel approvals, which records them, does not cover 2026.
 
 FDA's Center for Biologics Evaluation and Research (CBER) has separately approved 6 cell and gene therapy products in 2026, listed in the second table.
 
@@ -58,15 +58,16 @@ FDA's Center for Biologics Evaluation and Research (CBER) has separately approve
 | 2026-10-09 | [Hovilpri](https://troveproject.com/drugs/hovilpri/) | pritelivir | Aicuris Anti-infect | NDA 221154 | Priority | — | To treat adults with weakened immune systems who have mucocutaneous lesions caused by herpes simplex virus infection and have not responded to other therapies |
 | 2026-10-20 | [Hibsago](https://troveproject.com/drugs/hibsago/) | bepirovirsen | Glaxosmithkline | NDA 221276 | Priority | — | To treat chronic hepatitis B virus infection in certain adults without cirrhosis, in combination with existing antiviral therapy |
 | 2026-11-09 | [Sunharbo](https://troveproject.com/drugs/sunharbo/) | asundexian | Bayer Healthcare | NDA 221291 | Priority | — | To reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack |
-| 2026-11-10 | [Pimjetmi](https://troveproject.com/drugs/pimjetmi/) | pimicotinib | Emd Serono | NDA 220414 | Standard | — | To treat adults with symptomatic tenosynovial giant cell tumors in whom surgical resection may cause worsening functional limitation or severe morbidity |
+| 2026-11-10 | [Pimjetmi](https://troveproject.com/drugs/pimjetmi/) | pimicotinib | Emd Serono INC | NDA 220414 | Standard | — | To treat adults with symptomatic tenosynovial giant cell tumors in whom surgical resection may cause worsening functional limitation or severe morbidity |
 | 2026-11-13 | [Klygefa](https://troveproject.com/drugs/klygefa/) | gefurulimab-gaks | Alexion Pharm | BLA 761488 | Standard | Orphan | To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis |
 | 2026-11-16 | [Wilserdly](https://troveproject.com/drugs/wilserdly/) | giredestrant | Genentech INC | NDA 220791 | Standard | — | To treat adults with estrogen receptor-positive, human epidermal growth factor receptor 2-negative, estrogen receptor 1-mutated locally advanced or metastatic breast cancer whose disease has recurred during or after endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting |
-| 2026-11-17 | [Lembaz](https://troveproject.com/drugs/lembaz/) | adrabetadex | Mandos LLC | NDA 220996 | Priority | Orphan | To treat a severe form of Niemann-Pick disease type C |
+| 2026-11-17 | [Lembaz](https://troveproject.com/drugs/lembaz/) | adrabetadex | Mandos | NDA 220996 | Priority | Orphan | To treat a severe form of Niemann-Pick disease type C |
 | 2026-11-17 | [Nelkarmi](https://troveproject.com/drugs/nelkarmi/) | neladalkib | Nuvalent | NDA 220936 | Priority | Orphan | To treat locally advanced or metastatic anaplastic lymphoma kinase-positive non-small cell lung cancer after certain previous therapies |
-| 2026-11-18 | [Infilbray](https://troveproject.com/drugs/infilbray/) | venglustat | Genzyme CORP A Sanofi CO | NDA 221144 | Priority | Orphan | To treat the neurological symptoms of Type 3 Gaucher disease |
-| 2026-11-18 | [Livsayis](https://troveproject.com/drugs/livsayis/) | cemdisiran | Regeneron Pharmaceuticals | NDA 221251 | Priority | Orphan | To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis |
+| 2026-11-18 | [Infilbray](https://troveproject.com/drugs/infilbray/) | venglustat | Genzyme Sanofi | NDA 221144 | Priority | Orphan | To treat the neurological symptoms of Type 3 Gaucher disease |
+| 2026-11-18 | [Livsayis](https://troveproject.com/drugs/livsayis/) | cemdisiran | Regeneron | NDA 221251 | Priority | Orphan | To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis |
 | 2026-11-23 | [Welgemda](https://troveproject.com/drugs/welgemda/) | ribitol | Ml Bio Solutions INC | NDA 220905 | Priority | Orphan | To treat limb-girdle muscular dystrophy type 2I/R9 |
 | 2026-11-24 | [Ekitna](https://troveproject.com/drugs/ekitna/) | bezuclastinib | Cogent Biosciences INC | NDA 221283 | Priority | Orphan | To treat advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib |
+| 2026-12-03 | [Velexbru](https://troveproject.com/drugs/velexbru/) | tirabrutinib | Deciphera Pharms | NDA 219758 | Standard | Orphan | To treat adults with primary central nervous system lymphoma |
 
 ## Cell and gene therapies approved by CBER in 2026
 
@@ -79,4 +80,4 @@ FDA's Center for Biologics Evaluation and Research (CBER) has separately approve
 | 2026-09-17 | [Fayuvi](https://troveproject.com/drugs/fayuvi/) | rebisufligene etisparvovec-hopf | Ultragenyx Pharmaceutical Inc | BLA 125845 | Treatment of neurologic manifestations of mucopolysaccharidosis type IIIA (MPS IIIA, Sanfilippo syndrome type A) in pediatric patients with preserved neurodevelopmental function |
 | 2026-10-30 | [Voceryq](https://troveproject.com/drugs/voceryq/) | doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd | Alliance Medical Products Inc. dba Siegfried (AMP), Irvine, CA | BLA 125825 | To reduce the frequency of surgical papilloma excisions in adults with Recurrent Respiratory Papillomatosis (RRP) |
 
-Source: FDA, Novel Drug Approvals list for 2026 (https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda), current as of November 24, 2026; review priority and orphan flag from FDA's Drugs@FDA data through openFDA. Page: https://troveproject.com/drugs/2026/ (updated 2026-12-10). Data: https://troveproject.com/data/fda_approvals_nme_recent.json
+Source: FDA, Novel Drug Approvals list for 2026 (https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda), current as of December 7, 2026; review priority and orphan flag from FDA's Drugs@FDA data through openFDA. Page: https://troveproject.com/drugs/2026/ (updated 2026-12-10). Data: https://troveproject.com/data/fda_approvals_nme_recent.json

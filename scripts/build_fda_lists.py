@@ -1186,7 +1186,7 @@ def render_cber(index_rows: list[dict], modified: str) -> tuple[str, str]:
 
   <h2>Query CBER approvals with DuckDB</h2>
 <pre><code>{esc(sql)}</code></pre>
-  <p>Source: FDA <a href="{CBER_PRODUCTS_URL}" rel="noopener">Approved Cellular and Gene Therapy Products ↗</a>. See also <a href="/drugs/">all 331 novel approvals (CDER + CBER)</a> and <a href="/drugs/statistics/">CDER approval statistics</a>.</p>"""
+  <p>Source: FDA <a href="{CBER_PRODUCTS_URL}" rel="noopener">Approved Cellular and Gene Therapy Products ↗</a>. See also <a href="/drugs/">all {len(index_rows)} novel approvals (CDER + CBER)</a> and <a href="/drugs/statistics/">CDER approval statistics</a>.</p>"""
 
     nodes = [
         {

@@ -68,13 +68,13 @@ Full lookup: https://troveproject.com/hospitals/index.md · State pages: https:/
 ## 2. Core Facts: FDA Novel Drug Approvals (1985–2026)
 
 - **CDER long-run compilation (1985–2025)**: 1,387 novel drug approvals (NDAs and BLAs) converted from FDA's official Excel workbook into CSV and Parquet (`https://troveproject.com/data/fda_nme_compilation.csv`, `https://troveproject.com/data/fda_nme_compilation.parquet`).
-- **Detailed per-drug index (2021–2026)**: 331 novel approvals (295 CDER + 36 CBER cell and gene therapies), each with approval date, active ingredient, sponsor, application number, review designations, established pharmacologic class (where recorded by openFDA), and direct links to FDA labels, approval letters, review documents, and Drug Trials Snapshots.
+- **Detailed per-drug index (2021–2026)**: 332 novel approvals (296 CDER + 36 CBER cell and gene therapies), each with approval date, active ingredient, sponsor, application number, review designations, established pharmacologic class (where recorded by openFDA), and direct links to FDA labels, approval letters, review documents, and Drug Trials Snapshots.
 
 ### Recent CDER Novel Approvals by Year
 
 | Year | CDER novel approvals | Link |
 |---|---:|---|
-| 2026 (through 2026-11-24) | 57 | https://troveproject.com/drugs/2026/index.md |
+| 2026 (through 2026-12-07) | 58 | https://troveproject.com/drugs/2026/index.md |
 | 2025 | 46 | https://troveproject.com/drugs/2025/index.md |
 | 2024 | 50 | https://troveproject.com/drugs/2024/index.md |
 | 2023 | 55 | https://troveproject.com/drugs/2023/index.md |

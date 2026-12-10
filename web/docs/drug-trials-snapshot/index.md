@@ -6,7 +6,7 @@ Updated November 27, 2026.
 
 **A Drug Trials Snapshot is a short FDA page that shows who took part in the clinical trials that supported a new drug's approval, broken down by sex, race, age and ethnicity.** In FDA's words, Snapshots "provide consumers and healthcare professionals with concise information about who participated in the key clinical trials that supported the original FDA approval of new drugs". They also show where the trials were run and whether benefits or side effects differed among demographic groups.
 
-trove links the Snapshot from the drug page of each approval that has one: 235 of the 331 novel approvals in its 2021–2026 index. Examples: [Filsuvez](https://troveproject.com/drugs/filsuvez/), [Miplyffa](https://troveproject.com/drugs/miplyffa/), [Tzield](https://troveproject.com/drugs/tzield/), [Lamzede](https://troveproject.com/drugs/lamzede/), [Rivfloza](https://troveproject.com/drugs/rivfloza/).
+trove links the Snapshot from the drug page of each approval that has one: 235 of the 332 novel approvals in its 2021–2026 index. Examples: [Filsuvez](https://troveproject.com/drugs/filsuvez/), [Miplyffa](https://troveproject.com/drugs/miplyffa/), [Tzield](https://troveproject.com/drugs/tzield/), [Lamzede](https://troveproject.com/drugs/lamzede/), [Rivfloza](https://troveproject.com/drugs/rivfloza/).
 
 ## Which drugs have a Drug Trials Snapshot?
 

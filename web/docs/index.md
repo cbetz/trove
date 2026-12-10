@@ -13,7 +13,7 @@ These pages explain what each dataset is, what's in it, and how to use it — in
 
 The docs explain the data. The tools let you query it.
 
-- [Browse FDA drug approvals (2021–2026)](https://troveproject.com/drugs/) — 331 approvals (295 CDER NMEs and novel BLAs plus 36 CBER cell & gene therapies), search and detail pages.
+- [Browse FDA drug approvals (2021–2026)](https://troveproject.com/drugs/) — 332 approvals (296 CDER NMEs and novel BLAs plus 36 CBER cell & gene therapies), search and detail pages.
 - [FDA drug approval statistics, 1985–2025](https://troveproject.com/drugs/statistics/) — novel approvals per year, review designations and review times, with a page for [each year's list](https://troveproject.com/drugs/2025/).
 - [FDA's NME compilation as CSV and Parquet](https://troveproject.com/drugs/compilation/) — all 1,387 CDER novel approvals since 1985, converted from FDA's Excel file.
 - [Hospital charity care: the IRS figure and the CMS figure, side by side](https://troveproject.com/hospitals/) — IRS Schedule H line 7a and CMS Worksheet S-10 line 23 for 2,099 matched nonprofit hospital systems, tax year 2022, with the components from each filing that show what is in the difference.
