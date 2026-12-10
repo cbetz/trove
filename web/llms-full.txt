@@ -1,0 +1,188 @@
+# trove — Full Reference for LLMs and AI Agents
+
+> Public-domain U.S. healthcare data, parsed, joined, and published as queryable Parquet/CSV/JSON and static Markdown pages at https://troveproject.com. Source code (MIT): https://github.com/cbetz/trove. Built by Chris Betz. Not medical, legal, or financial advice.
+
+## 1. Core Facts & Definitions: Hospital Charity Care (TY2022)
+
+Nonprofit hospitals report charity care / financial assistance on two separate federal filings:
+
+1. **IRS Form 990, Schedule H, Part I, line 7a** — Financial assistance at cost:
+   - Column (c): total financial assistance expense
+   - Column (d): direct offsetting revenue
+   - Column (e): net financial assistance expense = (c) − (d)
+2. **CMS Medicare Cost Report (Form 2552-10), Worksheet S-10, line 23, column 3** — Cost of charity care after patient payments:
+   - Column 1: uninsured patients
+   - Column 2: insured patients (deductibles and coinsurance written off)
+   - Column 3: total (col 1 + col 2)
+
+**Why the two figures can differ when both filings are correct:**
+- **Provider taxes / DSH pools**: IRS Schedule H instructions (Worksheet 1, line 4) allow filers to include Medicaid/provider taxes in line 7a when state uncompensated-care or DSH pools primarily offset financial assistance, with pool revenue in column (d). CMS keeps Medicaid DSH and supplemental payments net of provider taxes on a separate line (**S-10 line 5**), never in line 23.
+- **Insured deductibles/coinsurance**: S-10 line 23 column 2 includes insured patient write-offs.
+- **Costing method & reporting unit**: Schedule H uses the filer's chosen costing method and is filed per legal entity (EIN); S-10 uses its own cost-to-charge ratio and is filed per provider (CCN).
+- **Missing is not zero**: CMS HCRIS omits zeros from numeric files. A missing S-10 line 23 is always published as `NULL` / "not reported", never `$0` (e.g., Johns Hopkins Hospital, St. Jude Children's Research Hospital, Texas Children's Hospital).
+
+**Dataset funnel (tax year 2022):**
+- 2,099 nonprofit hospital systems matched at EIN level across CMS HCRIS (FY2022–FY2023), IRS 990 Schedule H (TY2022), and the Community Benefit Insight CCN↔EIN crosswalk
+- 1,904 systems with both IRS line 7a and CMS S-10 line 23 reported
+- 1,797 systems period-aligned (cost report end date within 1 month of 990 period end)
+- 493 single-facility hospitals in the ranked index across 48 states (1 CCN with a cost report, period-aligned, both figures >= $1M, total expenses within 5%)
+- Within those 493: CMS is larger in 321, IRS is larger in 169, 3 are equal; 107 differ by >50% of the larger figure; 143 report offsetting revenue in col (d); 301 report an amount on S-10 line 5.
+
+**Worked reconciliation — Yale New Haven Hospital (EIN 06-0646652, CCN 070022, FY ending 2023-09-30):**
+- IRS 990 Schedule H line 7a: $257.3M gross (c), $144.2M offsetting revenue (d), **$113.1M net (e)**
+- CMS Worksheet S-10 line 23: **$35.6M** ($30.3M uninsured + $5.3M insured); S-10 line 5: **−$71.5M**
+- Difference (CMS − IRS): −$77.5M (69% of larger). About $71.5M corresponds to Connecticut's hospital provider tax net of state supplemental payments, which CMS separates onto S-10 line 5.
+
+### Top 25 Ranked Single-Facility Hospitals (TY2022)
+
+| # | Hospital | Location | IRS 7a (e) | IRS 7a (d) | CMS S-10 L23 | CMS S-10 L5 | CMS − IRS | % of larger |
+|---:|---|---|---:|---:|---:|---:|---:|---:|
+| 1 | Yale New Haven Hospital | New Haven, CT | $113.1M | $144.2M | $35.6M | −$71.5M | −$77.5M | 69% |
+| 2 | Tampa General Hospital | Tampa, FL | $51.0M | $40.0M | $102.2M | not reported | +$51.2M | 50% |
+| 3 | Long Island Jewish Medical Center | New Hyde Park, NY | $73.0M | $11.4M | $36.9M | $35.8M | −$36.1M | 50% |
+| 4 | St. Peters University Hospital | New Brunswick, NJ | $2.1M | $21.7M | $34.7M | $61.4M | +$32.6M | 94% |
+| 5 | St. Josephs Hospital | Tampa, FL | $24.3M | $16.7M | $56.8M | $2.7M | +$32.5M | 57% |
+| 6 | North Shore University Hospital | Manhasset, NY | $58.9M | $4.5M | $26.9M | $13.7M | −$32.0M | 54% |
+| 7 | St. Josephs University Medical Cent | Paterson, NJ | $15.7M | $39.5M | $46.7M | $107.4M | +$30.9M | 66% |
+| 8 | Maimonides Medical Center | Brooklyn, NY | $45.9M | $0 | $20.1M | not reported | −$25.8M | 56% |
+| 9 | Methodist H/C Memphis Hospt. | Memphis, TN | $106.2M | $30K | $131.6M | $54.7M | +$25.4M | 19% |
+| 10 | Northbay Hospital Group | Fairfield, CA | $30.0M | $0 | $6.7M | not reported | −$23.3M | 78% |
+| 11 | Hendrick Medical Center | Abilene, TX | $4.5M | $22.1M | $24.5M | $28.2M | +$19.9M | 82% |
+| 12 | Lehigh Valley | Allentown, PA | $6.1M | not reported | $25.7M | $38.6M | +$19.6M | 76% |
+| 13 | Greenwich Hospital | Greenwich, CT | $23.6M | $11.0M | $4.0M | −$19.8M | −$19.6M | 83% |
+| 14 | Lenox Hill Hospital | New York, NY | $40.7M | $4.5M | $22.0M | $11.0M | −$18.7M | 46% |
+| 15 | Saint Thomas West Hospital | Nashville, TN | $33.5M | not reported | $51.5M | $16.9M | +$18.0M | 35% |
+| 16 | Baptist Medical Center | Jacksonville, FL | $34.8M | $0 | $52.6M | not reported | +$17.8M | 34% |
+| 17 | Ascension Providence | Waco, TX | $7.3M | $8.9M | $24.5M | $13.2M | +$17.2M | 70% |
+| 18 | Western Regional Medical Center | Goodyear, AZ | $1.1M | not reported | $18.1M | not reported | +$16.9M | 94% |
+| 19 | Lawrence & Memorial Hospital | New London, CT | $21.1M | $11.0M | $4.8M | −$16.3M | −$16.3M | 77% |
+| 20 | Martin Luther King Community Hosp | Los Angeles, CA | $31.1M | not reported | $15.6M | $96.1M | −$15.5M | 50% |
+| 21 | Cook Childrens Medical Center | Fort Worth, TX | $11.3M | $2.3M | $26.8M | not reported | +$15.5M | 58% |
+| 22 | Montefiore Medical Center | Bronx, NY | $38.9M | $18.3M | $24.0M | not reported | −$15.0M | 38% |
+| 23 | Flagstaff Medical Center | Flagstaff, AZ | $22.0M | $0 | $7.4M | not reported | −$14.6M | 66% |
+| 24 | Saint Thomas Rutherford Hospital | Murfreesboro, TN | $22.0M | not reported | $35.6M | $10.2M | +$13.7M | 38% |
+| 25 | Bayfront Health St. Petersburg | St Petersburg, FL | $4.4M | $9.9M | $17.6M | $26.9M | +$13.2M | 75% |
+
+Full lookup: https://troveproject.com/hospitals/index.md · State pages: https://troveproject.com/hospitals/<state-name>/index.md · Hospital pages: https://troveproject.com/hospitals/<hospital-slug>/index.md · Method note: https://troveproject.com/notes/charity-care-gap/index.md
+
+## 2. Core Facts: FDA Novel Drug Approvals (1985–2026)
+
+- **CDER long-run compilation (1985–2025)**: 1,387 novel drug approvals (NDAs and BLAs) converted from FDA's official Excel workbook into CSV and Parquet (`https://troveproject.com/data/fda_nme_compilation.csv`, `https://troveproject.com/data/fda_nme_compilation.parquet`).
+- **Detailed per-drug index (2021–2026)**: 331 novel approvals (295 CDER + 36 CBER cell and gene therapies), each with approval date, active ingredient, sponsor, application number, review designations, established pharmacologic class (where recorded by openFDA), and direct links to FDA labels, approval letters, review documents, and Drug Trials Snapshots.
+
+### Recent CDER Novel Approvals by Year
+
+| Year | CDER novel approvals | Link |
+|---|---:|---|
+| 2026 (through 2026-11-24) | 57 | https://troveproject.com/drugs/2026/index.md |
+| 2025 | 46 | https://troveproject.com/drugs/2025/index.md |
+| 2024 | 50 | https://troveproject.com/drugs/2024/index.md |
+| 2023 | 55 | https://troveproject.com/drugs/2023/index.md |
+| 2022 | 37 | https://troveproject.com/drugs/2022/index.md |
+| 2021 | 50 | https://troveproject.com/drugs/2021/index.md |
+| 2020 | 53 | https://troveproject.com/drugs/2020/index.md |
+| 2019 | 48 | https://troveproject.com/drugs/2019/index.md |
+| 2018 | 59 | https://troveproject.com/drugs/2018/index.md |
+| 2017 | 46 | https://troveproject.com/drugs/2017/index.md |
+| 2016 | 22 | https://troveproject.com/drugs/2016/index.md |
+
+Full 1985–2025 statistics: https://troveproject.com/drugs/statistics/index.md · Compilation download: https://troveproject.com/drugs/compilation/index.md · By pharmacologic class: https://troveproject.com/drugs/classes/index.md · By sponsor: https://troveproject.com/drugs/sponsors/index.md
+
+### FDA CBER Cell and Gene Therapy Approvals (2021–2026, 36 products)
+
+| Approved | Product | Active ingredient | Manufacturer | BLA |
+|---|---|---|---|---|
+| 2026-10-30 | Voceryq | doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd | Alliance Medical Products Inc. dba Siegfried (AMP), Irvine, CA | 125825 |
+| 2026-09-17 | Fayuvi | rebisufligene etisparvovec-hopf | Ultragenyx Pharmaceutical Inc | 125845 |
+| 2026-08-19 | Genglycos | pariglasgene brecaparvovec-opnr | Ultragenyx Pharmaceutical Inc | 125858 |
+| 2026-07-01 | Tregzi | Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq | Orca Biosystems Inc | 125868 |
+| 2026-04-23 | Otarmeni | lunsotogene parvec cwha | Regeneron Pharmaceuticals, Inc | 125874 |
+| 2026-03-26 | Kresladi | marnetegragene autotemcel | Rocket Pharmaceuticals, Inc | 125806 |
+| 2025-12-09 | Waskyra | etuvetidigene autotemcel | Fondazione Telethon ETS | 125846 |
+| 2025-11-24 | Itvisma | onasemnogene abeparvovec-brve | Novartis Gene Therapies, Inc | 125856 |
+| 2025-08-14 | Papzimeos | zopapogene imadenovec-drba | Precigen, Inc | 125832 |
+| 2025-04-28 | Zevaskyn | prademagene zamikeracel | Abeona Therapeutics, Inc | 125807 |
+| 2025-03-05 | Encelto | revakinagene taroretcel-lwey | Neurotech Pharmaceuticals, Inc | 125798 |
+| 2024-12-19 | Symvess | acellular tissue engineered vessel-tyod | Humacyte Global, Inc | 125812 |
+| 2024-12-18 | Ryoncil | remestemcel-L-rknd | Mesoblast, Inc | 125706 |
+| 2024-11-20 | Regenecyte | HPC, Cord Blood | StemCyte, Inc | 125764 |
+| 2024-11-13 | Kebilidi | eladocagene exuparvovec-tneq | PTC Therapeutics | 125722 |
+| 2024-11-08 | Aucatzyl | obecabtagene autoleucel | Autolus Limited | 125813 |
+| 2024-08-01 | Tecelra | afamitresgene autoleucel | Adaptimmune LLC | 125789 |
+| 2024-04-25 | Beqvez | fidanacogene elaparvovec-dzkt | Pfizer, Inc | 125786 |
+| 2024-03-18 | Lenmeldy | atidarsagene autotemcel | Orchard Therapeutics (Europe) Limited | 125758 |
+| 2024-02-16 | Amtagvi | lifileucel | Iovance Biotherapeutics, Inc | 125773 |
+| 2023-12-08 | Casgevy | exagamglogene autotemcel | Vertex Pharmaceuticals Incorporated | 125787 |
+| 2023-12-08 | Lyfgenia | lovotibeglogene autotemcel | bluebird bio, Inc | 125788 |
+| 2023-06-30 | Roctavian | valoctocogene roxaparvovec-rvox | BioMarin Pharmaceutical Inc | 125720 |
+| 2023-06-28 | Lantidra | donislecel | CellTrans Inc | 125734 |
+| 2023-06-22 | Elevidys | delandistrogene moxeparvovec-rokl | Sarepta Therapeutics, Inc | 125781 |
+| 2023-05-19 | Vyjuvek | beremagene geperpavec-svdt | Krystal Biotech, Inc | 125774 |
+| 2023-04-17 | Omisirge | omidubicel-onlv | Gamida Cell Ltd | 125738 |
+| 2022-12-16 | Adstiladrin | nadofaragene firadenovec-vncg | Ferring Pharmaceuticals A/S | 125700 |
+| 2022-11-22 | Hemgenix | etranacogene dezaparvovec-drlb | CSL Behring LLC | 125772 |
+| 2022-09-16 | Skysona | elivaldogene autotemcel | bluebird bio, Inc | 125755 |
+| 2022-08-17 | Zynteglo | betibeglogene autotemcel | bluebird bio Inc | 125717 |
+| 2022-02-28 | Carvykti | ciltacabtagene autoleucel | Janssen Biotech, Inc | 125746 |
+| 2021-10-08 | Rethymic | allogeneic processed thymus tissue – agdc | Enzyvant Therapeutics GmbH | 125685 |
+| 2021-06-15 | Stratagraft | allogeneic cultured keratinocytes and dermal fibroblasts in murine collagen-dsat | Stratatech Corporation | 125730 |
+| 2021-03-26 | Abecma | idecabtagene vicleucel | Celgene Corporation, a Bristol-Myers Squibb Company | 125736 |
+| 2021-02-05 | Breyanzi | lisocabtagene maraleucel | Juno Therapeutics, Inc., a Bristol-Myers Squibb Company | 125714 |
+
+## 3. DuckDB SQL Cookbook (Query Parquet Directly Over HTTPS)
+
+All published Parquet files support HTTP range requests with no API key:
+
+```sql
+-- 1. Look up any nonprofit hospital's IRS 990 Schedule H vs CMS S-10 figures
+SELECT hospital_name, state, ein,
+       sched_h_financial_assistance_gross::BIGINT          AS irs_7a_c,
+       sched_h_financial_assistance_offset_revenue::BIGINT AS irs_7a_d,
+       sched_h_financial_assistance_at_cost::BIGINT        AS irs_7a_e,
+       hcris_charity_care_cost::BIGINT                     AS cms_s10_line23,
+       hcris_medicaid_dsh_supplemental::BIGINT             AS cms_s10_line5,
+       charity_gap::BIGINT                                 AS cms_minus_irs
+FROM 'https://troveproject.com/data/community_benefit_gap_2022.parquet'
+WHERE sched_h_organization_name ILIKE '%yale%';
+
+-- 2. Query raw pivoted CMS HCRIS cost reports (52 semantic variables, FY2022 or FY2023)
+SELECT prvdr_num, hospital_name, fy_bgn_dt, fy_end_dt, total_beds, charity_care_cost
+FROM 'https://troveproject.com/data/hcris_2023_wide.parquet'
+WHERE prvdr_num = '070022';
+
+-- 3. Query IRS 990 Schedule H Part I returns (TY2022)
+SELECT ein, organization_name, financial_assistance_at_cost, total_community_benefit
+FROM 'https://troveproject.com/data/schedule_h_2022.parquet'
+ORDER BY financial_assistance_at_cost DESC NULLS LAST
+LIMIT 10;
+
+-- 4. Query FDA CDER novel drug approvals (1985–2025)
+SELECT approval_year, count(*) AS approvals,
+       count(*) FILTER (WHERE review_designation LIKE 'Priority%') AS priority,
+       median(days_receipt_to_approval) AS median_days
+FROM 'https://troveproject.com/data/fda_nme_compilation.parquet'
+GROUP BY 1 ORDER BY 1 DESC;
+
+-- 5. Query recent FDA approvals (2021–2026, CDER + CBER) with document URLs
+SELECT approval_date, drug_name, active_ingredient, sponsor, regulatory_center, label_pdf_url
+FROM 'https://troveproject.com/data/fda_approvals_nme_recent.parquet'
+WHERE regulatory_center = 'CBER'
+ORDER BY approval_date DESC;
+```
+
+## 4. Claude Code Plugin & Skills
+
+Install both `hcris-analyst` and `fda-analyst` in Claude Code from Anthropic's public community marketplace:
+
+```
+/plugin marketplace add anthropics/claude-plugins-community
+/plugin install trove@claude-community
+```
+
+## 5. Primary Federal Sources & Citations
+
+- **CMS HCRIS**: Hospital Form 2552-10 FY2022 & FY2023 extracts (U.S. government work, public domain).
+- **IRS Form 990 e-file**: Schedule H returns, tax year 2022, 2023–2026 releases (U.S. government work, public domain).
+- **CCN ↔ EIN crosswalk**: Community Benefit Insight (RTI International / RWJF, Dec 2024; DOI 10.3768/rtipress.2023.op.0080.2302).
+- **CDC/ATSDR Social Vulnerability Index**: 2022 county-level release (public domain).
+- **FDA**: Annual Novel Drug Approvals lists (CDER), Approved Cellular and Gene Therapy Products (CBER), Drugs@FDA / openFDA, and Compilation of CDER NME and New Biologic Approvals (U.S. government work, public domain).

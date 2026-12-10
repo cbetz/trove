@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texas nonprofit hospital charity care: IRS 990 vs CMS S-10 | trove</title>
+  <meta name="description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 98 matched nonprofit hospital systems in Texas (tax year 2022).">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://troveproject.com/hospitals/texas/">
+  <link rel="alternate" type="text/markdown" href="/hospitals/texas/index.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Texas nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta property="og:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 98 matched nonprofit hospital systems in Texas (tax year 2022).">
+  <meta property="og:url" content="https://troveproject.com/hospitals/texas/">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Texas nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta name="twitter:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 98 matched nonprofit hospital systems in Texas (tax year 2022).">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Texas nonprofit hospital charity care: IRS Schedule H vs CMS S-10 (TY2022)",
+    "description": "Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 98 matched nonprofit hospital systems in Texas (tax year 2022).",
+    "url": "https://troveproject.com/hospitals/texas/",
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "creator": {
+      "@type": "Person",
+      "name": "Chris Betz",
+      "url": "https://cbetz.com",
+      "sameAs": [
+        "https://cbetz.com",
+        "https://x.com/thechrisbetz",
+        "https://github.com/cbetz"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "trove",
+      "url": "https://troveproject.com/"
+    },
+    "temporalCoverage": "2022/2023",
+    "spatialCoverage": "Texas, United States",
+    "dateModified": "2026-12-10",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/vnd.apache.parquet",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "trove",
+        "item": "https://troveproject.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hospital reporting",
+        "item": "https://troveproject.com/hospitals/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Texas",
+        "item": "https://troveproject.com/hospitals/texas/"
+      }
+    ]
+  }
+]
+  </script>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    body.wide { max-width: 68rem; }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
+    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
+    .breadcrumb a { text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }
+    .subtitle { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }
+    .lead { font-size: 1.02rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }
+    h3 { font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
+    p, li, h1, h2, h3, dd { overflow-wrap: anywhere; }
+    td, th { overflow-wrap: break-word; }
+    td.use { min-width: 16rem; }
+    td.flags { min-width: 9rem; }
+    a { color: inherit; }
+    a:hover { opacity: 0.7; }
+    code { background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }
+    pre { background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .muted { color: var(--muted); }
+    .note { color: var(--muted); font-size: 0.9em; }
+    .callout { border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }
+    .callout p:first-child { margin-top: 0; }
+    .callout p:last-child { margin-bottom: 0; }
+    .facts { border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }
+    .facts div { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+    .facts div:last-child { border-bottom: 0; }
+    .facts dt { color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }
+    .facts dd { margin: 0; }
+    .links { list-style: none; padding: 0; margin: 0; }
+    .links li { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+    .links li:last-child { border-bottom: 0; }
+    .links .what { display: block; color: var(--muted); font-size: 0.85em; }
+    .related { list-style: none; padding: 0; margin: 0; }
+    .related li { padding: 0.3rem 0; }
+    .when { color: var(--muted); font-size: 0.85em; }
+    .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
+    caption { caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: var(--row-hover); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    .yearnav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
+    footer p { margin: 0 0 0.5rem; }
+    @media (max-width: 640px) {
+      body { padding-top: 1.5rem; }
+      h1 { font-size: 1.65rem; }
+      .facts div { flex-direction: column; gap: 0.1rem; }
+      .facts dt { min-width: auto; }
+    }
+  </style>
+</head>
+<body class="wide">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
+  <p class="breadcrumb"><a href="/">trove</a> / <a href="/hospitals/">Hospital reporting</a> / Texas</p>
+
+  <header>
+    <h1>Texas nonprofit hospital charity care</h1>
+    <p class="subtitle">98 matched nonprofit hospital systems · 34 in the ranked single-facility index · tax year 2022</p>
+  </header>
+
+  <p class="lead">trove matches <strong>98 nonprofit hospital systems in Texas</strong> across IRS Form 990 Schedule H (tax year 2022) and CMS Medicare cost reports (Worksheet S-10, FY2022–FY2023). 91 have both figures reported, and 34 meet the single-facility, same-period criteria for the ranked index.</p>
+  <p class="callout">Among the 34 ranked single-facility hospitals in Texas, 12 list direct offsetting revenue in IRS line 7a column (d) and 28 report an amount on CMS Worksheet S-10 line 5. The two lines are defined differently, so they can differ even when both filings are completed correctly. A missing figure is published as not reported, never $0.</p>
+
+  <h2>Ranked single-facility hospitals in Texas (34)</h2>
+  <p class="note">One cost report under the EIN, fiscal periods ending within one month of each other, both figures at least $1M, and total expenses within 5%. Click any hospital for filing components and source links.</p>
+  <div class="scroll">
+    <table>
+      <caption>Texas hospitals in the TY2022 ranked index, ordered by national dollar-difference rank.</caption>
+      <thead><tr><th class="num">#</th><th>Hospital</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th class="num">CMS − IRS</th><th class="num">% of larger</th></tr></thead>
+      <tbody>
+        <tr><td class="num">11</td><td><a href="/hospitals/hendrick-medical-center/">Hendrick Medical Center</a><br><span class="when">Abilene · EIN 75-0827446</span></td><td class="num">$4.5M</td><td class="num">$24.5M</td><td class="num">+$19.9M</td><td class="num">82%</td></tr>
+        <tr><td class="num">17</td><td><a href="/hospitals/ascension-providence/">Ascension Providence</a><br><span class="when">Waco · EIN 74-1109636</span></td><td class="num">$7.3M</td><td class="num">$24.5M</td><td class="num">+$17.2M</td><td class="num">70%</td></tr>
+        <tr><td class="num">21</td><td><a href="/hospitals/cook-childrens-medical-center/">Cook Childrens Medical Center</a><br><span class="when">Fort Worth · EIN 75-2051646</span></td><td class="num">$11.3M</td><td class="num">$26.8M</td><td class="num">+$15.5M</td><td class="num">58%</td></tr>
+        <tr><td class="num">32</td><td><a href="/hospitals/good-shepherd-medical-center-tx/">Good Shepherd Medical Center</a><br><span class="when">Longview · EIN 75-0974351</span></td><td class="num">$40.4M</td><td class="num">$51.7M</td><td class="num">+$11.3M</td><td class="num">22%</td></tr>
+        <tr><td class="num">43</td><td><a href="/hospitals/peterson-regional-medical-center/">Peterson Regional Medical Center</a><br><span class="when">Kerrville · EIN 74-2557820</span></td><td class="num">$5.9M</td><td class="num">$15.3M</td><td class="num">+$9.3M</td><td class="num">61%</td></tr>
+        <tr><td class="num">52</td><td><a href="/hospitals/chi-st-lukes-health-baylor-med-ctr/">Chi St Lukes Health Baylor Med Ctr</a><br><span class="when">Houston · EIN 74-1161938</span></td><td class="num">$23.7M</td><td class="num">$32.2M</td><td class="num">+$8.5M</td><td class="num">26%</td></tr>
+        <tr><td class="num">59</td><td><a href="/hospitals/mission-regional-medical-center/">Mission Regional Medical Center</a><br><span class="when">Mission · EIN 74-2206635</span></td><td class="num">$21.5M</td><td class="num">$13.7M</td><td class="num">−$7.8M</td><td class="num">36%</td></tr>
+        <tr><td class="num">71</td><td><a href="/hospitals/huntsville-memorial/">Huntsville Memorial</a><br><span class="when">Huntsville · EIN 84-3654542</span></td><td class="num">$13.8M</td><td class="num">$6.7M</td><td class="num">−$7.1M</td><td class="num">51%</td></tr>
+        <tr><td class="num">82</td><td><a href="/hospitals/christus-mother-frances-hosp-tyler/">Christus Mother Frances Hosp-Tyler</a><br><span class="when">Tyler · EIN 75-0818167</span></td><td class="num">$51.7M</td><td class="num">$57.9M</td><td class="num">+$6.3M</td><td class="num">11%</td></tr>
+        <tr><td class="num">86</td><td><a href="/hospitals/baylor-s-w-medical-center-irving/">Baylor S&amp;W Medical Center - Irving</a><br><span class="when">Irving · EIN 75-2586857</span></td><td class="num">$24.3M</td><td class="num">$30.3M</td><td class="num">+$6.0M</td><td class="num">20%</td></tr>
+        <tr><td class="num">94</td><td><a href="/hospitals/st-lukes-the-woodlands-hospital/">St. Lukes The Woodlands Hospital</a><br><span class="when">The Woodlands · EIN 76-0536234</span></td><td class="num">$13.6M</td><td class="num">$18.9M</td><td class="num">+$5.3M</td><td class="num">28%</td></tr>
+        <tr><td class="num">97</td><td><a href="/hospitals/christus-st-michael/">Christus St Michael</a><br><span class="when">Texarkana · EIN 75-2796815</span></td><td class="num">$19.4M</td><td class="num">$24.6M</td><td class="num">+$5.2M</td><td class="num">21%</td></tr>
+        <tr><td class="num">111</td><td><a href="/hospitals/texas-health-presbyterian-hospital-p/">Texas Health Presbyterian Hospital P</a><br><span class="when">Plano · EIN 75-2770738</span></td><td class="num">$15.4M</td><td class="num">$20.0M</td><td class="num">+$4.6M</td><td class="num">23%</td></tr>
+        <tr><td class="num">115</td><td><a href="/hospitals/baylor-sw-medical-center-waxahachie/">Baylor Sw Medical Center- Waxahachie</a><br><span class="when">Waxahachie · EIN 75-1844139</span></td><td class="num">$10.3M</td><td class="num">$14.9M</td><td class="num">+$4.5M</td><td class="num">31%</td></tr>
+        <tr><td class="num">123</td><td><a href="/hospitals/baylor-medical-center-grapevine/">Baylor Medical Center-Grapevine</a><br><span class="when">Grapevine · EIN 75-1777119</span></td><td class="num">$10.1M</td><td class="num">$14.5M</td><td class="num">+$4.3M</td><td class="num">30%</td></tr>
+        <tr><td class="num">130</td><td><a href="/hospitals/st-lukes-hospital-at-the-vintage/">St Lukes Hospital At The Vintage</a><br><span class="when">Houston · EIN 26-3734606</span></td><td class="num">$5.4M</td><td class="num">$9.5M</td><td class="num">+$4.1M</td><td class="num">43%</td></tr>
+        <tr><td class="num">134</td><td><a href="/hospitals/baylor-scott-white-mc-lake-pointe/">Baylor Scott &amp; White Mc- Lake Pointe</a><br><span class="when">Rowlett · EIN 26-0194016</span></td><td class="num">$10.4M</td><td class="num">$14.3M</td><td class="num">+$3.9M</td><td class="num">27%</td></tr>
+        <tr><td class="num">135</td><td><a href="/hospitals/texas-health-huguley/">Texas Health Huguley</a><br><span class="when">Burleson · EIN 45-2694620</span></td><td class="num">$16.6M</td><td class="num">$20.4M</td><td class="num">+$3.9M</td><td class="num">19%</td></tr>
+        <tr><td class="num">137</td><td><a href="/hospitals/st-lukes-sugar-land-hospital/">St. Lukes Sugar Land Hospital</a><br><span class="when">Sugar Land · EIN 26-1947374</span></td><td class="num">$4.9M</td><td class="num">$8.6M</td><td class="num">+$3.7M</td><td class="num">43%</td></tr>
+        <tr><td class="num">142</td><td><a href="/hospitals/baylor-s-w-medical-center-mckinney/">Baylor S&amp;W Medical Center - Mckinney</a><br><span class="when">Mckinney · EIN 75-1037591</span></td><td class="num">$8.9M</td><td class="num">$12.4M</td><td class="num">+$3.5M</td><td class="num">28%</td></tr>
+        <tr><td class="num">158</td><td><a href="/hospitals/knapp-medical-center/">Knapp Medical  Center</a><br><span class="when">Weslaco · EIN 74-1393060</span></td><td class="num">$4.5M</td><td class="num">$7.5M</td><td class="num">+$3.1M</td><td class="num">41%</td></tr>
+        <tr><td class="num">167</td><td><a href="/hospitals/hendrick-medical-center-brownwood/">Hendrick Medical Center Brownwood</a><br><span class="when">Brownwood · EIN 85-1941193</span></td><td class="num">$2.2M</td><td class="num">$4.9M</td><td class="num">+$2.7M</td><td class="num">54%</td></tr>
+        <tr><td class="num">168</td><td><a href="/hospitals/christus-mf-sulphur-springs/">Christus Mf - Sulphur Springs</a><br><span class="when">Sulphur Springs · EIN 81-1708177</span></td><td class="num">$8.5M</td><td class="num">$11.2M</td><td class="num">+$2.7M</td><td class="num">24%</td></tr>
+        <tr><td class="num">201</td><td><a href="/hospitals/chi-st-lukes-health-memorial-lufkin/">Chi St Lukes Health Memorial Lufkin</a><br><span class="when">Lufkin · EIN 75-0755367</span></td><td class="num">$7.2M</td><td class="num">$9.2M</td><td class="num">+$2.1M</td><td class="num">22%</td></tr>
+        <tr><td class="num">264</td><td><a href="/hospitals/shannon-medical-center/">Shannon Medical Center</a><br><span class="when">San Angelo · EIN 75-2559845</span></td><td class="num">$19.5M</td><td class="num">$20.9M</td><td class="num">+$1.4M</td><td class="num">7%</td></tr>
+        <tr><td class="num">269</td><td><a href="/hospitals/texas-health-hospital-frisco/">Texas Health Hospital Frisco</a><br><span class="when">Frisco · EIN 83-1954982</span></td><td class="num">$3.8M</td><td class="num">$5.2M</td><td class="num">+$1.4M</td><td class="num">27%</td></tr>
+        <tr><td class="num">323</td><td><a href="/hospitals/texas-health-hospital-mansfield/">Texas Health Hospital Mansfield</a><br><span class="when">Mansfield · EIN 83-1869297</span></td><td class="num">$4.2M</td><td class="num">$5.1M</td><td class="num">+$891K</td><td class="num">17%</td></tr>
+        <tr><td class="num">353</td><td><a href="/hospitals/christus-mfh-jacksonville/">Christus Mfh - Jacksonville</a><br><span class="when">Jacksonville · EIN 75-1976930</span></td><td class="num">$5.0M</td><td class="num">$5.6M</td><td class="num">+$668K</td><td class="num">12%</td></tr>
+        <tr><td class="num">370</td><td><a href="/hospitals/texas-health-hospital-allen/">Texas Health Hospital Allen</a><br><span class="when">Allen · EIN 75-2890358</span></td><td class="num">$4.8M</td><td class="num">$5.3M</td><td class="num">+$571K</td><td class="num">11%</td></tr>
+        <tr><td class="num">391</td><td><a href="/hospitals/texas-health-kaufman/">Texas Health Kaufman</a><br><span class="when">Kaufman · EIN 75-2771437</span></td><td class="num">$3.8M</td><td class="num">$4.2M</td><td class="num">+$425K</td><td class="num">10%</td></tr>
+        <tr><td class="num">415</td><td><a href="/hospitals/christus-mfh-winnsboro/">Christus Mfh Winnsboro</a><br><span class="when">Winnsboro · EIN 75-2771569</span></td><td class="num">$2.0M</td><td class="num">$2.4M</td><td class="num">+$321K</td><td class="num">14%</td></tr>
+        <tr><td class="num">462</td><td><a href="/hospitals/columbus-community-hospital/">Columbus Community Hospital</a><br><span class="when">Columbus · EIN 74-1394418</span></td><td class="num">$1.3M</td><td class="num">$1.4M</td><td class="num">+$107K</td><td class="num">8%</td></tr>
+        <tr><td class="num">467</td><td><a href="/hospitals/st-lukes-health-memorial-san-august/">St Lukes Health Memorial San August</a><br><span class="when">San Augustine · EIN 75-2663904</span></td><td class="num">$1.1M</td><td class="num">$1.2M</td><td class="num">+$85K</td><td class="num">7%</td></tr>
+        <tr><td class="num">471</td><td><a href="/hospitals/chi-st-lukes-health-mem-livingston/">Chi St Lukes Health Mem Livingston</a><br><span class="when">Livingston · EIN 76-0436439</span></td><td class="num">$4.6M</td><td class="num">$4.5M</td><td class="num">−$66K</td><td class="num">1%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Other matched nonprofit hospital systems in Texas (64)</h2>
+  <p class="note">Multi-hospital systems filed under one EIN, facilities under $1M on either line, non-aligned fiscal periods, or systems with one line not reported. Select any row to open its full breakdown in the interactive lookup.</p>
+  <div class="scroll">
+    <table>
+      <caption>Additional matched nonprofit hospital systems in Texas (TY2022).</caption>
+      <thead><tr><th>Hospital or system</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th>990 period end</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/hospitals/#h=741152597">Memorial Hermann Health System</a><br><span class="when">Houston · EIN 74-1152597 · 8 CCNs · one line missing</span></td><td class="num">$307.2M</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=741100555">Texas Childrens Hospital</a><br><span class="when">Houston · EIN 74-1100555 · one line missing</span></td><td class="num">$41.2M</td><td class="num">not reported</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=352410801">Methodist Hospital Group</a><br><span class="when">Sugar Land · EIN 35-2410801 · 6 CCNs</span></td><td class="num">$254.9M</td><td class="num">$157.9M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741180155">The Methodist Hospital</a><br><span class="when">Houston · EIN 74-1180155</span></td><td class="num">$140.2M</td><td class="num">$58.9M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741109643">Ascension Seton</a><br><span class="when">Austin · EIN 74-1109643 · 11 CCNs</span></td><td class="num">$132.5M</td><td class="num">$252.2M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=750800661">Methodist Hospitals of Dallas</a><br><span class="when">Dallas · EIN 75-0800661 · 8 CCNs · different periods</span></td><td class="num">$110.1M</td><td class="num">$111.4M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=750800628">Children&#x27;s Health Clinical Operations</a><br><span class="when">Dallas · EIN 75-0800628 · 2 CCNs</span></td><td class="num">$3.3M</td><td class="num">$34.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741166904">Scott And White Memorial Hospital</a><br><span class="when">Temple · EIN 74-1166904 · different periods</span></td><td class="num">$48.3M</td><td class="num">$58.5M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=751837454">Baylor University Medical Center</a><br><span class="when">Dallas · EIN 75-1837454 · 15 CCNs · different periods</span></td><td class="num">$42.3M</td><td class="num">$115.6M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=741109665">Christus Santa Rosa Health Care Corporation</a><br><span class="when">San Antonio · EIN 74-1109665 · 3 CCNs · one line missing</span></td><td class="num">$67.2M</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=756001743">Tx Hlth Harris Methodist Hospital</a><br><span class="when">Fort Worth · EIN 75-6001743 · different periods</span></td><td class="num">$61.5M</td><td class="num">$65.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741109836">Christus Spohn Health System Corporation</a><br><span class="when">Corpus Christi · EIN 74-1109836 · 5 CCNs · different periods</span></td><td class="num">$115.1M</td><td class="num">$117.0M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=752702388">Texas Health Resources</a><br><span class="when">Flower Mound · EIN 75-2702388 · 5 CCNs</span></td><td class="num">$3.9M</td><td class="num">$20.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=751047527">Texas Health Presbyterian Hospital Dallas</a><br><span class="when">Dallas · EIN 75-1047527 · 2 CCNs</span></td><td class="num">$48.8M</td><td class="num">$48.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741282696">St Joseph Regional Health Center</a><br><span class="when">Bryan · EIN 74-1282696 · 2 CCNs</span></td><td class="num">$20.9M</td><td class="num">$29.2M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=742577746">Driscoll Childrens Hospital</a><br><span class="when">Corpus Christi · EIN 74-2577746 · one line missing</span></td><td class="num">$39.2M</td><td class="num">not reported</td><td class="nowrap">2023-08-31</td></tr>
+        <tr><td><a href="/hospitals/#h=751008430">Baylor S&amp;w All Saints Medical Center</a><br><span class="when">Fort Worth · EIN 75-1008430 · different periods</span></td><td class="num">$13.0M</td><td class="num">$24.4M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=822913146">Covenant Medical Center</a><br><span class="when">Lubbock · EIN 82-2913146 · different periods</span></td><td class="num">$31.0M</td><td class="num">$29.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=203749695">Round Rock Hospital</a><br><span class="when">Round Rock · EIN 20-3749695</span></td><td class="num">$9.0M</td><td class="num">$13.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=760591590">Christus Health Southeast Texas</a><br><span class="when">Beaumont · EIN 76-0591590 · 2 CCNs</span></td><td class="num">$33.1M</td><td class="num">$40.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=751912147">United Regional Health Care System</a><br><span class="when">Wichita Falls · EIN 75-1912147</span></td><td class="num">$13.2M</td><td class="num">$24.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741161944">Hillcrest Baptist Medical Center</a><br><span class="when">Waco · EIN 74-1161944 · different periods</span></td><td class="num">$17.7M</td><td class="num">$22.2M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=741303720">Baptist Beaumont Hospital</a><br><span class="when">Beaumont · EIN 74-1303720 · different periods</span></td><td class="num">$7.4M</td><td class="num">$29.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=752678857">Texas Health Southwest</a><br><span class="when">Fort Worth · EIN 75-2678857 · different periods</span></td><td class="num">$11.0M</td><td class="num">$13.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=750972805">Texas Health Arlington Memorial Hospital</a><br><span class="when">Arlington · EIN 75-0972805 · 2 CCNs</span></td><td class="num">$26.5M</td><td class="num">$26.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=752428911">Covenant Childrens Hospital</a><br><span class="when">Lubbock · EIN 75-2428911 · one line missing</span></td><td class="num">$4.2M</td><td class="num">not reported</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=751438726">Texas Health H-e-b</a><br><span class="when">Bedford · EIN 75-1438726 · different periods</span></td><td class="num">$14.5M</td><td class="num">$17.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=274434451">College Station Hospital</a><br><span class="when">College Station · EIN 27-4434451</span></td><td class="num">$6.7M</td><td class="num">$11.1M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=750818178">Texas Scottish Rite Hospital For Chi</a><br><span class="when">Dallas · EIN 75-0818178 · one line missing</span></td><td class="num">$26.6M</td><td class="num">not reported</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=820551704">Baylor Regional Medical Center at Plano</a><br><span class="when">Plano · EIN 82-0551704 · 3 CCNs · different periods</span></td><td class="num">$7.8M</td><td class="num">$14.5M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=432008974">Texas Health Denton</a><br><span class="when">Denton · EIN 43-2008974 · different periods</span></td><td class="num">$14.9M</td><td class="num">$16.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=760536232">St. Lukes Patients Medical Center</a><br><span class="when">Pasadena · EIN 76-0536232</span></td><td class="num">$0</td><td class="num">$3.5M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=263075429">El Paso Childrens Hospital</a><br><span class="when">El Paso · EIN 26-3075429</span></td><td class="num">$269K</td><td class="num">$6.2M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=742225672">Metroplex Adventist Hospital Inc</a><br><span class="when">Killeen · EIN 74-2225672 · 2 CCNs · different periods</span></td><td class="num">$13.9M</td><td class="num">$13.8M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=451502252">Texas Health Alliance</a><br><span class="when">Fort Worth · EIN 45-1502252 · different periods</span></td><td class="num">$5.4M</td><td class="num">$6.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741287016">Methodist Healthcare Ministries of South Texas Inc</a><br><span class="when">San Antonio · EIN 74-1287016 · 3 CCNs · different periods</span></td><td class="num">$87.0M</td><td class="num">$152.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=454364243">Ascension Texas</a><br><span class="when">Cedar Park · EIN 45-4364243 · 2 CCNs · different periods</span></td><td class="num">$2.7M</td><td class="num">$13.7M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=741356589">St David&#x27;s Foundation</a><br><span class="when">Austin · EIN 74-1356589 · 4 CCNs · different periods</span></td><td class="num">$51.8M</td><td class="num">$132.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=464007700">Baylor Scott &amp; White - Marble Falls</a><br><span class="when">Marble Falls · EIN 46-4007700</span></td><td class="num">$6.6M</td><td class="num">$8.6M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=824052186">Centennial Medical Center</a><br><span class="when">Frisco · EIN 82-4052186 · different periods</span></td><td class="num">$3.4M</td><td class="num">$5.1M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=813040663">Baylor Scott &amp; White Medical Centers-</a><br><span class="when">Pflugerville · EIN 81-3040663 · 3 CCNs · different periods</span></td><td class="num">$6.0M</td><td class="num">$9.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=264021016">Grace Medical Center</a><br><span class="when">Lubbock · EIN 26-4021016</span></td><td class="num">$227K</td><td class="num">$596K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=746083124">Hill Country Memorial Hospital</a><br><span class="when">Fredericksburg · EIN 74-6083124</span></td><td class="num">$4.2M</td><td class="num">$6.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741385192">Brazosport Regional Health System</a><br><span class="when">Lake Jackson · EIN 74-1385192</span></td><td class="num">$0</td><td class="num">$6.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=751977850">Texas Health Cleburne</a><br><span class="when">Cleburne · EIN 75-1977850 · different periods</span></td><td class="num">$6.6M</td><td class="num">$7.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=752426010">Covenant Hospital Plainview</a><br><span class="when">Plainview · EIN 75-2426010 · different periods</span></td><td class="num">$5.3M</td><td class="num">$5.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=751752253">Texas Health Harris Methodist Stephe</a><br><span class="when">Stephenville · EIN 75-1752253 · different periods</span></td><td class="num">$3.7M</td><td class="num">$4.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=273993262">Comanche County Medical Center</a><br><span class="when">Comanche · EIN 27-3993262</span></td><td class="num">$484K</td><td class="num">$1.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=831683025">North Texas Medical Center</a><br><span class="when">Gainsville · EIN 83-1683025 · different periods</span></td><td class="num">$2.9M</td><td class="num">$5.1M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=751748586">Tx Hlth Harris Methodist Azle</a><br><span class="when">Azle · EIN 75-1748586 · different periods</span></td><td class="num">$4.2M</td><td class="num">$4.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=742519752">Scott &amp; White Hospital Brenham</a><br><span class="when">Brenham · EIN 74-2519752 · different periods</span></td><td class="num">$2.1M</td><td class="num">$1.0M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=263091251">Dimmit Regional Hospital District</a><br><span class="when">Carrizo Springs · EIN 26-3091251</span></td><td class="num">$2.1M</td><td class="num">$1.9M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=431977757">Trinity Regional Hospital Sachse</a><br><span class="when">Sachse · EIN 43-1977757 · one line missing</span></td><td class="num">not reported</td><td class="num">$3.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=752246348">Covenant Hospital Levelland</a><br><span class="when">Levelland · EIN 75-2246348 · different periods</span></td><td class="num">$2.0M</td><td class="num">$2.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=741595711">Scott And White Hospital Taylor</a><br><span class="when">Taylor · EIN 74-1595711 · different periods</span></td><td class="num">$2.5M</td><td class="num">$3.8M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=741461220">Frio Regional Hospital</a><br><span class="when">Pearsall · EIN 74-1461220</span></td><td class="num">$4.6M</td><td class="num">$5.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=743019849">St. Marks Medical Center</a><br><span class="when">La Grange · EIN 74-3019849 · different periods</span></td><td class="num">$1.8M</td><td class="num">$240K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=742323822">Yoakum Community Hospital</a><br><span class="when">Yoakum · EIN 74-2323822</span></td><td class="num">$1.5M</td><td class="num">$1.8M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=741471231">Falls Community Hospital And Clinic</a><br><span class="when">Marlin · EIN 74-1471231 · different periods</span></td><td class="num">$487K</td><td class="num">$459K</td><td class="nowrap">2023-08-31</td></tr>
+        <tr><td><a href="/hospitals/#h=742761145">Madison St. Joseph Health Center</a><br><span class="when">Madisonville · EIN 74-2761145</span></td><td class="num">$826K</td><td class="num">$2.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=452230827">Swisher Memorial Healthcare System</a><br><span class="when">Tulia · EIN 45-2230827</span></td><td class="num">$837K</td><td class="num">$1.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=742759890">Burleson St. Joseph Health Center</a><br><span class="when">Caldwell · EIN 74-2759890</span></td><td class="num">$755K</td><td class="num">$1.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=750703337">Parmer County Community Hospital</a><br><span class="when">Friona · EIN 75-0703337</span></td><td class="num">$1.2M</td><td class="num">$1.2M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=260335902">St. Lukes Lakeside Hospital</a><br><span class="when">The Woodlands · EIN 26-0335902</span></td><td class="num">$279K</td><td class="num">$474K</td><td class="nowrap">2023-06-30</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Query Texas hospitals with DuckDB</h2>
+<pre><code>SELECT hospital_name, ein,
+       sched_h_financial_assistance_at_cost::BIGINT AS irs_7a_net,
+       hcris_charity_care_cost::BIGINT AS cms_s10_line23,
+       charity_gap::BIGINT AS cms_minus_irs
+FROM &#x27;https://troveproject.com/data/community_benefit_gap_2022.parquet&#x27;
+WHERE state = &#x27;TX&#x27; AND period_aligned
+ORDER BY abs(charity_gap) DESC NULLS LAST;</code></pre>
+  <p>Or install the <a href="/skills/hcris-analyst/"><code>hcris-analyst</code> Claude Code skill</a> and ask: <em>"Which Texas hospitals have the largest difference between IRS Schedule H 7a and CMS S-10 line 23?"</em></p>
+
+  <h2>Browse another state</h2>
+  <ul class="yearnav">
+    <li><a href="/hospitals/alaska/">AK</a></li>
+    <li><a href="/hospitals/alabama/">AL</a></li>
+    <li><a href="/hospitals/arkansas/">AR</a></li>
+    <li><a href="/hospitals/arizona/">AZ</a></li>
+    <li><a href="/hospitals/california/">CA</a></li>
+    <li><a href="/hospitals/colorado/">CO</a></li>
+    <li><a href="/hospitals/connecticut/">CT</a></li>
+    <li><a href="/hospitals/district-of-columbia/">DC</a></li>
+    <li><a href="/hospitals/delaware/">DE</a></li>
+    <li><a href="/hospitals/florida/">FL</a></li>
+    <li><a href="/hospitals/georgia/">GA</a></li>
+    <li><a href="/hospitals/hawaii/">HI</a></li>
+    <li><a href="/hospitals/iowa/">IA</a></li>
+    <li><a href="/hospitals/idaho/">ID</a></li>
+    <li><a href="/hospitals/illinois/">IL</a></li>
+    <li><a href="/hospitals/indiana/">IN</a></li>
+    <li><a href="/hospitals/kansas/">KS</a></li>
+    <li><a href="/hospitals/kentucky/">KY</a></li>
+    <li><a href="/hospitals/louisiana/">LA</a></li>
+    <li><a href="/hospitals/massachusetts/">MA</a></li>
+    <li><a href="/hospitals/maryland/">MD</a></li>
+    <li><a href="/hospitals/maine/">ME</a></li>
+    <li><a href="/hospitals/michigan/">MI</a></li>
+    <li><a href="/hospitals/minnesota/">MN</a></li>
+    <li><a href="/hospitals/missouri/">MO</a></li>
+    <li><a href="/hospitals/mississippi/">MS</a></li>
+    <li><a href="/hospitals/montana/">MT</a></li>
+    <li><a href="/hospitals/north-carolina/">NC</a></li>
+    <li><a href="/hospitals/north-dakota/">ND</a></li>
+    <li><a href="/hospitals/nebraska/">NE</a></li>
+    <li><a href="/hospitals/new-hampshire/">NH</a></li>
+    <li><a href="/hospitals/new-jersey/">NJ</a></li>
+    <li><a href="/hospitals/new-mexico/">NM</a></li>
+    <li><a href="/hospitals/nevada/">NV</a></li>
+    <li><a href="/hospitals/new-york/">NY</a></li>
+    <li><a href="/hospitals/ohio/">OH</a></li>
+    <li><a href="/hospitals/oklahoma/">OK</a></li>
+    <li><a href="/hospitals/oregon/">OR</a></li>
+    <li><a href="/hospitals/pennsylvania/">PA</a></li>
+    <li><a href="/hospitals/rhode-island/">RI</a></li>
+    <li><a href="/hospitals/south-carolina/">SC</a></li>
+    <li><a href="/hospitals/south-dakota/">SD</a></li>
+    <li><a href="/hospitals/tennessee/">TN</a></li>
+    <li><strong>TX</strong></li>
+    <li><a href="/hospitals/utah/">UT</a></li>
+    <li><a href="/hospitals/virginia/">VA</a></li>
+    <li><a href="/hospitals/vermont/">VT</a></li>
+    <li><a href="/hospitals/washington/">WA</a></li>
+    <li><a href="/hospitals/wisconsin/">WI</a></li>
+    <li><a href="/hospitals/west-virginia/">WV</a></li>
+    <li><a href="/hospitals/wyoming/">WY</a></li>
+  </ul>
+
+  <footer>
+    <p><a href="/hospitals/">← All hospital reporting</a> · <a href="/notes/charity-care-gap/">Method note</a> · <a href="/docs/hcris/">What is HCRIS?</a> · <a href="/docs/schedule-h/">What is Schedule H?</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
+    <p>Page updated December 10, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical, legal, or financial advice. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>Sources: CMS HCRIS Hospital Cost Reports (form 2552-10, FY2022–FY2023), IRS Form 990 e-file (Schedule H, TY2022), Community Benefit Insight CCN↔EIN crosswalk, and CDC/ATSDR Social Vulnerability Index 2022.</p>
+  </footer>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

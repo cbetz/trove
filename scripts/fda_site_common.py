@@ -204,20 +204,33 @@ def breadcrumbs(items: list[tuple[str, str]]) -> dict:
     }
 
 
-_FDA_URL_BLOCK_RE = re.compile(
-    r"[ \t]*<url>\s*<loc>" + re.escape(SITE) + r"/drugs/[a-z0-9-]+/</loc>.*?</url>[ \t]*\n?",
-    re.S,
-)
+def faq_jsonld(items: list[tuple[str, str]]) -> dict:
+    """``[(question, answer), ...]`` -> a schema.org FAQPage node."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": a},
+            }
+            for q, a in items
+        ],
+    }
 
 
-def update_sitemap(entries: list[tuple[str, str, str, str]]) -> int:
-    """Regenerate the sitemap entries under ``/drugs/<something>/``.
+def update_sitemap_section(prefix: str, entries: list[tuple[str, str, str, str]]) -> int:
+    """Regenerate sitemap entries matching ``{prefix}<slug>/``.
 
-    ``entries`` is ``(path, lastmod, changefreq, priority)`` for every page the
-    FDA scripts generate: per-drug pages, per-year lists, statistics and the
-    compilation page. Every other entry, ``/drugs/`` itself included, is kept
-    byte for byte: the rest of the sitemap is maintained by hand.
+    ``prefix`` is e.g. ``"/drugs/"`` or ``"/hospitals/"``. Only child paths
+    under ``prefix`` are replaced; ``prefix`` itself and every other entry in
+    ``web/sitemap.xml`` are kept byte for byte.
     """
+    pattern = re.compile(
+        r"[ \t]*<url>\s*<loc>" + re.escape(SITE + prefix) + r"[a-z0-9-]+/</loc>.*?</url>[ \t]*\n?",
+        re.S,
+    )
     blocks = "".join(
         "  <url>\n"
         f"    <loc>{SITE}{path}</loc>\n"
@@ -230,10 +243,15 @@ def update_sitemap(entries: list[tuple[str, str, str, str]]) -> int:
     text = SITEMAP.read_text()
     if "</urlset>" not in text:
         raise SystemExit(f"{SITEMAP} has no </urlset>; refusing to rewrite it")
-    text = _FDA_URL_BLOCK_RE.sub("", text)
+    text = pattern.sub("", text)
     text = text.replace("</urlset>", blocks + "</urlset>", 1)
     SITEMAP.write_text(text)
     return len(entries)
+
+
+def update_sitemap(entries: list[tuple[str, str, str, str]]) -> int:
+    """Regenerate the sitemap entries under ``/drugs/<something>/``."""
+    return update_sitemap_section("/drugs/", entries)
 
 
 def splice(text: str, marker: str, replacement: str) -> str:
@@ -246,65 +264,91 @@ def splice(text: str, marker: str, replacement: str) -> str:
     return f"{head}{start}\n{replacement}\n{end}{tail}"
 
 
+TOPNAV_CSS = (
+    "    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; "
+    "gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); "
+    "font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }\n"
+    "    .topnav a { text-decoration: none; color: var(--muted); }\n"
+    "    .topnav a:hover { color: var(--fg); opacity: 1; }\n"
+    "    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }\n"
+    "    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }\n"
+    "    .topnav .nav-gh { color: var(--fg); }\n"
+)
+
+TOPNAV_HTML = (
+    '  <nav class="topnav" aria-label="Site">\n'
+    '    <a class="brand" href="/">trove</a>\n'
+    '    <span class="nav-links">'
+    '<a href="/hospitals/">Hospitals</a>'
+    '<a href="/drugs/">Drugs</a>'
+    '<a href="/notes/">Notes</a>'
+    '<a href="/docs/">Docs</a>'
+    '<a href="/skills/">Skills</a>'
+    f'<a class="nav-gh" href="{REPO_URL}">★ GitHub</a>'
+    "</span>\n"
+    "  </nav>"
+)
+
 # Shared look: the same variables and type as the hand-written pages.
-BASE_CSS = """
-    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
-    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
-    * { box-sizing: border-box; }
-    body { margin: 0 auto; padding: 4rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
-    body.wide { max-width: 68rem; }
-    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
-    .breadcrumb a { text-decoration: none; }
-    .breadcrumb a:hover { text-decoration: underline; }
-    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }
-    .subtitle { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }
-    .lead { font-size: 1.02rem; margin: 0 0 1rem; }
-    h2 { font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }
-    h3 { font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
-    p, li, h1, h2, h3, dd { overflow-wrap: anywhere; }
-    td, th { overflow-wrap: break-word; }
-    td.use { min-width: 16rem; }
-    td.flags { min-width: 9rem; }
-    a { color: inherit; }
-    a:hover { opacity: 0.7; }
-    code { background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }
-    pre { background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }
-    pre code { background: none; padding: 0; }
-    .muted { color: var(--muted); }
-    .note { color: var(--muted); font-size: 0.9em; }
-    .callout { border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }
-    .callout p:first-child { margin-top: 0; }
-    .callout p:last-child { margin-bottom: 0; }
-    .facts { border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }
-    .facts div { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
-    .facts div:last-child { border-bottom: 0; }
-    .facts dt { color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }
-    .facts dd { margin: 0; }
-    .links { list-style: none; padding: 0; margin: 0; }
-    .links li { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
-    .links li:last-child { border-bottom: 0; }
-    .links .what { display: block; color: var(--muted); font-size: 0.85em; }
-    .related { list-style: none; padding: 0; margin: 0; }
-    .related li { padding: 0.3rem 0; }
-    .when { color: var(--muted); font-size: 0.85em; }
-    .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }
-    table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
-    caption { caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }
-    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }
-    th { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }
-    tbody tr:last-child td { border-bottom: 0; }
-    tbody tr:hover { background: var(--row-hover); }
-    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    td.nowrap { white-space: nowrap; }
-    .yearnav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }
-    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
-    footer p { margin: 0 0 0.5rem; }
-    @media (max-width: 640px) {
-      body { padding-top: 2.5rem; }
-      h1 { font-size: 1.65rem; }
-      .facts div { flex-direction: column; gap: 0.1rem; }
-      .facts dt { min-width: auto; }
-    }
+BASE_CSS = f"""
+    :root {{ color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }}
+    @media (prefers-color-scheme: dark) {{ :root {{ --bg: #111111; --fg: #f2f2f2; --muted: #adadad; }} }}
+    * {{ box-sizing: border-box; }}
+    body {{ margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }}
+    body.wide {{ max-width: 68rem; }}
+{TOPNAV_CSS.rstrip()}
+    .breadcrumb {{ color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }}
+    .breadcrumb a {{ text-decoration: none; }}
+    .breadcrumb a:hover {{ text-decoration: underline; }}
+    h1 {{ font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }}
+    .subtitle {{ color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }}
+    .lead {{ font-size: 1.02rem; margin: 0 0 1rem; }}
+    h2 {{ font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }}
+    h3 {{ font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }}
+    p, li, h1, h2, h3, dd {{ overflow-wrap: anywhere; }}
+    td, th {{ overflow-wrap: break-word; }}
+    td.use {{ min-width: 16rem; }}
+    td.flags {{ min-width: 9rem; }}
+    a {{ color: inherit; }}
+    a:hover {{ opacity: 0.7; }}
+    code {{ background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }}
+    pre {{ background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }}
+    pre code {{ background: none; padding: 0; }}
+    .muted {{ color: var(--muted); }}
+    .note {{ color: var(--muted); font-size: 0.9em; }}
+    .callout {{ border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }}
+    .callout p:first-child {{ margin-top: 0; }}
+    .callout p:last-child {{ margin-bottom: 0; }}
+    .facts {{ border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }}
+    .facts div {{ display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }}
+    .facts div:last-child {{ border-bottom: 0; }}
+    .facts dt {{ color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }}
+    .facts dd {{ margin: 0; }}
+    .links {{ list-style: none; padding: 0; margin: 0; }}
+    .links li {{ padding: 0.55rem 0; border-bottom: 1px solid var(--border); }}
+    .links li:last-child {{ border-bottom: 0; }}
+    .links .what {{ display: block; color: var(--muted); font-size: 0.85em; }}
+    .related {{ list-style: none; padding: 0; margin: 0; }}
+    .related li {{ padding: 0.3rem 0; }}
+    .when {{ color: var(--muted); font-size: 0.85em; }}
+    .scroll {{ overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }}
+    table {{ border-collapse: collapse; width: 100%; font-size: 0.88em; }}
+    caption {{ caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }}
+    th, td {{ text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }}
+    th {{ font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }}
+    tbody tr:last-child td {{ border-bottom: 0; }}
+    tbody tr:hover {{ background: var(--row-hover); }}
+    td.num, th.num {{ text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }}
+    td.nowrap {{ white-space: nowrap; }}
+    .yearnav {{ display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }}
+    footer {{ margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }}
+    footer p {{ margin: 0 0 0.5rem; }}
+    @media (max-width: 640px) {{
+      body {{ padding-top: 1.5rem; }}
+      h1 {{ font-size: 1.65rem; }}
+      .facts div {{ flex-direction: column; gap: 0.1rem; }}
+      .facts dt {{ min-width: auto; }}
+    }}
 """
 
 
@@ -354,6 +398,7 @@ def page_shell(
   <style>{BASE_CSS}  </style>
 </head>
 <body{' class="wide"' if wide else ""}>
+{TOPNAV_HTML}
   <p class="breadcrumb">{crumbs_html}</p>
 
 {body}
@@ -370,6 +415,6 @@ def page_shell(
 
 
 def standard_footer(modified: str, extra: str = "") -> str:
-    return f"""    <p><a href="/drugs/">← FDA drug approvals</a> · <a href="/drugs/statistics/">Approval statistics</a> · <a href="/drugs/compilation/">Download the data</a> · <a href="/">trove home</a> · <a href="{REPO_URL}">Source on GitHub</a></p>
+    return f"""    <p><a href="/drugs/">← FDA drug approvals</a> · <a href="/drugs/statistics/">Approval statistics</a> · <a href="/drugs/compilation/">Download the data</a> · <a href="/">trove home</a> · <a href="{REPO_URL}">★ Star on GitHub</a></p>
 {extra}    <p>Page updated {esc(fmt_date_long(modified))}. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical advice; FDA's own documents are the source of truth. Corrections: <a href="{REPO_URL}/issues">github.com/cbetz/trove/issues</a>.</p>
     <p>Source: U.S. Food and Drug Administration. U.S. government work, public domain.</p>"""

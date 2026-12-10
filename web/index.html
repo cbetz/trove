@@ -3,23 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>trove: public healthcare filings, parsed and side by side</title>
-  <meta name="description" content="Open-source lookup tools for public-domain healthcare data. Hospital charity care: IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23, side by side for 2,099 matched nonprofit hospital systems, tax year 2022. Also 331 FDA novel drug approvals, 2021–2026.">
+  <title>trove: public U.S. healthcare filings, parsed and queryable</title>
+  <meta name="description" content="Open-source lookup tools, Parquet files, and Claude Code skills for public U.S. healthcare data: hospital charity care (IRS 990 Schedule H vs CMS S-10, 2,099 systems) and 331 FDA novel drug approvals (1985–2026).">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="text/markdown" href="/index.md">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="trove: public healthcare filings, parsed and side by side">
-  <meta property="og:description" content="Open-source lookup tools for public-domain healthcare data. Hospital charity care: IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23, side by side for 2,099 matched nonprofit hospital systems, tax year 2022. Also 331 FDA novel drug approvals, 2021–2026.">
+  <meta property="og:title" content="trove: public U.S. healthcare filings, parsed and queryable">
+  <meta property="og:description" content="Open-source lookup tools, Parquet files, and Claude Code skills for public U.S. healthcare data: hospital charity care (IRS 990 Schedule H vs CMS S-10, 2,099 systems) and 331 FDA novel drug approvals (1985–2026).">
   <meta property="og:url" content="https://troveproject.com/">
-  <meta property="og:image" content="https://troveproject.com/og-20261119.jpg">
-  <meta property="og:image:secure_url" content="https://troveproject.com/og-20261119.jpg">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:secure_url" content="https://troveproject.com/og-20261209.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="trove — reference tools for underused public healthcare data.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="trove: public healthcare filings, parsed and side by side">
-  <meta name="twitter:description" content="Open-source lookup tools for public-domain healthcare data. Hospital charity care: IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23, side by side for 2,099 matched nonprofit hospital systems, tax year 2022. Also 331 FDA novel drug approvals, 2021–2026.">
-  <meta name="twitter:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta name="twitter:title" content="trove: public U.S. healthcare filings, parsed and queryable">
+  <meta name="twitter:description" content="Open-source lookup tools, Parquet files, and Claude Code skills for public U.S. healthcare data: hospital charity care (IRS 990 Schedule H vs CMS S-10) and 331 FDA novel drug approvals (2021–2026).">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
   <meta name="twitter:image:alt" content="trove — reference tools for underused public healthcare data.">
   <link rel="canonical" href="https://troveproject.com/">
   <script type="application/ld+json">
@@ -80,12 +81,18 @@
     * { box-sizing: border-box; }
     body {
       margin: 0 auto;
-      padding: 4rem 1.5rem 6rem;
+      padding: 2.25rem 1.5rem 6rem;
       max-width: 44rem;
       font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       background: var(--bg);
       color: var(--fg);
     }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
     h1 { font-size: 2.75rem; margin: 0 0 0.5rem; letter-spacing: -0.03em; font-weight: 700; }
     .tagline { color: var(--muted); margin: 0 0 2rem; font-size: 1.1rem; }
     section { margin-top: 3rem; }
@@ -119,6 +126,10 @@
   </style>
 </head>
 <body>
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
   <header>
     <h1>trove</h1>
     <p class="tagline">Public healthcare data that's usually unusable — parsed, joined, and queryable. Look it up, or ask Claude.</p>
@@ -142,7 +153,7 @@
         <p class="area-sub">A lookup of 2,099 matched nonprofit hospital systems showing the financial-assistance figure on the IRS Form 990 (Schedule H line 7a) next to the charity-care figure on the CMS cost report (Worksheet S-10 line 23), with the components of each and links to both filings. A ranked index covers the 493 hospitals, in 48 states, where one facility files both for the same fiscal period.</p>
       </a>
       <a class="area" href="/drugs/">
-        <span class="area-tag">FDA · 1985–2025</span>
+        <span class="area-tag">FDA · 1985–2026</span>
         <p class="area-title">FDA drug approvals</p>
         <p class="area-sub">Look up any of 331 FDA novel drug approvals from 2021–2026 (295 from CDER, 36 from CBER) and find the approval package — sponsor, application number, key dates, review designation, the FDA-approved label, the approval letter and FDA's review documents. Every CDER novel approval since 1985 is listed by year, with approval statistics and a CSV download. Then ask Claude to read them.</p>
       </a>

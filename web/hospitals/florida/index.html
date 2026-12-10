@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Florida nonprofit hospital charity care: IRS 990 vs CMS S-10 | trove</title>
+  <meta name="description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Florida (tax year 2022).">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://troveproject.com/hospitals/florida/">
+  <link rel="alternate" type="text/markdown" href="/hospitals/florida/index.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Florida nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta property="og:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Florida (tax year 2022).">
+  <meta property="og:url" content="https://troveproject.com/hospitals/florida/">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Florida nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta name="twitter:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Florida (tax year 2022).">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Florida nonprofit hospital charity care: IRS Schedule H vs CMS S-10 (TY2022)",
+    "description": "Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Florida (tax year 2022).",
+    "url": "https://troveproject.com/hospitals/florida/",
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "creator": {
+      "@type": "Person",
+      "name": "Chris Betz",
+      "url": "https://cbetz.com",
+      "sameAs": [
+        "https://cbetz.com",
+        "https://x.com/thechrisbetz",
+        "https://github.com/cbetz"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "trove",
+      "url": "https://troveproject.com/"
+    },
+    "temporalCoverage": "2022/2023",
+    "spatialCoverage": "Florida, United States",
+    "dateModified": "2026-12-10",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/vnd.apache.parquet",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "trove",
+        "item": "https://troveproject.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hospital reporting",
+        "item": "https://troveproject.com/hospitals/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Florida",
+        "item": "https://troveproject.com/hospitals/florida/"
+      }
+    ]
+  }
+]
+  </script>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    body.wide { max-width: 68rem; }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
+    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
+    .breadcrumb a { text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }
+    .subtitle { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }
+    .lead { font-size: 1.02rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }
+    h3 { font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
+    p, li, h1, h2, h3, dd { overflow-wrap: anywhere; }
+    td, th { overflow-wrap: break-word; }
+    td.use { min-width: 16rem; }
+    td.flags { min-width: 9rem; }
+    a { color: inherit; }
+    a:hover { opacity: 0.7; }
+    code { background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }
+    pre { background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .muted { color: var(--muted); }
+    .note { color: var(--muted); font-size: 0.9em; }
+    .callout { border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }
+    .callout p:first-child { margin-top: 0; }
+    .callout p:last-child { margin-bottom: 0; }
+    .facts { border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }
+    .facts div { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+    .facts div:last-child { border-bottom: 0; }
+    .facts dt { color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }
+    .facts dd { margin: 0; }
+    .links { list-style: none; padding: 0; margin: 0; }
+    .links li { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+    .links li:last-child { border-bottom: 0; }
+    .links .what { display: block; color: var(--muted); font-size: 0.85em; }
+    .related { list-style: none; padding: 0; margin: 0; }
+    .related li { padding: 0.3rem 0; }
+    .when { color: var(--muted); font-size: 0.85em; }
+    .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
+    caption { caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: var(--row-hover); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    .yearnav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
+    footer p { margin: 0 0 0.5rem; }
+    @media (max-width: 640px) {
+      body { padding-top: 1.5rem; }
+      h1 { font-size: 1.65rem; }
+      .facts div { flex-direction: column; gap: 0.1rem; }
+      .facts dt { min-width: auto; }
+    }
+  </style>
+</head>
+<body class="wide">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
+  <p class="breadcrumb"><a href="/">trove</a> / <a href="/hospitals/">Hospital reporting</a> / Florida</p>
+
+  <header>
+    <h1>Florida nonprofit hospital charity care</h1>
+    <p class="subtitle">71 matched nonprofit hospital systems · 29 in the ranked single-facility index · tax year 2022</p>
+  </header>
+
+  <p class="lead">trove matches <strong>71 nonprofit hospital systems in Florida</strong> across IRS Form 990 Schedule H (tax year 2022) and CMS Medicare cost reports (Worksheet S-10, FY2022–FY2023). 65 have both figures reported, and 29 meet the single-facility, same-period criteria for the ranked index.</p>
+  <p class="callout">Among the 29 ranked single-facility hospitals in Florida, 10 list direct offsetting revenue in IRS line 7a column (d) and 20 report an amount on CMS Worksheet S-10 line 5. The two lines are defined differently, so they can differ even when both filings are completed correctly. A missing figure is published as not reported, never $0.</p>
+
+  <h2>Ranked single-facility hospitals in Florida (29)</h2>
+  <p class="note">One cost report under the EIN, fiscal periods ending within one month of each other, both figures at least $1M, and total expenses within 5%. Click any hospital for filing components and source links.</p>
+  <div class="scroll">
+    <table>
+      <caption>Florida hospitals in the TY2022 ranked index, ordered by national dollar-difference rank.</caption>
+      <thead><tr><th class="num">#</th><th>Hospital</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th class="num">CMS − IRS</th><th class="num">% of larger</th></tr></thead>
+      <tbody>
+        <tr><td class="num">2</td><td><a href="/hospitals/tampa-general-hospital/">Tampa General Hospital</a><br><span class="when">Tampa · EIN 59-3458145</span></td><td class="num">$51.0M</td><td class="num">$102.2M</td><td class="num">+$51.2M</td><td class="num">50%</td></tr>
+        <tr><td class="num">5</td><td><a href="/hospitals/st-josephs-hospital/">St. Josephs Hospital</a><br><span class="when">Tampa · EIN 59-0774199</span></td><td class="num">$24.3M</td><td class="num">$56.8M</td><td class="num">+$32.5M</td><td class="num">57%</td></tr>
+        <tr><td class="num">16</td><td><a href="/hospitals/baptist-medical-center/">Baptist Medical Center</a><br><span class="when">Jacksonville · EIN 59-0747311</span></td><td class="num">$34.8M</td><td class="num">$52.6M</td><td class="num">+$17.8M</td><td class="num">34%</td></tr>
+        <tr><td class="num">25</td><td><a href="/hospitals/bayfront-health-st-petersburg/">Bayfront Health St. Petersburg</a><br><span class="when">St Petersburg · EIN 84-5074208</span></td><td class="num">$4.4M</td><td class="num">$17.6M</td><td class="num">+$13.2M</td><td class="num">75%</td></tr>
+        <tr><td class="num">34</td><td><a href="/hospitals/st-anthonys-hospital/">St. Anthonys Hospital</a><br><span class="when">St Petersburg · EIN 59-2043026</span></td><td class="num">$10.9M</td><td class="num">$22.1M</td><td class="num">+$11.2M</td><td class="num">51%</td></tr>
+        <tr><td class="num">38</td><td><a href="/hospitals/boca-raton-regional-hospital/">Boca Raton Regional Hospital</a><br><span class="when">Boca Raton · EIN 59-1006663</span></td><td class="num">$14.4M</td><td class="num">$4.3M</td><td class="num">−$10.1M</td><td class="num">70%</td></tr>
+        <tr><td class="num">73</td><td><a href="/hospitals/winter-haven-hospital/">Winter Haven Hospital</a><br><span class="when">Winter Haven · EIN 59-0724462</span></td><td class="num">$10.8M</td><td class="num">$17.7M</td><td class="num">+$6.9M</td><td class="num">39%</td></tr>
+        <tr><td class="num">77</td><td><a href="/hospitals/ascension-st-vincents-riverside/">Ascension St. Vincents Riverside</a><br><span class="when">Jacksonville · EIN 59-0624449</span></td><td class="num">$7.2M</td><td class="num">$14.0M</td><td class="num">+$6.7M</td><td class="num">48%</td></tr>
+        <tr><td class="num">90</td><td><a href="/hospitals/ascension-st-vincents-southside-ho/">Ascension St. Vincents Southside Ho</a><br><span class="when">Jacksonville · EIN 26-0479484</span></td><td class="num">$5.5M</td><td class="num">$11.1M</td><td class="num">+$5.5M</td><td class="num">50%</td></tr>
+        <tr><td class="num">93</td><td><a href="/hospitals/south-florida-baptist-hospital/">South Florida Baptist Hospital</a><br><span class="when">Plant City · EIN 59-0594631</span></td><td class="num">$4.4M</td><td class="num">$9.7M</td><td class="num">+$5.3M</td><td class="num">55%</td></tr>
+        <tr><td class="num">125</td><td><a href="/hospitals/orlando-health-south-lake-hospital/">Orlando Health South Lake Hospital</a><br><span class="when">Clermont · EIN 59-3322533</span></td><td class="num">$12.9M</td><td class="num">$17.1M</td><td class="num">+$4.3M</td><td class="num">25%</td></tr>
+        <tr><td class="num">141</td><td><a href="/hospitals/adventhealth-wesley-chapel/">Adventhealth Wesley Chapel</a><br><span class="when">Wesley Chapel · EIN 20-8488713</span></td><td class="num">$7.4M</td><td class="num">$11.0M</td><td class="num">+$3.6M</td><td class="num">32%</td></tr>
+        <tr><td class="num">149</td><td><a href="/hospitals/jupiter-medical-center/">Jupiter Medical Center</a><br><span class="when">Jupiter · EIN 59-1460239</span></td><td class="num">$6.4M</td><td class="num">$3.1M</td><td class="num">−$3.3M</td><td class="num">51%</td></tr>
+        <tr><td class="num">153</td><td><a href="/hospitals/adventhealth-daytona-beach/">Adventhealth Daytona Beach</a><br><span class="when">Daytona · EIN 59-0973502</span></td><td class="num">$18.0M</td><td class="num">$14.8M</td><td class="num">−$3.2M</td><td class="num">18%</td></tr>
+        <tr><td class="num">157</td><td><a href="/hospitals/ascension-st-vincents-clay-county/">Ascension St. Vincents Clay County</a><br><span class="when">Middleburg · EIN 46-1523194</span></td><td class="num">$3.0M</td><td class="num">$6.1M</td><td class="num">+$3.1M</td><td class="num">51%</td></tr>
+        <tr><td class="num">160</td><td><a href="/hospitals/baptist-medical-center-beaches/">Baptist Medical Center-Beaches</a><br><span class="when">Jacksonville Beach · EIN 59-2980620</span></td><td class="num">$2.5M</td><td class="num">$5.4M</td><td class="num">+$2.9M</td><td class="num">54%</td></tr>
+        <tr><td class="num">165</td><td><a href="/hospitals/bartow-regional-medical-center/">Bartow Regional Medical Center</a><br><span class="when">Bartow · EIN 47-5387418</span></td><td class="num">$2.4M</td><td class="num">$5.1M</td><td class="num">+$2.7M</td><td class="num">53%</td></tr>
+        <tr><td class="num">182</td><td><a href="/hospitals/adventhealth-north-pinellas/">Adventhealth - North Pinellas</a><br><span class="when">Tarpon Springs · EIN 59-0898901</span></td><td class="num">$5.8M</td><td class="num">$8.2M</td><td class="num">+$2.4M</td><td class="num">29%</td></tr>
+        <tr><td class="num">190</td><td><a href="/hospitals/adventhealth-waterman/">Adventhealth Waterman</a><br><span class="when">Tavares · EIN 59-3140669</span></td><td class="num">$14.3M</td><td class="num">$16.5M</td><td class="num">+$2.3M</td><td class="num">14%</td></tr>
+        <tr><td class="num">214</td><td><a href="/hospitals/baptist-medical-ctr-nassau/">Baptist Medical Ctr-Nassau</a><br><span class="when">Fernandina Beach · EIN 59-3234721</span></td><td class="num">$1.4M</td><td class="num">$3.3M</td><td class="num">+$1.9M</td><td class="num">59%</td></tr>
+        <tr><td class="num">249</td><td><a href="/hospitals/adventhealth-zephyrhills/">Adventhealth Zephyrhills</a><br><span class="when">Zephyrhills · EIN 59-2108057</span></td><td class="num">$6.8M</td><td class="num">$8.5M</td><td class="num">+$1.6M</td><td class="num">19%</td></tr>
+        <tr><td class="num">275</td><td><a href="/hospitals/naples-community-hospital/">Naples Community Hospital</a><br><span class="when">Naples · EIN 59-0694358</span></td><td class="num">$27.7M</td><td class="num">$26.4M</td><td class="num">−$1.3M</td><td class="num">5%</td></tr>
+        <tr><td class="num">293</td><td><a href="/hospitals/adventhealth-new-smyrna-beach/">Adventhealth New Smyrna Beach</a><br><span class="when">New Smyrna Beach · EIN 47-3793197</span></td><td class="num">$4.6M</td><td class="num">$5.8M</td><td class="num">+$1.1M</td><td class="num">20%</td></tr>
+        <tr><td class="num">387</td><td><a href="/hospitals/adventhealth-fish-memorial/">Adventhealth Fish Memorial</a><br><span class="when">Orange City · EIN 59-3149293</span></td><td class="num">$9.5M</td><td class="num">$10.0M</td><td class="num">+$447K</td><td class="num">4%</td></tr>
+        <tr><td class="num">422</td><td><a href="/hospitals/adventhealth-deland/">Adventhealth Deland</a><br><span class="when">Deland · EIN 59-3256803</span></td><td class="num">$10.5M</td><td class="num">$10.2M</td><td class="num">−$300K</td><td class="num">3%</td></tr>
+        <tr><td class="num">465</td><td><a href="/hospitals/adventhealth-palm-coast/">Adventhealth Palm Coast</a><br><span class="when">Palm Coast · EIN 59-2951990</span></td><td class="num">$6.9M</td><td class="num">$7.0M</td><td class="num">+$94K</td><td class="num">1%</td></tr>
+        <tr><td class="num">489</td><td><a href="/hospitals/cape-canaveral-hospital-inc/">Cape Canaveral Hospital Inc</a><br><span class="when">Cocoa Beach · EIN 59-2477479</span></td><td class="num">$11.2M</td><td class="num">$11.2M</td><td class="num">+$42</td><td class="num">0%</td></tr>
+        <tr><td class="num">490</td><td><a href="/hospitals/viera-hospital-inc/">Viera Hospital Inc</a><br><span class="when">Viera · EIN 26-4019868</span></td><td class="num">$5.2M</td><td class="num">$5.2M</td><td class="num">+$22</td><td class="num">0%</td></tr>
+        <tr><td class="num">492</td><td><a href="/hospitals/medical-center-of-deltona/">Medical Center Of Deltona</a><br><span class="when">Deltona · EIN 84-2569909</span></td><td class="num">$2.7M</td><td class="num">$2.7M</td><td class="num">$0</td><td class="num">0%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Other matched nonprofit hospital systems in Florida (42)</h2>
+  <p class="note">Multi-hospital systems filed under one EIN, facilities under $1M on either line, non-aligned fiscal periods, or systems with one line not reported. Select any row to open its full breakdown in the interactive lookup.</p>
+  <div class="scroll">
+    <table>
+      <caption>Additional matched nonprofit hospital systems in Florida (TY2022).</caption>
+      <thead><tr><th>Hospital or system</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th>990 period end</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/hospitals/#h=591479658">Adventist Health SystemSunbelt Inc</a><br><span class="when">Orlando · EIN 59-1479658 · 3 CCNs</span></td><td class="num">$156.5M</td><td class="num">$219.8M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=590624458">University Of Miami Hosp &amp; Clinics</a><br><span class="when">Miami · EIN 59-0624458 · one line missing</span></td><td class="num">$8.6M</td><td class="num">not reported</td><td class="nowrap">2023-05-31</td></tr>
+        <tr><td><a href="/hospitals/#h=591726273">Orlando Health Inc</a><br><span class="when">Orlando · EIN 59-1726273 · 2 CCNs</span></td><td class="num">$72.6M</td><td class="num">$143.2M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=591943502">Uf Health Shands</a><br><span class="when">Gainesville · EIN 59-1943502</span></td><td class="num">$57.0M</td><td class="num">$70.4M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590910342">Baptist Hospital</a><br><span class="when">Miami · EIN 59-0910342</span></td><td class="num">$69.1M</td><td class="num">$27.3M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=593238634">Moffitt Cancer Center</a><br><span class="when">Tampa · EIN 59-3238634 · one line missing</span></td><td class="num">$26.7M</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590634434">Sacred Heart Health System Inc</a><br><span class="when">Pensacola · EIN 59-0634434 · 4 CCNs</span></td><td class="num">$60.3M</td><td class="num">$79.4M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=592650456">Lakeland Regional Med Ctr</a><br><span class="when">Lakeland · EIN 59-2650456</span></td><td class="num">$15.6M</td><td class="num">$49.3M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=591113901">University Community Hospital Inc</a><br><span class="when">Tampa · EIN 59-1113901 · 2 CCNs</span></td><td class="num">$36.3M</td><td class="num">$40.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=592142859">Shands Jacksonville Medical Center</a><br><span class="when">Jacksonville · EIN 59-2142859</span></td><td class="num">$11.4M</td><td class="num">$59.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590624424">Mount Sinai Medical Center Of Florid</a><br><span class="when">Miami Beach · EIN 59-0624424</span></td><td class="num">$42.0M</td><td class="num">$18.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=590624462">Morton Plant Hospital Association Inc</a><br><span class="when">Clearwater · EIN 59-0624462 · 2 CCNs</span></td><td class="num">$26.2M</td><td class="num">$43.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=591917016">Tallahassee Memorial Hospital</a><br><span class="when">Tallahassee · EIN 59-1917016</span></td><td class="num">$18.8M</td><td class="num">$16.3M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590657322">Baptist Health Care Inc</a><br><span class="when">Pensacola · EIN 59-0657322 · 2 CCNs</span></td><td class="num">$32.3M</td><td class="num">$33.7M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590624371">Holmes Regional Medical Center Inc</a><br><span class="when">Melbourne · EIN 59-0624371 · 2 CCNs</span></td><td class="num">$43.7M</td><td class="num">$43.7M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590872594">South Miami Hospital</a><br><span class="when">Miami · EIN 59-0872594</span></td><td class="num">$25.2M</td><td class="num">$10.3M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590638499">Nicklaus Childrens Hospital</a><br><span class="when">Miami · EIN 59-0638499</span></td><td class="num">$137K</td><td class="num">$5.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=590683252">Johns Hopkins All Childrens Hospita</a><br><span class="when">St Petersburg · EIN 59-0683252 · one line missing</span></td><td class="num">$1.9M</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590791028">Holy Cross Hospital</a><br><span class="when">Fort Lauderdale · EIN 59-0791028</span></td><td class="num">$8.3M</td><td class="num">$9.0M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=592447554">Bethesda Hospital</a><br><span class="when">Boynton Beach · EIN 59-2447554</span></td><td class="num">$12.3M</td><td class="num">$11.9M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=650232993">Homestead Hospital</a><br><span class="when">Homestead · EIN 65-0232993</span></td><td class="num">$30.6M</td><td class="num">$21.9M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590855412">Trustees of Mease Hospital Inc</a><br><span class="when">Safety Harbor · EIN 59-0855412 · 2 CCNs</span></td><td class="num">$7.0M</td><td class="num">$17.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=522438452">West Kendall Baptist Hospital</a><br><span class="when">Miami · EIN 52-2438452</span></td><td class="num">$15.6M</td><td class="num">$7.4M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=824372339">Adventhealth Ocala</a><br><span class="when">Ocala · EIN 82-4372339 · different periods</span></td><td class="num">$14.2M</td><td class="num">$14.9M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=590675143">Flagler Hospital</a><br><span class="when">St Augustine · EIN 59-0675143</span></td><td class="num">$7.1M</td><td class="num">$4.8M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=800764192">Orlando Health-health Central Hospit</a><br><span class="when">Ocoee · EIN 80-0764192</span></td><td class="num">$24.7M</td><td class="num">$28.5M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=43775926">Doctors Hospital</a><br><span class="when">Coral Gables · EIN 04-3775926</span></td><td class="num">$9.4M</td><td class="num">$3.9M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590878982">Leesburg Regional Medical Center Inc</a><br><span class="when">Leesburg · EIN 59-0878982 · one line missing</span></td><td class="num">$3.9M</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=841793121">Adventhealth Heart Of Florida</a><br><span class="when">Davenport · EIN 84-1793121 · different periods</span></td><td class="num">$9.1M</td><td class="num">$9.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=593527036">The Villages Regional Hospital</a><br><span class="when">The Villages · EIN 59-3527036</span></td><td class="num">$3.0M</td><td class="num">$112K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=593650609">Ascension St. Vincents St. Johns Cou</a><br><span class="when">St Johns · EIN 59-3650609</span></td><td class="num">$1.2M</td><td class="num">$1.6M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=590624414">Miami Jewish Health Systems Inc.</a><br><span class="when">Miami · EIN 59-0624414 · one line missing</span></td><td class="num">not reported</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=591987355">Mariners Hospital</a><br><span class="when">Tavernier · EIN 59-1987355</span></td><td class="num">$3.6M</td><td class="num">$2.3M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=822567308">Adventhealth Dade City</a><br><span class="when">Dade City · EIN 82-2567308 · different periods</span></td><td class="num">$3.3M</td><td class="num">$4.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=821682066">Fishermens Hospital</a><br><span class="when">Marathon · EIN 82-1682066</span></td><td class="num">$1.5M</td><td class="num">$1.0M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=593202547">Ed Fraser Memorial Hospital</a><br><span class="when">Macclenny · EIN 59-3202547</span></td><td class="num">$324K</td><td class="num">$1.4M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=596031176">Doctors Memorial Hospital</a><br><span class="when">Bonifay · EIN 59-6031176 · one line missing</span></td><td class="num">$280K</td><td class="num">not reported</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=593122517">Doctors Memorial</a><br><span class="when">Perry · EIN 59-3122517</span></td><td class="num">$90K</td><td class="num">$475K</td><td class="nowrap">2023-05-31</td></tr>
+        <tr><td><a href="/hospitals/#h=592425149">Jay Hospital</a><br><span class="when">Jay · EIN 59-2425149</span></td><td class="num">$621K</td><td class="num">$1.1M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=592319288">Madison Memorial Hospital</a><br><span class="when">Madison · EIN 59-2319288</span></td><td class="num">$78K</td><td class="num">$90K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=593051173">Calhoun-liberty Hospital Assn</a><br><span class="when">Blountstown · EIN 59-3051173</span></td><td class="num">$227K</td><td class="num">$143K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=812946322">Ucf Lake Nona Hospital</a><br><span class="when">Orlando · EIN 81-2946322 · different periods</span></td><td class="num">$5.2M</td><td class="num">$4.9M</td><td class="nowrap">2023-06-30</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Query Florida hospitals with DuckDB</h2>
+<pre><code>SELECT hospital_name, ein,
+       sched_h_financial_assistance_at_cost::BIGINT AS irs_7a_net,
+       hcris_charity_care_cost::BIGINT AS cms_s10_line23,
+       charity_gap::BIGINT AS cms_minus_irs
+FROM &#x27;https://troveproject.com/data/community_benefit_gap_2022.parquet&#x27;
+WHERE state = &#x27;FL&#x27; AND period_aligned
+ORDER BY abs(charity_gap) DESC NULLS LAST;</code></pre>
+  <p>Or install the <a href="/skills/hcris-analyst/"><code>hcris-analyst</code> Claude Code skill</a> and ask: <em>"Which Florida hospitals have the largest difference between IRS Schedule H 7a and CMS S-10 line 23?"</em></p>
+
+  <h2>Browse another state</h2>
+  <ul class="yearnav">
+    <li><a href="/hospitals/alaska/">AK</a></li>
+    <li><a href="/hospitals/alabama/">AL</a></li>
+    <li><a href="/hospitals/arkansas/">AR</a></li>
+    <li><a href="/hospitals/arizona/">AZ</a></li>
+    <li><a href="/hospitals/california/">CA</a></li>
+    <li><a href="/hospitals/colorado/">CO</a></li>
+    <li><a href="/hospitals/connecticut/">CT</a></li>
+    <li><a href="/hospitals/district-of-columbia/">DC</a></li>
+    <li><a href="/hospitals/delaware/">DE</a></li>
+    <li><strong>FL</strong></li>
+    <li><a href="/hospitals/georgia/">GA</a></li>
+    <li><a href="/hospitals/hawaii/">HI</a></li>
+    <li><a href="/hospitals/iowa/">IA</a></li>
+    <li><a href="/hospitals/idaho/">ID</a></li>
+    <li><a href="/hospitals/illinois/">IL</a></li>
+    <li><a href="/hospitals/indiana/">IN</a></li>
+    <li><a href="/hospitals/kansas/">KS</a></li>
+    <li><a href="/hospitals/kentucky/">KY</a></li>
+    <li><a href="/hospitals/louisiana/">LA</a></li>
+    <li><a href="/hospitals/massachusetts/">MA</a></li>
+    <li><a href="/hospitals/maryland/">MD</a></li>
+    <li><a href="/hospitals/maine/">ME</a></li>
+    <li><a href="/hospitals/michigan/">MI</a></li>
+    <li><a href="/hospitals/minnesota/">MN</a></li>
+    <li><a href="/hospitals/missouri/">MO</a></li>
+    <li><a href="/hospitals/mississippi/">MS</a></li>
+    <li><a href="/hospitals/montana/">MT</a></li>
+    <li><a href="/hospitals/north-carolina/">NC</a></li>
+    <li><a href="/hospitals/north-dakota/">ND</a></li>
+    <li><a href="/hospitals/nebraska/">NE</a></li>
+    <li><a href="/hospitals/new-hampshire/">NH</a></li>
+    <li><a href="/hospitals/new-jersey/">NJ</a></li>
+    <li><a href="/hospitals/new-mexico/">NM</a></li>
+    <li><a href="/hospitals/nevada/">NV</a></li>
+    <li><a href="/hospitals/new-york/">NY</a></li>
+    <li><a href="/hospitals/ohio/">OH</a></li>
+    <li><a href="/hospitals/oklahoma/">OK</a></li>
+    <li><a href="/hospitals/oregon/">OR</a></li>
+    <li><a href="/hospitals/pennsylvania/">PA</a></li>
+    <li><a href="/hospitals/rhode-island/">RI</a></li>
+    <li><a href="/hospitals/south-carolina/">SC</a></li>
+    <li><a href="/hospitals/south-dakota/">SD</a></li>
+    <li><a href="/hospitals/tennessee/">TN</a></li>
+    <li><a href="/hospitals/texas/">TX</a></li>
+    <li><a href="/hospitals/utah/">UT</a></li>
+    <li><a href="/hospitals/virginia/">VA</a></li>
+    <li><a href="/hospitals/vermont/">VT</a></li>
+    <li><a href="/hospitals/washington/">WA</a></li>
+    <li><a href="/hospitals/wisconsin/">WI</a></li>
+    <li><a href="/hospitals/west-virginia/">WV</a></li>
+    <li><a href="/hospitals/wyoming/">WY</a></li>
+  </ul>
+
+  <footer>
+    <p><a href="/hospitals/">← All hospital reporting</a> · <a href="/notes/charity-care-gap/">Method note</a> · <a href="/docs/hcris/">What is HCRIS?</a> · <a href="/docs/schedule-h/">What is Schedule H?</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
+    <p>Page updated December 10, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical, legal, or financial advice. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>Sources: CMS HCRIS Hospital Cost Reports (form 2552-10, FY2022–FY2023), IRS Form 990 e-file (Schedule H, TY2022), Community Benefit Insight CCN↔EIN crosswalk, and CDC/ATSDR Social Vulnerability Index 2022.</p>
+  </footer>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

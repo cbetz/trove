@@ -7,17 +7,18 @@
   <meta name="description" content="Two Claude Code skills that turn natural-language questions into queries over real healthcare data: fda-analyst (FDA novel drug approvals 2021–2026) and hcris-analyst (CMS Cost Reports + IRS 990 Schedule H).">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="canonical" href="https://troveproject.com/skills/">
+  <link rel="alternate" type="text/markdown" href="/skills/index.md">
   <meta property="og:type" content="website">
   <meta property="og:title" content="trove — Claude Code skills for healthcare data">
   <meta property="og:description" content="Two Claude Code skills that turn natural-language questions into queries over real healthcare data: fda-analyst and hcris-analyst.">
   <meta property="og:url" content="https://troveproject.com/skills/">
-  <meta property="og:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="trove — Claude Code skills for healthcare data">
   <meta name="twitter:description" content="Two Claude Code skills that turn natural-language questions into queries over real healthcare data.">
-  <meta name="twitter:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
   <script type="application/ld+json">
 [
   {
@@ -72,6 +73,36 @@
     "license": "https://opensource.org/licenses/MIT",
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
     "description": "A Claude Code skill for U.S. nonprofit hospital financials. Queries CMS Medicare Cost Reports (HCRIS) and IRS Form 990 Schedule H side-by-side over published Parquet bundles using DuckDB."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a Claude Code skill?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A Claude Code skill is a folder of instructions and reference documents (SKILL.md plus references/) that teaches Claude how to query a dataset, interpret its fields, and cite primary source documents using tools Claude already has."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I install the trove Claude Code skills?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Run /plugin marketplace add anthropics/claude-plugins-community followed by /plugin install trove@claude-community in Claude Code, then restart Claude Code. Both fda-analyst and hcris-analyst ship in the trove plugin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use trove's healthcare data without Claude Code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. All published Parquet, CSV, and JSON bundles under troveproject.com/data/ can be queried directly over HTTPS with DuckDB, Python, R, or browsed on the website."
+        }
+      }
+    ]
   }
 ]
   </script>
@@ -90,7 +121,7 @@
     * { box-sizing: border-box; }
     body {
       margin: 0 auto;
-      padding: 4rem 1.5rem 6rem;
+      padding: 2.25rem 1.5rem 6rem;
       max-width: 44rem;
       font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       background: var(--bg);
@@ -138,9 +169,19 @@
     footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
     footer p { margin: 0 0 0.5rem; }
     @media (max-width: 640px) { h1 { font-size: 2.1rem; } }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
   </style>
 </head>
 <body>
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
   <p class="breadcrumb"><a href="/">trove</a> / Claude Code skills</p>
 
   <header>

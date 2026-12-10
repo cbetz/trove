@@ -39,4 +39,4 @@ This is FDA's Compilation of CDER NME and New Biologic Approvals, 1985–2025, a
 
 Excel to CSV and Parquet; lower-case column names; ISO dates; application numbers zero-padded to six digits; one added column, `days_receipt_to_approval`. All other values are FDA's text as written.
 
-Source: FDA file "2026 Compilation_of_CDER_NME_and_New_Biologic_Approvals_1985-2025.xlsx", dated May 12, 2026. Page: https://troveproject.com/drugs/compilation/ (updated 2026-11-26).
+Source: FDA file "2026 Compilation_of_CDER_NME_and_New_Biologic_Approvals_1985-2025.xlsx", dated May 12, 2026. Page: https://troveproject.com/drugs/compilation/ (updated 2026-12-10).

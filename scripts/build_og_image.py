@@ -35,7 +35,7 @@ from PIL import Image, ImageDraw, ImageFont
 INDEX_JSON = Path("web/data/charity_care_gap_index_2022.json")
 FDA_JSON = Path("web/data/fda_approvals_nme_recent.json")
 WEB_DIR = Path("web")
-FILENAME = "og-20261119.jpg"
+FILENAME = "og-20261209.jpg"
 JPG_OUT = WEB_DIR / FILENAME
 
 OG_SIZE = (1200, 630)  # 1.91:1 — the OG / X-card standard

@@ -12,13 +12,13 @@
   <meta property="og:title" content="FDA novel drug approvals in 2014">
   <meta property="og:description" content="Every novel drug FDA&#x27;s CDER approved in 2014: 41 new molecular entities and new biologics. Approval date, applicant, application number, review designation and approved use.">
   <meta property="og:url" content="https://troveproject.com/drugs/2014/">
-  <meta property="og:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FDA novel drug approvals in 2014">
   <meta name="twitter:description" content="Every novel drug FDA&#x27;s CDER approved in 2014: 41 new molecular entities and new biologics. Approval date, applicant, application number, review designation and approved use.">
-  <meta name="twitter:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
   <script type="application/ld+json">
 [
   {
@@ -47,7 +47,7 @@
       "name": "trove",
       "url": "https://troveproject.com/"
     },
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-10",
     "isBasedOn": "https://www.fda.gov/drugs/drug-approvals-and-databases/compilation-cder-new-molecular-entity-nme-drug-and-new-biologic-approvals"
   },
   {
@@ -80,8 +80,14 @@
     :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
     @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
     * { box-sizing: border-box; }
-    body { margin: 0 auto; padding: 4rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
     body.wide { max-width: 68rem; }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
     .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
     .breadcrumb a { text-decoration: none; }
     .breadcrumb a:hover { text-decoration: underline; }
@@ -129,7 +135,7 @@
     footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
     footer p { margin: 0 0 0.5rem; }
     @media (max-width: 640px) {
-      body { padding-top: 2.5rem; }
+      body { padding-top: 1.5rem; }
       h1 { font-size: 1.65rem; }
       .facts div { flex-direction: column; gap: 0.1rem; }
       .facts dt { min-width: auto; }
@@ -137,6 +143,10 @@
   </style>
 </head>
 <body class="wide">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
   <p class="breadcrumb"><a href="/">trove</a> / <a href="/drugs/">FDA drug approvals</a> / 2014</p>
 
   <header>
@@ -254,9 +264,9 @@
   <p>All 2014 rows are in <a href="/data/fda_nme_compilation.csv">fda_nme_compilation.csv</a> and <a href="/data/fda_nme_compilation.parquet">fda_nme_compilation.parquet</a> (filter <code>approval_year = 2014</code>). Column definitions are on the <a href="/drugs/compilation/">compilation page</a>.</p>
 
   <footer>
-    <p><a href="/drugs/">← FDA drug approvals</a> · <a href="/drugs/statistics/">Approval statistics</a> · <a href="/drugs/compilation/">Download the data</a> · <a href="/">trove home</a> · <a href="https://github.com/cbetz/trove">Source on GitHub</a></p>
+    <p><a href="/drugs/">← FDA drug approvals</a> · <a href="/drugs/statistics/">Approval statistics</a> · <a href="/drugs/compilation/">Download the data</a> · <a href="/">trove home</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
     <p>Data: FDA, <a href="https://www.fda.gov/drugs/drug-approvals-and-databases/compilation-cder-new-molecular-entity-nme-drug-and-new-biologic-approvals">Compilation of CDER NME and New Biologic Approvals</a>, file dated May 12, 2026.</p>
-    <p>Page updated November 28, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical advice; FDA's own documents are the source of truth. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>Page updated December 10, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical advice; FDA's own documents are the source of truth. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
     <p>Source: U.S. Food and Drug Administration. U.S. government work, public domain.</p>
   </footer>
 

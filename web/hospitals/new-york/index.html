@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New York nonprofit hospital charity care: IRS 990 vs CMS S-10 | trove</title>
+  <meta name="description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 129 matched nonprofit hospital systems in New York (tax year 2022).">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://troveproject.com/hospitals/new-york/">
+  <link rel="alternate" type="text/markdown" href="/hospitals/new-york/index.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="New York nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta property="og:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 129 matched nonprofit hospital systems in New York (tax year 2022).">
+  <meta property="og:url" content="https://troveproject.com/hospitals/new-york/">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="New York nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta name="twitter:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 129 matched nonprofit hospital systems in New York (tax year 2022).">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "New York nonprofit hospital charity care: IRS Schedule H vs CMS S-10 (TY2022)",
+    "description": "Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 129 matched nonprofit hospital systems in New York (tax year 2022).",
+    "url": "https://troveproject.com/hospitals/new-york/",
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "creator": {
+      "@type": "Person",
+      "name": "Chris Betz",
+      "url": "https://cbetz.com",
+      "sameAs": [
+        "https://cbetz.com",
+        "https://x.com/thechrisbetz",
+        "https://github.com/cbetz"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "trove",
+      "url": "https://troveproject.com/"
+    },
+    "temporalCoverage": "2022/2023",
+    "spatialCoverage": "New York, United States",
+    "dateModified": "2026-12-10",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/vnd.apache.parquet",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "trove",
+        "item": "https://troveproject.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hospital reporting",
+        "item": "https://troveproject.com/hospitals/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "New York",
+        "item": "https://troveproject.com/hospitals/new-york/"
+      }
+    ]
+  }
+]
+  </script>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    body.wide { max-width: 68rem; }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
+    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
+    .breadcrumb a { text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }
+    .subtitle { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }
+    .lead { font-size: 1.02rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }
+    h3 { font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
+    p, li, h1, h2, h3, dd { overflow-wrap: anywhere; }
+    td, th { overflow-wrap: break-word; }
+    td.use { min-width: 16rem; }
+    td.flags { min-width: 9rem; }
+    a { color: inherit; }
+    a:hover { opacity: 0.7; }
+    code { background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }
+    pre { background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .muted { color: var(--muted); }
+    .note { color: var(--muted); font-size: 0.9em; }
+    .callout { border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }
+    .callout p:first-child { margin-top: 0; }
+    .callout p:last-child { margin-bottom: 0; }
+    .facts { border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }
+    .facts div { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+    .facts div:last-child { border-bottom: 0; }
+    .facts dt { color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }
+    .facts dd { margin: 0; }
+    .links { list-style: none; padding: 0; margin: 0; }
+    .links li { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+    .links li:last-child { border-bottom: 0; }
+    .links .what { display: block; color: var(--muted); font-size: 0.85em; }
+    .related { list-style: none; padding: 0; margin: 0; }
+    .related li { padding: 0.3rem 0; }
+    .when { color: var(--muted); font-size: 0.85em; }
+    .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
+    caption { caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: var(--row-hover); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    .yearnav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
+    footer p { margin: 0 0 0.5rem; }
+    @media (max-width: 640px) {
+      body { padding-top: 1.5rem; }
+      h1 { font-size: 1.65rem; }
+      .facts div { flex-direction: column; gap: 0.1rem; }
+      .facts dt { min-width: auto; }
+    }
+  </style>
+</head>
+<body class="wide">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
+  <p class="breadcrumb"><a href="/">trove</a> / <a href="/hospitals/">Hospital reporting</a> / New York</p>
+
+  <header>
+    <h1>New York nonprofit hospital charity care</h1>
+    <p class="subtitle">129 matched nonprofit hospital systems · 56 in the ranked single-facility index · tax year 2022</p>
+  </header>
+
+  <p class="lead">trove matches <strong>129 nonprofit hospital systems in New York</strong> across IRS Form 990 Schedule H (tax year 2022) and CMS Medicare cost reports (Worksheet S-10, FY2022–FY2023). 127 have both figures reported, and 56 meet the single-facility, same-period criteria for the ranked index.</p>
+  <p class="callout">Among the 56 ranked single-facility hospitals in New York, 48 list direct offsetting revenue in IRS line 7a column (d) and 41 report an amount on CMS Worksheet S-10 line 5. The two lines are defined differently, so they can differ even when both filings are completed correctly. A missing figure is published as not reported, never $0.</p>
+
+  <h2>Ranked single-facility hospitals in New York (56)</h2>
+  <p class="note">One cost report under the EIN, fiscal periods ending within one month of each other, both figures at least $1M, and total expenses within 5%. Click any hospital for filing components and source links.</p>
+  <div class="scroll">
+    <table>
+      <caption>New York hospitals in the TY2022 ranked index, ordered by national dollar-difference rank.</caption>
+      <thead><tr><th class="num">#</th><th>Hospital</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th class="num">CMS − IRS</th><th class="num">% of larger</th></tr></thead>
+      <tbody>
+        <tr><td class="num">3</td><td><a href="/hospitals/long-island-jewish-medical-center/">Long Island Jewish Medical Center</a><br><span class="when">New Hyde Park · EIN 11-2241326</span></td><td class="num">$73.0M</td><td class="num">$36.9M</td><td class="num">−$36.1M</td><td class="num">50%</td></tr>
+        <tr><td class="num">6</td><td><a href="/hospitals/north-shore-university-hospital/">North Shore University Hospital</a><br><span class="when">Manhasset · EIN 11-1562701</span></td><td class="num">$58.9M</td><td class="num">$26.9M</td><td class="num">−$32.0M</td><td class="num">54%</td></tr>
+        <tr><td class="num">8</td><td><a href="/hospitals/maimonides-medical-center/">Maimonides Medical Center</a><br><span class="when">Brooklyn · EIN 11-1635081</span></td><td class="num">$45.9M</td><td class="num">$20.1M</td><td class="num">−$25.8M</td><td class="num">56%</td></tr>
+        <tr><td class="num">14</td><td><a href="/hospitals/lenox-hill-hospital/">Lenox Hill Hospital</a><br><span class="when">New York · EIN 13-1624070</span></td><td class="num">$40.7M</td><td class="num">$22.0M</td><td class="num">−$18.7M</td><td class="num">46%</td></tr>
+        <tr><td class="num">22</td><td><a href="/hospitals/montefiore-medical-center/">Montefiore Medical Center</a><br><span class="when">Bronx · EIN 13-1740114</span></td><td class="num">$38.9M</td><td class="num">$24.0M</td><td class="num">−$15.0M</td><td class="num">38%</td></tr>
+        <tr><td class="num">28</td><td><a href="/hospitals/nyu-langone-hospitals/">Nyu Langone Hospitals</a><br><span class="when">New York · EIN 13-3971298</span></td><td class="num">$77.0M</td><td class="num">$89.3M</td><td class="num">+$12.4M</td><td class="num">14%</td></tr>
+        <tr><td class="num">40</td><td><a href="/hospitals/south-shore-university-hospital/">South Shore University Hospital</a><br><span class="when">Bay Shore · EIN 11-1667761</span></td><td class="num">$23.6M</td><td class="num">$13.7M</td><td class="num">−$9.9M</td><td class="num">42%</td></tr>
+        <tr><td class="num">48</td><td><a href="/hospitals/sbh-health-system/">Sbh Health System</a><br><span class="when">Bronx · EIN 13-1740122</span></td><td class="num">$3.5M</td><td class="num">$12.4M</td><td class="num">+$8.8M</td><td class="num">71%</td></tr>
+        <tr><td class="num">50</td><td><a href="/hospitals/hospital-for-special-surgery/">Hospital For Special Surgery</a><br><span class="when">New York · EIN 13-1624135</span></td><td class="num">$16.1M</td><td class="num">$7.3M</td><td class="num">−$8.8M</td><td class="num">54%</td></tr>
+        <tr><td class="num">51</td><td><a href="/hospitals/huntington-hospital-ny/">Huntington Hospital</a><br><span class="when">Huntington · EIN 11-1630914</span></td><td class="num">$12.0M</td><td class="num">$3.3M</td><td class="num">−$8.6M</td><td class="num">72%</td></tr>
+        <tr><td class="num">56</td><td><a href="/hospitals/flushing-hospital-medical-center/">Flushing Hospital Medical Center</a><br><span class="when">Flushing · EIN 11-1631781</span></td><td class="num">$12.7M</td><td class="num">$4.6M</td><td class="num">−$8.1M</td><td class="num">64%</td></tr>
+        <tr><td class="num">72</td><td><a href="/hospitals/white-plains-hospital/">White Plains Hospital</a><br><span class="when">White Plains · EIN 13-1740130</span></td><td class="num">$11.8M</td><td class="num">$4.8M</td><td class="num">−$7.0M</td><td class="num">59%</td></tr>
+        <tr><td class="num">106</td><td><a href="/hospitals/jamaica-hospital-medical-center/">Jamaica Hospital Medical Center</a><br><span class="when">Jamaica · EIN 11-1631788</span></td><td class="num">$6.4M</td><td class="num">$11.4M</td><td class="num">+$4.9M</td><td class="num">43%</td></tr>
+        <tr><td class="num">121</td><td><a href="/hospitals/northern-westchester-hospital/">Northern Westchester Hospital</a><br><span class="when">Mount Kisco · EIN 13-1740118</span></td><td class="num">$5.7M</td><td class="num">$1.3M</td><td class="num">−$4.4M</td><td class="num">77%</td></tr>
+        <tr><td class="num">139</td><td><a href="/hospitals/bronxcare-health-system/">Bronxcare Health System</a><br><span class="when">Bronx · EIN 13-1974191</span></td><td class="num">$11.9M</td><td class="num">$15.6M</td><td class="num">+$3.7M</td><td class="num">24%</td></tr>
+        <tr><td class="num">148</td><td><a href="/hospitals/mount-sinai-hospital/">Mount Sinai Hospital</a><br><span class="when">New York · EIN 13-1624096</span></td><td class="num">$30.7M</td><td class="num">$34.1M</td><td class="num">+$3.4M</td><td class="num">10%</td></tr>
+        <tr><td class="num">154</td><td><a href="/hospitals/mount-sinai-st-lukes-roosevelt-hos/">Mount Sinai St. Lukes Roosevelt Hos</a><br><span class="when">New York · EIN 13-2997301</span></td><td class="num">$16.7M</td><td class="num">$19.9M</td><td class="num">+$3.2M</td><td class="num">16%</td></tr>
+        <tr><td class="num">161</td><td><a href="/hospitals/kaleida-health/">Kaleida Health</a><br><span class="when">Buffalo · EIN 16-1533232</span></td><td class="num">$5.0M</td><td class="num">$7.9M</td><td class="num">+$2.9M</td><td class="num">37%</td></tr>
+        <tr><td class="num">174</td><td><a href="/hospitals/ellis-hospital/">Ellis Hospital</a><br><span class="when">Schenectady · EIN 14-1338428</span></td><td class="num">$1.2M</td><td class="num">$3.7M</td><td class="num">+$2.6M</td><td class="num">69%</td></tr>
+        <tr><td class="num">191</td><td><a href="/hospitals/wyckoff-heights-medical-center/">Wyckoff Heights Medical Center</a><br><span class="when">Brooklyn · EIN 11-1631837</span></td><td class="num">$5.0M</td><td class="num">$2.8M</td><td class="num">−$2.3M</td><td class="num">45%</td></tr>
+        <tr><td class="num">193</td><td><a href="/hospitals/long-island-community-hospital/">Long Island Community Hospital</a><br><span class="when">Patchogue · EIN 11-1704595</span></td><td class="num">$1.5M</td><td class="num">$3.7M</td><td class="num">+$2.2M</td><td class="num">60%</td></tr>
+        <tr><td class="num">202</td><td><a href="/hospitals/the-unity-hospital-of-rochester/">The Unity Hospital Of Rochester</a><br><span class="when">Rochester · EIN 23-7221763</span></td><td class="num">$5.3M</td><td class="num">$7.3M</td><td class="num">+$2.1M</td><td class="num">28%</td></tr>
+        <tr><td class="num">213</td><td><a href="/hospitals/highland-hospital/">Highland Hospital</a><br><span class="when">Rochester · EIN 16-0743037</span></td><td class="num">$3.1M</td><td class="num">$5.1M</td><td class="num">+$2.0M</td><td class="num">39%</td></tr>
+        <tr><td class="num">220</td><td><a href="/hospitals/mary-imogene-bassett-hospital/">Mary Imogene Bassett Hospital</a><br><span class="when">Cooperstown · EIN 13-5596796</span></td><td class="num">$3.2M</td><td class="num">$1.3M</td><td class="num">−$1.9M</td><td class="num">60%</td></tr>
+        <tr><td class="num">222</td><td><a href="/hospitals/plainview-hospital/">Plainview Hospital</a><br><span class="when">Plainview · EIN 11-3241243</span></td><td class="num">$5.3M</td><td class="num">$3.5M</td><td class="num">−$1.9M</td><td class="num">35%</td></tr>
+        <tr><td class="num">223</td><td><a href="/hospitals/garnet-health-medical-center/">Garnet Health Medical Center</a><br><span class="when">Middletown · EIN 14-1364536</span></td><td class="num">$6.1M</td><td class="num">$7.9M</td><td class="num">+$1.8M</td><td class="num">23%</td></tr>
+        <tr><td class="num">232</td><td><a href="/hospitals/our-lady-of-lourdes-memorial-hosp/">Our Lady Of Lourdes Memorial Hosp</a><br><span class="when">Binghamton · EIN 15-0532221</span></td><td class="num">$4.0M</td><td class="num">$5.7M</td><td class="num">+$1.8M</td><td class="num">31%</td></tr>
+        <tr><td class="num">246</td><td><a href="/hospitals/rochester-general-hospital/">Rochester General Hospital</a><br><span class="when">Rochester · EIN 16-0743134</span></td><td class="num">$12.0M</td><td class="num">$13.6M</td><td class="num">+$1.6M</td><td class="num">12%</td></tr>
+        <tr><td class="num">250</td><td><a href="/hospitals/good-samaritan-hospital-ny/">Good Samaritan Hospital</a><br><span class="when">West Islip · EIN 11-1888924</span></td><td class="num">$10.8M</td><td class="num">$9.2M</td><td class="num">−$1.6M</td><td class="num">15%</td></tr>
+        <tr><td class="num">255</td><td><a href="/hospitals/new-york-eye-and-ear-infirmary/">New York Eye And Ear Infirmary</a><br><span class="when">New York · EIN 13-5562304</span></td><td class="num">$2.0M</td><td class="num">$3.6M</td><td class="num">+$1.5M</td><td class="num">43%</td></tr>
+        <tr><td class="num">260</td><td><a href="/hospitals/st-francis-hospital/">St. Francis Hospital</a><br><span class="when">Roslyn · EIN 11-2050523</span></td><td class="num">$7.0M</td><td class="num">$8.5M</td><td class="num">+$1.5M</td><td class="num">17%</td></tr>
+        <tr><td class="num">262</td><td><a href="/hospitals/samaritan-hospital/">Samaritan Hospital</a><br><span class="when">Troy · EIN 14-1338544</span></td><td class="num">$1.7M</td><td class="num">$3.1M</td><td class="num">+$1.4M</td><td class="num">46%</td></tr>
+        <tr><td class="num">276</td><td><a href="/hospitals/mather-hospital/">Mather Hospital</a><br><span class="when">Port Jefferson · EIN 11-1639818</span></td><td class="num">$2.6M</td><td class="num">$1.3M</td><td class="num">−$1.3M</td><td class="num">50%</td></tr>
+        <tr><td class="num">281</td><td><a href="/hospitals/faxton-st-lukes-healthcare/">Faxton-St. Lukes Healthcare</a><br><span class="when">Utica · EIN 16-1576637</span></td><td class="num">$2.4M</td><td class="num">$1.2M</td><td class="num">−$1.2M</td><td class="num">51%</td></tr>
+        <tr><td class="num">286</td><td><a href="/hospitals/montefiore-nyack-hospital/">Montefiore Nyack Hospital</a><br><span class="when">Nyack · EIN 13-1740119</span></td><td class="num">$4.8M</td><td class="num">$6.0M</td><td class="num">+$1.2M</td><td class="num">20%</td></tr>
+        <tr><td class="num">296</td><td><a href="/hospitals/st-joseph-hospital-ny/">St. Joseph Hospital</a><br><span class="when">Bethpage · EIN 11-3438973</span></td><td class="num">$1.6M</td><td class="num">$2.7M</td><td class="num">+$1.1M</td><td class="num">42%</td></tr>
+        <tr><td class="num">298</td><td><a href="/hospitals/the-mount-vernon-hospital/">The Mount Vernon Hospital</a><br><span class="when">Mount Vernon · EIN 46-2916938</span></td><td class="num">$2.2M</td><td class="num">$1.1M</td><td class="num">−$1.1M</td><td class="num">49%</td></tr>
+        <tr><td class="num">301</td><td><a href="/hospitals/st-peters-hospital-ny/">St. Peters Hospital</a><br><span class="when">Albany · EIN 14-1348692</span></td><td class="num">$1.6M</td><td class="num">$2.6M</td><td class="num">+$1.1M</td><td class="num">41%</td></tr>
+        <tr><td class="num">302</td><td><a href="/hospitals/uhs-hospitals/">Uhs Hospitals</a><br><span class="when">Binghamton · EIN 16-1165049</span></td><td class="num">$4.5M</td><td class="num">$5.6M</td><td class="num">+$1.1M</td><td class="num">19%</td></tr>
+        <tr><td class="num">306</td><td><a href="/hospitals/new-york-presbyterian-hudson-valley/">New York Presbyterian Hudson Valley</a><br><span class="when">Cortlandt Manor · EIN 13-1740120</span></td><td class="num">$4.0M</td><td class="num">$5.0M</td><td class="num">+$1.0M</td><td class="num">20%</td></tr>
+        <tr><td class="num">319</td><td><a href="/hospitals/the-brooklyn-hospital-center/">The Brooklyn Hospital Center</a><br><span class="when">Brooklyn · EIN 11-1630755</span></td><td class="num">$1.2M</td><td class="num">$2.1M</td><td class="num">+$911K</td><td class="num">44%</td></tr>
+        <tr><td class="num">327</td><td><a href="/hospitals/glen-cove-hospital/">Glen Cove Hospital</a><br><span class="when">Glen Cove · EIN 11-1633487</span></td><td class="num">$5.1M</td><td class="num">$4.2M</td><td class="num">−$858K</td><td class="num">17%</td></tr>
+        <tr><td class="num">335</td><td><a href="/hospitals/champlain-valley-physicians-hospital/">Champlain Valley Physicians Hospital</a><br><span class="when">Plattsburgh · EIN 14-1338471</span></td><td class="num">$1.0M</td><td class="num">$1.9M</td><td class="num">+$811K</td><td class="num">44%</td></tr>
+        <tr><td class="num">340</td><td><a href="/hospitals/new-york-presbyterian-brooklyn-metho/">New York-Presbyterian/Brooklyn Metho</a><br><span class="when">Brooklyn · EIN 11-1631796</span></td><td class="num">$9.9M</td><td class="num">$10.7M</td><td class="num">+$770K</td><td class="num">7%</td></tr>
+        <tr><td class="num">346</td><td><a href="/hospitals/united-memorial-medical-center/">United Memorial Medical Center</a><br><span class="when">Batavia · EIN 16-0743029</span></td><td class="num">$1.8M</td><td class="num">$2.6M</td><td class="num">+$729K</td><td class="num">28%</td></tr>
+        <tr><td class="num">349</td><td><a href="/hospitals/newark-wayne-community-hospital/">Newark Wayne Community Hospital</a><br><span class="when">Newark · EIN 15-0584188</span></td><td class="num">$1.7M</td><td class="num">$2.4M</td><td class="num">+$693K</td><td class="num">29%</td></tr>
+        <tr><td class="num">364</td><td><a href="/hospitals/mercy-medical-center-ny/">Mercy Medical Center</a><br><span class="when">Rockville Centre · EIN 11-1635088</span></td><td class="num">$4.8M</td><td class="num">$4.2M</td><td class="num">−$608K</td><td class="num">13%</td></tr>
+        <tr><td class="num">381</td><td><a href="/hospitals/vassar-brothers-medical-center/">Vassar Brothers Medical Center</a><br><span class="when">Poughkeepsie · EIN 14-1338586</span></td><td class="num">$7.4M</td><td class="num">$6.9M</td><td class="num">−$499K</td><td class="num">7%</td></tr>
+        <tr><td class="num">388</td><td><a href="/hospitals/st-catherine-of-siena-medical-cente/">St. Catherine Of Siena Medical Cente</a><br><span class="when">Smithtown · EIN 06-1562701</span></td><td class="num">$2.2M</td><td class="num">$1.8M</td><td class="num">−$436K</td><td class="num">19%</td></tr>
+        <tr><td class="num">395</td><td><a href="/hospitals/crouse-hospital/">Crouse Hospital</a><br><span class="when">Syracuse · EIN 16-0960470</span></td><td class="num">$1.7M</td><td class="num">$1.3M</td><td class="num">−$407K</td><td class="num">24%</td></tr>
+        <tr><td class="num">411</td><td><a href="/hospitals/mercy-hospital-of-buffalo/">Mercy Hospital Of Buffalo</a><br><span class="when">Buffalo · EIN 16-0756336</span></td><td class="num">$2.4M</td><td class="num">$2.8M</td><td class="num">+$335K</td><td class="num">12%</td></tr>
+        <tr><td class="num">437</td><td><a href="/hospitals/northern-dutchess-hospital/">Northern Dutchess Hospital</a><br><span class="when">Rhinebeck · EIN 14-1338467</span></td><td class="num">$1.1M</td><td class="num">$1.3M</td><td class="num">+$241K</td><td class="num">18%</td></tr>
+        <tr><td class="num">439</td><td><a href="/hospitals/st-lukes-cornwall-hospital/">St. Lukes Cornwall Hospital</a><br><span class="when">Newburgh · EIN 14-1340054</span></td><td class="num">$4.8M</td><td class="num">$5.1M</td><td class="num">+$233K</td><td class="num">5%</td></tr>
+        <tr><td class="num">443</td><td><a href="/hospitals/putnam-hospital-center/">Putnam Hospital Center</a><br><span class="when">Carmel · EIN 14-6019179</span></td><td class="num">$1.4M</td><td class="num">$1.2M</td><td class="num">−$204K</td><td class="num">15%</td></tr>
+        <tr><td class="num">446</td><td><a href="/hospitals/clifton-springs-hospital-clinic/">Clifton Springs Hospital &amp; Clinic</a><br><span class="when">Clifton Springs · EIN 16-0743966</span></td><td class="num">$1.8M</td><td class="num">$1.6M</td><td class="num">−$197K</td><td class="num">11%</td></tr>
+        <tr><td class="num">447</td><td><a href="/hospitals/kenmore-mercy-hospital/">Kenmore Mercy Hospital</a><br><span class="when">Kenmore · EIN 16-0762843</span></td><td class="num">$1.0M</td><td class="num">$1.2M</td><td class="num">+$197K</td><td class="num">16%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Other matched nonprofit hospital systems in New York (73)</h2>
+  <p class="note">Multi-hospital systems filed under one EIN, facilities under $1M on either line, non-aligned fiscal periods, or systems with one line not reported. Select any row to open its full breakdown in the interactive lookup.</p>
+  <div class="scroll">
+    <table>
+      <caption>Additional matched nonprofit hospital systems in New York (TY2022).</caption>
+      <thead><tr><th>Hospital or system</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th>990 period end</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/hospitals/#h=133957095">New York Presbyterian Hospital</a><br><span class="when">New York · EIN 13-3957095</span></td><td class="num">$84.4M</td><td class="num">$65.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=912154267">Memorial Hospital For Cancer And All</a><br><span class="when">New York · EIN 91-2154267 · one line missing</span></td><td class="num">$16.8M</td><td class="num">not reported</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743209">Strong Memorial Hospital</a><br><span class="when">Rochester · EIN 16-0743209</span></td><td class="num">$21.6M</td><td class="num">$27.0M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=473869194">Albany Medical Center Group</a><br><span class="when">Albany · EIN 47-3869194 · 4 CCNs</span></td><td class="num">$20.7M</td><td class="num">$17.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=112868878">Staten Island University Hospital</a><br><span class="when">Staten Island · EIN 11-2868878</span></td><td class="num">$4.7M</td><td class="num">$11.9M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=135564934">Mount Sinai Health System-beth Israe</a><br><span class="when">New York · EIN 13-5564934</span></td><td class="num">−$3.1M</td><td class="num">$12.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=111631746">Brookdale Hospital Medical Center</a><br><span class="when">Brooklyn · EIN 11-1631746</span></td><td class="num">$14.7M</td><td class="num">$17.9M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=111839362">Newyork-presbyterian/queens</a><br><span class="when">Flushing · EIN 11-1839362</span></td><td class="num">$9.7M</td><td class="num">$11.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=452964467">Bon Secours Charity Health System Affiliated Group</a><br><span class="when">Suffern · EIN 45-2964467 · 3 CCNs</span></td><td class="num">$2.0M</td><td class="num">$3.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150532254">St. Josephs Hospital Health Center</a><br><span class="when">Syracuse · EIN 15-0532254</span></td><td class="num">$3.4M</td><td class="num">$3.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=111352310">South Nassau Communities Hospital</a><br><span class="when">Oceanside · EIN 11-1352310</span></td><td class="num">$1.5M</td><td class="num">$1.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=743177454">Richmond University Medical Center</a><br><span class="when">Staten Island · EIN 74-3177454</span></td><td class="num">$14.8M</td><td class="num">$5.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743187">Sisters Of Charity Hospital</a><br><span class="when">Buffalo · EIN 16-0743187</span></td><td class="num">$3.2M</td><td class="num">$3.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=131725076">Phelps Memorial Hospital Center</a><br><span class="when">Sleepy Hollow · EIN 13-1725076</span></td><td class="num">$7.4M</td><td class="num">$2.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743905">Arnot-ogden Medical Center</a><br><span class="when">Elmira · EIN 16-0743905</span></td><td class="num">$4.4M</td><td class="num">$3.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=222325405">Cayuga Medical Center At Ithaca</a><br><span class="when">Ithaca · EIN 22-2325405</span></td><td class="num">$190K</td><td class="num">$45K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=111665825">Episcopal Health Services</a><br><span class="when">Far Rockaway · EIN 11-1665825</span></td><td class="num">$574K</td><td class="num">$1.8M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=131740126">St. Johns Riverside Hospital</a><br><span class="when">Yonkers · EIN 13-1740126</span></td><td class="num">$760K</td><td class="num">$1.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=111661359">Peconic Bay Medical Center</a><br><span class="when">New Hyde Park · EIN 11-1661359</span></td><td class="num">$4.2M</td><td class="num">$885K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150533577">Samaritan Medical Center</a><br><span class="when">Watertown · EIN 15-0533577</span></td><td class="num">$3.2M</td><td class="num">$632K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=131740127">St. Josephs Medical Center</a><br><span class="when">Yonkers · EIN 13-1740127</span></td><td class="num">$0</td><td class="num">$6.8M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=111871039">St Charles Hospital</a><br><span class="when">Port Jeffereson · EIN 11-1871039</span></td><td class="num">$338K</td><td class="num">$1.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=161012691">Canton-potsdam Hospital</a><br><span class="when">Potsdam · EIN 16-1012691</span></td><td class="num">$159K</td><td class="num">$684K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150532245">St. Elizabeth Medical Center</a><br><span class="when">Utica · EIN 15-0532245</span></td><td class="num">$915K</td><td class="num">$609K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=462931956">Montefiore New Rochelle Hospital</a><br><span class="when">New Rochelle · EIN 46-2931956</span></td><td class="num">$5.2M</td><td class="num">$2.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743102">Upper Allegheny Health System</a><br><span class="when">Olean · EIN 16-0743102</span></td><td class="num">$2.8M</td><td class="num">$490K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=141338470">Benedictine Hospital</a><br><span class="when">Kingston · EIN 14-1338470</span></td><td class="num">$3.1M</td><td class="num">$672K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743024">Fredrick Ferris Thompson Hospital</a><br><span class="when">Canandaigua · EIN 16-0743024</span></td><td class="num">$2.1M</td><td class="num">$1.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=141347719">St. Marys Healthcare</a><br><span class="when">Amsterdam · EIN 14-1347719</span></td><td class="num">$870K</td><td class="num">$2.1M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=150532220">Oswego Hospital</a><br><span class="when">Oswego · EIN 15-0532220</span></td><td class="num">$142K</td><td class="num">$247K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160393490">Corning Hospital</a><br><span class="when">Corning · EIN 16-0393490</span></td><td class="num">$1.3M</td><td class="num">$650K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=160743226">Upmc Chautauqua At Wca</a><br><span class="when">Jamestown · EIN 16-0743226</span></td><td class="num">$925K</td><td class="num">$746K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150532054">Auburn Memorial Hospital</a><br><span class="when">Auburn · EIN 15-0532054</span></td><td class="num">$355K</td><td class="num">$589K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=141731786">Adirondack Medical Center</a><br><span class="when">Saranac Lake · EIN 14-1731786</span></td><td class="num">$98K</td><td class="num">$45K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=111986351">Ny Community Hospital Of Brooklyn (D</a><br><span class="when">Brooklyn · EIN 11-1986351</span></td><td class="num">$4.7M</td><td class="num">$167K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743094">Niagara Falls Memorial Medical Cente</a><br><span class="when">Niagara Falls · EIN 16-0743094</span></td><td class="num">$1.0M</td><td class="num">$990K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=161523353">Mount St. Marys Hospital</a><br><span class="when">Lewiston · EIN 16-1523353</span></td><td class="num">$811K</td><td class="num">$446K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=141338465">Nathan Littauer Hospital &amp; Nursing H</a><br><span class="when">Gloversville · EIN 14-1338465</span></td><td class="num">$187K</td><td class="num">$237K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150559686">Claxton Hepburn Medical Center</a><br><span class="when">Ogdensburg · EIN 15-0559686</span></td><td class="num">$505K</td><td class="num">$364K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150532079">Guthrie Cortland Medical Center</a><br><span class="when">Cortland · EIN 15-0532079</span></td><td class="num">$1.1M</td><td class="num">$479K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=161492011">Oneida Health</a><br><span class="when">Oneida · EIN 16-1492011</span></td><td class="num">$396K</td><td class="num">$424K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743032">Geneva General Hospital</a><br><span class="when">Geneva · EIN 16-0743032</span></td><td class="num">$610K</td><td class="num">$1.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=161471634">Rome Memorial Hospital Inc.</a><br><span class="when">Rome · EIN 16-1471634</span></td><td class="num">$1.1M</td><td class="num">$436K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=146049030">Garnet Health Medical Center - Catskills</a><br><span class="when">Harris · EIN 14-6049030 · 2 CCNs</span></td><td class="num">$0</td><td class="num">$2.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150346515">Alice Hyde Medical Center</a><br><span class="when">Malone · EIN 15-0346515</span></td><td class="num">$783K</td><td class="num">$504K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=131739922">Blythedale Childrens Hospital</a><br><span class="when">Valhalla · EIN 13-1739922 · one line missing</span></td><td class="num">$174K</td><td class="num">not reported</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150539039">Aurelia Osborn Fox Memorial Hospital</a><br><span class="when">Oneonta · EIN 15-0539039</span></td><td class="num">$335K</td><td class="num">$182K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150532180">Chenango Memorial Hospital</a><br><span class="when">Norwich · EIN 15-0532180</span></td><td class="num">$694K</td><td class="num">$793K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743979">Nicholas H. Noyes Memorial Hospital</a><br><span class="when">Dansville · EIN 16-0743979</span></td><td class="num">$1.5M</td><td class="num">$948K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=150622079">Carthage Area Hospital</a><br><span class="when">Carthage · EIN 15-0622079</span></td><td class="num">$372K</td><td class="num">$104K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=222807681">Jones Memorial Hospital</a><br><span class="when">Wellsville · EIN 22-2807681</span></td><td class="num">$395K</td><td class="num">$508K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=141338386">Sunnyview Hospital And Rehabilitatio</a><br><span class="when">Schenectady · EIN 14-1338386</span></td><td class="num">$55K</td><td class="num">$492K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=141364513">Elizabethtown Community Hospital</a><br><span class="when">Elizabethtown · EIN 14-1364513</span></td><td class="num">$256K</td><td class="num">$314K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=160743310">St. James Hospital</a><br><span class="when">Hornell · EIN 16-0743310</span></td><td class="num">$677K</td><td class="num">$334K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=160743301">Brooks-tlc Hospital System Inc.</a><br><span class="when">Dunkirk · EIN 16-0743301</span></td><td class="num">$29K</td><td class="num">$49K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150548010">Community Memorial Hospital</a><br><span class="when">Hamilton · EIN 15-0548010</span></td><td class="num">$118K</td><td class="num">$252K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=843134268">Massena Memorial Hospital</a><br><span class="when">Massena · EIN 84-3134268</span></td><td class="num">$0</td><td class="num">$196K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150533564">Schuyler Hospital</a><br><span class="when">Montour Falls · EIN 15-0533564</span></td><td class="num">$988K</td><td class="num">$1.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743192">Soldiers &amp; Sailors Memorial Hospital</a><br><span class="when">Penn Yan · EIN 16-0743192</span></td><td class="num">$0</td><td class="num">$375K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150533578">Little Falls Hospital</a><br><span class="when">Little Falls · EIN 15-0533578</span></td><td class="num">$237K</td><td class="num">$86K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=161137084">Eastern Niagara Hospital</a><br><span class="when">Lockport · EIN 16-1137084</span></td><td class="num">$29K</td><td class="num">$61K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=141772971">Bassett Hospital Of Schoharie County</a><br><span class="when">Cobleskill · EIN 14-1772971</span></td><td class="num">$40K</td><td class="num">$41K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160755799">Medina Memorial Hospital</a><br><span class="when">Medina · EIN 16-0755799</span></td><td class="num">$70K</td><td class="num">$11K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160835446">Ira Davenport Memorial Hospital Inc</a><br><span class="when">Bath · EIN 16-0835446</span></td><td class="num">$100K</td><td class="num">$255K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150524324">Delaware Valley Hospital</a><br><span class="when">Walton · EIN 15-0524324</span></td><td class="num">$148K</td><td class="num">$146K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=464249555">Gouverneur Hospital</a><br><span class="when">Gouverneur · EIN 46-4249555</span></td><td class="num">$0</td><td class="num">$100K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=810600548">River Hospital</a><br><span class="when">Alexandria Bay · EIN 81-0600548</span></td><td class="num">$6K</td><td class="num">$8K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160743921">Bertrand Chaffee Hospital</a><br><span class="when">Springville · EIN 16-0743921</span></td><td class="num">$71K</td><td class="num">$78K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=134111638">Ellenville Regional Hospital</a><br><span class="when">Ellenville · EIN 13-4111638</span></td><td class="num">$557K</td><td class="num">$98K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=161540394">Oconnor Hospital</a><br><span class="when">Delhi · EIN 16-1540394</span></td><td class="num">$68K</td><td class="num">$49K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=150552726">Margaretville Hospital</a><br><span class="when">Margaretville · EIN 15-0552726</span></td><td class="num">$234K</td><td class="num">$181K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=160755761">Cuba Memorial Hospital Inc</a><br><span class="when">Cuba · EIN 16-0755761</span></td><td class="num">$158K</td><td class="num">$3K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=900909506">Clifton-fine Hospital</a><br><span class="when">Star Lake · EIN 90-0909506</span></td><td class="num">$17K</td><td class="num">$7K</td><td class="nowrap">2022-12-31</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Query New York hospitals with DuckDB</h2>
+<pre><code>SELECT hospital_name, ein,
+       sched_h_financial_assistance_at_cost::BIGINT AS irs_7a_net,
+       hcris_charity_care_cost::BIGINT AS cms_s10_line23,
+       charity_gap::BIGINT AS cms_minus_irs
+FROM &#x27;https://troveproject.com/data/community_benefit_gap_2022.parquet&#x27;
+WHERE state = &#x27;NY&#x27; AND period_aligned
+ORDER BY abs(charity_gap) DESC NULLS LAST;</code></pre>
+  <p>Or install the <a href="/skills/hcris-analyst/"><code>hcris-analyst</code> Claude Code skill</a> and ask: <em>"Which New York hospitals have the largest difference between IRS Schedule H 7a and CMS S-10 line 23?"</em></p>
+
+  <h2>Browse another state</h2>
+  <ul class="yearnav">
+    <li><a href="/hospitals/alaska/">AK</a></li>
+    <li><a href="/hospitals/alabama/">AL</a></li>
+    <li><a href="/hospitals/arkansas/">AR</a></li>
+    <li><a href="/hospitals/arizona/">AZ</a></li>
+    <li><a href="/hospitals/california/">CA</a></li>
+    <li><a href="/hospitals/colorado/">CO</a></li>
+    <li><a href="/hospitals/connecticut/">CT</a></li>
+    <li><a href="/hospitals/district-of-columbia/">DC</a></li>
+    <li><a href="/hospitals/delaware/">DE</a></li>
+    <li><a href="/hospitals/florida/">FL</a></li>
+    <li><a href="/hospitals/georgia/">GA</a></li>
+    <li><a href="/hospitals/hawaii/">HI</a></li>
+    <li><a href="/hospitals/iowa/">IA</a></li>
+    <li><a href="/hospitals/idaho/">ID</a></li>
+    <li><a href="/hospitals/illinois/">IL</a></li>
+    <li><a href="/hospitals/indiana/">IN</a></li>
+    <li><a href="/hospitals/kansas/">KS</a></li>
+    <li><a href="/hospitals/kentucky/">KY</a></li>
+    <li><a href="/hospitals/louisiana/">LA</a></li>
+    <li><a href="/hospitals/massachusetts/">MA</a></li>
+    <li><a href="/hospitals/maryland/">MD</a></li>
+    <li><a href="/hospitals/maine/">ME</a></li>
+    <li><a href="/hospitals/michigan/">MI</a></li>
+    <li><a href="/hospitals/minnesota/">MN</a></li>
+    <li><a href="/hospitals/missouri/">MO</a></li>
+    <li><a href="/hospitals/mississippi/">MS</a></li>
+    <li><a href="/hospitals/montana/">MT</a></li>
+    <li><a href="/hospitals/north-carolina/">NC</a></li>
+    <li><a href="/hospitals/north-dakota/">ND</a></li>
+    <li><a href="/hospitals/nebraska/">NE</a></li>
+    <li><a href="/hospitals/new-hampshire/">NH</a></li>
+    <li><a href="/hospitals/new-jersey/">NJ</a></li>
+    <li><a href="/hospitals/new-mexico/">NM</a></li>
+    <li><a href="/hospitals/nevada/">NV</a></li>
+    <li><strong>NY</strong></li>
+    <li><a href="/hospitals/ohio/">OH</a></li>
+    <li><a href="/hospitals/oklahoma/">OK</a></li>
+    <li><a href="/hospitals/oregon/">OR</a></li>
+    <li><a href="/hospitals/pennsylvania/">PA</a></li>
+    <li><a href="/hospitals/rhode-island/">RI</a></li>
+    <li><a href="/hospitals/south-carolina/">SC</a></li>
+    <li><a href="/hospitals/south-dakota/">SD</a></li>
+    <li><a href="/hospitals/tennessee/">TN</a></li>
+    <li><a href="/hospitals/texas/">TX</a></li>
+    <li><a href="/hospitals/utah/">UT</a></li>
+    <li><a href="/hospitals/virginia/">VA</a></li>
+    <li><a href="/hospitals/vermont/">VT</a></li>
+    <li><a href="/hospitals/washington/">WA</a></li>
+    <li><a href="/hospitals/wisconsin/">WI</a></li>
+    <li><a href="/hospitals/west-virginia/">WV</a></li>
+    <li><a href="/hospitals/wyoming/">WY</a></li>
+  </ul>
+
+  <footer>
+    <p><a href="/hospitals/">← All hospital reporting</a> · <a href="/notes/charity-care-gap/">Method note</a> · <a href="/docs/hcris/">What is HCRIS?</a> · <a href="/docs/schedule-h/">What is Schedule H?</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
+    <p>Page updated December 10, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical, legal, or financial advice. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>Sources: CMS HCRIS Hospital Cost Reports (form 2552-10, FY2022–FY2023), IRS Form 990 e-file (Schedule H, TY2022), Community Benefit Insight CCN↔EIN crosswalk, and CDC/ATSDR Social Vulnerability Index 2022.</p>
+  </footer>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

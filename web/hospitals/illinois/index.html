@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illinois nonprofit hospital charity care: IRS 990 vs CMS S-10 | trove</title>
+  <meta name="description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 104 matched nonprofit hospital systems in Illinois (tax year 2022).">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://troveproject.com/hospitals/illinois/">
+  <link rel="alternate" type="text/markdown" href="/hospitals/illinois/index.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Illinois nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta property="og:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 104 matched nonprofit hospital systems in Illinois (tax year 2022).">
+  <meta property="og:url" content="https://troveproject.com/hospitals/illinois/">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Illinois nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta name="twitter:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 104 matched nonprofit hospital systems in Illinois (tax year 2022).">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Illinois nonprofit hospital charity care: IRS Schedule H vs CMS S-10 (TY2022)",
+    "description": "Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 104 matched nonprofit hospital systems in Illinois (tax year 2022).",
+    "url": "https://troveproject.com/hospitals/illinois/",
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "creator": {
+      "@type": "Person",
+      "name": "Chris Betz",
+      "url": "https://cbetz.com",
+      "sameAs": [
+        "https://cbetz.com",
+        "https://x.com/thechrisbetz",
+        "https://github.com/cbetz"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "trove",
+      "url": "https://troveproject.com/"
+    },
+    "temporalCoverage": "2022/2023",
+    "spatialCoverage": "Illinois, United States",
+    "dateModified": "2026-12-10",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/vnd.apache.parquet",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "trove",
+        "item": "https://troveproject.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hospital reporting",
+        "item": "https://troveproject.com/hospitals/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Illinois",
+        "item": "https://troveproject.com/hospitals/illinois/"
+      }
+    ]
+  }
+]
+  </script>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    body.wide { max-width: 68rem; }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
+    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
+    .breadcrumb a { text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }
+    .subtitle { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }
+    .lead { font-size: 1.02rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }
+    h3 { font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
+    p, li, h1, h2, h3, dd { overflow-wrap: anywhere; }
+    td, th { overflow-wrap: break-word; }
+    td.use { min-width: 16rem; }
+    td.flags { min-width: 9rem; }
+    a { color: inherit; }
+    a:hover { opacity: 0.7; }
+    code { background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }
+    pre { background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .muted { color: var(--muted); }
+    .note { color: var(--muted); font-size: 0.9em; }
+    .callout { border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }
+    .callout p:first-child { margin-top: 0; }
+    .callout p:last-child { margin-bottom: 0; }
+    .facts { border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }
+    .facts div { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+    .facts div:last-child { border-bottom: 0; }
+    .facts dt { color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }
+    .facts dd { margin: 0; }
+    .links { list-style: none; padding: 0; margin: 0; }
+    .links li { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+    .links li:last-child { border-bottom: 0; }
+    .links .what { display: block; color: var(--muted); font-size: 0.85em; }
+    .related { list-style: none; padding: 0; margin: 0; }
+    .related li { padding: 0.3rem 0; }
+    .when { color: var(--muted); font-size: 0.85em; }
+    .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
+    caption { caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: var(--row-hover); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    .yearnav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
+    footer p { margin: 0 0 0.5rem; }
+    @media (max-width: 640px) {
+      body { padding-top: 1.5rem; }
+      h1 { font-size: 1.65rem; }
+      .facts div { flex-direction: column; gap: 0.1rem; }
+      .facts dt { min-width: auto; }
+    }
+  </style>
+</head>
+<body class="wide">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
+  <p class="breadcrumb"><a href="/">trove</a> / <a href="/hospitals/">Hospital reporting</a> / Illinois</p>
+
+  <header>
+    <h1>Illinois nonprofit hospital charity care</h1>
+    <p class="subtitle">104 matched nonprofit hospital systems · 26 in the ranked single-facility index · tax year 2022</p>
+  </header>
+
+  <p class="lead">trove matches <strong>104 nonprofit hospital systems in Illinois</strong> across IRS Form 990 Schedule H (tax year 2022) and CMS Medicare cost reports (Worksheet S-10, FY2022–FY2023). 99 have both figures reported, and 26 meet the single-facility, same-period criteria for the ranked index.</p>
+  <p class="callout">Among the 26 ranked single-facility hospitals in Illinois, 1 list direct offsetting revenue in IRS line 7a column (d) and 8 report an amount on CMS Worksheet S-10 line 5. The two lines are defined differently, so they can differ even when both filings are completed correctly. A missing figure is published as not reported, never $0.</p>
+
+  <h2>Ranked single-facility hospitals in Illinois (26)</h2>
+  <p class="note">One cost report under the EIN, fiscal periods ending within one month of each other, both figures at least $1M, and total expenses within 5%. Click any hospital for filing components and source links.</p>
+  <div class="scroll">
+    <table>
+      <caption>Illinois hospitals in the TY2022 ranked index, ordered by national dollar-difference rank.</caption>
+      <thead><tr><th class="num">#</th><th>Hospital</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th class="num">CMS − IRS</th><th class="num">% of larger</th></tr></thead>
+      <tbody>
+        <tr><td class="num">61</td><td><a href="/hospitals/university-of-chicago-hospitals/">University Of Chicago Hospitals</a><br><span class="when">Chicago · EIN 36-3488183</span></td><td class="num">$23.0M</td><td class="num">$30.7M</td><td class="num">+$7.7M</td><td class="num">25%</td></tr>
+        <tr><td class="num">76</td><td><a href="/hospitals/carle-foundation-hospital/">Carle Foundation Hospital</a><br><span class="when">Urbana · EIN 37-1119538</span></td><td class="num">$13.5M</td><td class="num">$20.4M</td><td class="num">+$6.9M</td><td class="num">34%</td></tr>
+        <tr><td class="num">98</td><td><a href="/hospitals/swedishamerican-hospital/">Swedishamerican Hospital</a><br><span class="when">Rockford · EIN 36-2222696</span></td><td class="num">$8.8M</td><td class="num">$13.9M</td><td class="num">+$5.1M</td><td class="num">37%</td></tr>
+        <tr><td class="num">104</td><td><a href="/hospitals/alexian-brothers-medical-center/">Alexian Brothers Medical Center</a><br><span class="when">Elk Grove Village · EIN 36-2596381</span></td><td class="num">$6.6M</td><td class="num">$11.5M</td><td class="num">+$5.0M</td><td class="num">43%</td></tr>
+        <tr><td class="num">108</td><td><a href="/hospitals/st-alexius-medical-center/">St. Alexius Medical Center</a><br><span class="when">Hoffman Estates · EIN 36-4251846</span></td><td class="num">$7.8M</td><td class="num">$12.7M</td><td class="num">+$4.9M</td><td class="num">39%</td></tr>
+        <tr><td class="num">110</td><td><a href="/hospitals/adventist-bolingbrook-hospital/">Adventist Bolingbrook Hospital</a><br><span class="when">Bolingbrook · EIN 65-1219504</span></td><td class="num">$4.8M</td><td class="num">$9.4M</td><td class="num">+$4.7M</td><td class="num">49%</td></tr>
+        <tr><td class="num">169</td><td><a href="/hospitals/silver-cross-hospital/">Silver Cross Hospital</a><br><span class="when">New Lenox · EIN 36-2174832</span></td><td class="num">$2.5M</td><td class="num">$5.2M</td><td class="num">+$2.7M</td><td class="num">51%</td></tr>
+        <tr><td class="num">187</td><td><a href="/hospitals/anderson-hospital/">Anderson Hospital</a><br><span class="when">Maryville · EIN 37-0662561</span></td><td class="num">$1.0M</td><td class="num">$3.3M</td><td class="num">+$2.3M</td><td class="num">70%</td></tr>
+        <tr><td class="num">206</td><td><a href="/hospitals/riverside-medical-center/">Riverside Medical Center</a><br><span class="when">Kankakee · EIN 36-2414944</span></td><td class="num">$1.2M</td><td class="num">$3.3M</td><td class="num">+$2.0M</td><td class="num">62%</td></tr>
+        <tr><td class="num">216</td><td><a href="/hospitals/midwestern-regional-medical-center/">Midwestern Regional Medical Center</a><br><span class="when">Zion · EIN 36-2510771</span></td><td class="num">$1.9M</td><td class="num">$3.8M</td><td class="num">+$1.9M</td><td class="num">50%</td></tr>
+        <tr><td class="num">224</td><td><a href="/hospitals/ingalls-memorial-hospital/">Ingalls Memorial Hospital</a><br><span class="when">Harvey · EIN 36-2170866</span></td><td class="num">$10.8M</td><td class="num">$9.0M</td><td class="num">−$1.8M</td><td class="num">17%</td></tr>
+        <tr><td class="num">239</td><td><a href="/hospitals/blessing-hospital/">Blessing Hospital</a><br><span class="when">Quincy · EIN 37-0661183</span></td><td class="num">$5.4M</td><td class="num">$7.1M</td><td class="num">+$1.7M</td><td class="num">24%</td></tr>
+        <tr><td class="num">244</td><td><a href="/hospitals/copley-memorial-hospital/">Copley Memorial Hospital</a><br><span class="when">Aurora · EIN 36-2170840</span></td><td class="num">$3.8M</td><td class="num">$5.5M</td><td class="num">+$1.6M</td><td class="num">30%</td></tr>
+        <tr><td class="num">261</td><td><a href="/hospitals/ssm-health-good-samaritan-hospital/">Ssm Health Good Samaritan Hospital</a><br><span class="when">Mt Vernon · EIN 43-0653587</span></td><td class="num">$1.3M</td><td class="num">$2.7M</td><td class="num">+$1.5M</td><td class="num">54%</td></tr>
+        <tr><td class="num">288</td><td><a href="/hospitals/ottawa-regional-hospital-healthcar/">Ottawa Regional Hospital &amp; Healthcar</a><br><span class="when">Ottawa · EIN 36-2604009</span></td><td class="num">$1.3M</td><td class="num">$2.5M</td><td class="num">+$1.2M</td><td class="num">48%</td></tr>
+        <tr><td class="num">339</td><td><a href="/hospitals/st-bernard-hospital/">St. Bernard Hospital</a><br><span class="when">Chicago · EIN 36-2264414</span></td><td class="num">$5.0M</td><td class="num">$5.8M</td><td class="num">+$791K</td><td class="num">14%</td></tr>
+        <tr><td class="num">350</td><td><a href="/hospitals/hoopeston-community-memorial-hospita/">Hoopeston Community Memorial Hospita</a><br><span class="when">Hoopseton · EIN 36-3637465</span></td><td class="num">$1.4M</td><td class="num">$2.1M</td><td class="num">+$688K</td><td class="num">34%</td></tr>
+        <tr><td class="num">354</td><td><a href="/hospitals/sarah-bush-lincoln-health-center/">Sarah Bush Lincoln Health Center</a><br><span class="when">Mattoon · EIN 23-7098532</span></td><td class="num">$3.6M</td><td class="num">$2.9M</td><td class="num">−$667K</td><td class="num">19%</td></tr>
+        <tr><td class="num">356</td><td><a href="/hospitals/oak-park-hospital/">Oak Park Hospital</a><br><span class="when">Oak Park · EIN 36-2183812</span></td><td class="num">$3.3M</td><td class="num">$2.7M</td><td class="num">−$661K</td><td class="num">20%</td></tr>
+        <tr><td class="num">390</td><td><a href="/hospitals/adventist-glenoaks-hospital/">Adventist Glenoaks Hospital</a><br><span class="when">Glendale Heights · EIN 36-3208390</span></td><td class="num">$3.2M</td><td class="num">$2.7M</td><td class="num">−$433K</td><td class="num">14%</td></tr>
+        <tr><td class="num">408</td><td><a href="/hospitals/norwegian-american-hospital/">Norwegian American Hospital</a><br><span class="when">Chicago · EIN 36-1564290</span></td><td class="num">$3.1M</td><td class="num">$2.7M</td><td class="num">−$356K</td><td class="num">12%</td></tr>
+        <tr><td class="num">410</td><td><a href="/hospitals/carle-bromenn-medical-center/">Carle  Bromenn Medical Center</a><br><span class="when">Normal · EIN 85-0682363</span></td><td class="num">$1.8M</td><td class="num">$2.2M</td><td class="num">+$339K</td><td class="num">16%</td></tr>
+        <tr><td class="num">432</td><td><a href="/hospitals/richland-memorial-hospital/">Richland Memorial Hospital</a><br><span class="when">Olney · EIN 37-1363001</span></td><td class="num">$1.1M</td><td class="num">$1.3M</td><td class="num">+$257K</td><td class="num">20%</td></tr>
+        <tr><td class="num">451</td><td><a href="/hospitals/loretto-hospital/">Loretto Hospital</a><br><span class="when">Chicago · EIN 36-2200248</span></td><td class="num">$1.8M</td><td class="num">$2.0M</td><td class="num">+$185K</td><td class="num">9%</td></tr>
+        <tr><td class="num">474</td><td><a href="/hospitals/touchette-regional-hospital/">Touchette Regional Hospital</a><br><span class="when">Centreville · EIN 37-1305510</span></td><td class="num">$1.5M</td><td class="num">$1.4M</td><td class="num">−$59K</td><td class="num">4%</td></tr>
+        <tr><td class="num">491</td><td><a href="/hospitals/gibson-area-hospital-and-health-svcs/">Gibson Area Hospital And Health Svcs</a><br><span class="when">Gibson City · EIN 37-0647938</span></td><td class="num">$1.6M</td><td class="num">$1.6M</td><td class="num">$0</td><td class="num">0%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Other matched nonprofit hospital systems in Illinois (78)</h2>
+  <p class="note">Multi-hospital systems filed under one EIN, facilities under $1M on either line, non-aligned fiscal periods, or systems with one line not reported. Select any row to open its full breakdown in the interactive lookup.</p>
+  <div class="scroll">
+    <table>
+      <caption>Additional matched nonprofit hospital systems in Illinois (TY2022).</caption>
+      <thead><tr><th>Hospital or system</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th>990 period end</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/hospitals/#h=364724966">Northwestern Memorial HealthCare Group</a><br><span class="when">Chicago · EIN 36-4724966 · 8 CCNs</span></td><td class="num">$67.5M</td><td class="num">$109.3M</td><td class="nowrap">2023-08-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362169147">Advocate Health And Hospitals Corp</a><br><span class="when">Oak Lawn · EIN 36-2169147 · 5 CCNs</span></td><td class="num">$35.6M</td><td class="num">$30.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370813229">OSF Healthcare System</a><br><span class="when">Peoria · EIN 37-0813229 · 13 CCNs</span></td><td class="num">$27.6M</td><td class="num">$42.4M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362174823">Rush University Medical Center</a><br><span class="when">Chicago · EIN 36-2174823</span></td><td class="num">$23.1M</td><td class="num">$14.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362167060">Northshore University Healthsystem</a><br><span class="when">Evanston · EIN 36-2167060</span></td><td class="num">$17.8M</td><td class="num">$26.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=364015560">Loyola University Medical Center</a><br><span class="when">Maywood · EIN 36-4015560</span></td><td class="num">$19.6M</td><td class="num">$17.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=900756744">Memorial Health System Group</a><br><span class="when">Springfield · EIN 90-0756744 · 6 CCNs · different periods</span></td><td class="num">$4.3M</td><td class="num">$8.5M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362170833">Ann &amp; Robert H. Lurie Childrens Hos</a><br><span class="when">Chicago · EIN 36-2170833 · one line missing</span></td><td class="num">$1.9M</td><td class="num">not reported</td><td class="nowrap">2023-08-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362235165">Presence Chicago Hospitals Network</a><br><span class="when">Chicago · EIN 36-2235165 · 4 CCNs</span></td><td class="num">$16.5M</td><td class="num">$26.5M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=363196629">Advocate Northside Health System</a><br><span class="when">Chicago · EIN 36-3196629</span></td><td class="num">$3.1M</td><td class="num">$4.9M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=364195126">Presence Central and Suburban Hospitals Network</a><br><span class="when">Joliet · EIN 36-4195126 · 4 CCNs</span></td><td class="num">$20.4M</td><td class="num">$31.5M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=363297173">Edward Hospital</a><br><span class="when">Naperville · EIN 36-3297173</span></td><td class="num">$3.9M</td><td class="num">$3.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370618939">Southern Illinois Hospital Services</a><br><span class="when">Carbondale · EIN 37-0618939 · 3 CCNs</span></td><td class="num">$4.4M</td><td class="num">$8.8M</td><td class="nowrap">2023-03-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370661238">St. Johns Hospital</a><br><span class="when">Springfield · EIN 37-0661238</span></td><td class="num">$857K</td><td class="num">$3.7M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362340313">Northwest Community Hospital</a><br><span class="when">Arlington Heights · EIN 36-2340313</span></td><td class="num">$4.2M</td><td class="num">$7.8M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362276984">Adventist Midwest Health</a><br><span class="when">Hinsdale · EIN 36-2276984 · 2 CCNs</span></td><td class="num">$5.3M</td><td class="num">$7.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=352339114">Elmhurst Memorial Hospital</a><br><span class="when">Elmhurst · EIN 35-2339114</span></td><td class="num">$4.7M</td><td class="num">$2.7M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362167920">Advocate Sherman Hospital</a><br><span class="when">Elgin · EIN 36-2167920</span></td><td class="num">$6.1M</td><td class="num">$6.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370661223">Methodist Medical Ctr Of Illinois</a><br><span class="when">Peoria · EIN 37-0661223</span></td><td class="num">$1.8M</td><td class="num">$3.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=262525968">Condell Medical Center</a><br><span class="when">Libertyville · EIN 26-2525968</span></td><td class="num">$7.2M</td><td class="num">$6.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362739299">Trinity Medical Center</a><br><span class="when">Rock Island · EIN 36-2739299 · 2 CCNs</span></td><td class="num">$2.3M</td><td class="num">$3.4M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=361509000">Mount Sinai Hospital Medical Center</a><br><span class="when">Chicago · EIN 36-1509000</span></td><td class="num">$31.6M</td><td class="num">$23.4M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362167847">Javon Bea Hospital</a><br><span class="when">Rockford · EIN 36-2167847</span></td><td class="num">$1.8M</td><td class="num">$3.1M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362179813">Swedish Covenant Health</a><br><span class="when">Chicago · EIN 36-2179813</span></td><td class="num">$9.6M</td><td class="num">$12.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370663567">St. Elizabeth Hospital</a><br><span class="when">Ofallon · EIN 37-0663567</span></td><td class="num">$861K</td><td class="num">$2.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=363332852">Macneal Hospital</a><br><span class="when">Berwyn · EIN 36-3332852</span></td><td class="num">$7.9M</td><td class="num">$8.9M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362170155">Morris Hospital</a><br><span class="when">Morris · EIN 36-2170155</span></td><td class="num">$2.8M</td><td class="num">$4.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370661244">St Marys Hospital</a><br><span class="when">Decatur · EIN 37-0661244</span></td><td class="num">$226K</td><td class="num">$1.8M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=363616314">Genesis Medical Center - Silvis</a><br><span class="when">Silvis · EIN 36-3616314</span></td><td class="num">$1.2M</td><td class="num">$1.4M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370661233">St. Anthonys Memorial Hospital</a><br><span class="when">Effingham · EIN 37-0661233</span></td><td class="num">$504K</td><td class="num">$2.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=361000540">Katherine Shaw Bethea Hospital</a><br><span class="when">Dixon · EIN 36-1000540</span></td><td class="num">$226K</td><td class="num">$452K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362181997">Fhn Memorial Hospital</a><br><span class="when">Freeport · EIN 36-2181997</span></td><td class="num">$725K</td><td class="num">$742K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362379649">Gottlieb Memorial Hospital</a><br><span class="when">Melrose Park · EIN 36-2379649</span></td><td class="num">$3.5M</td><td class="num">$4.8M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=510217097">Saint Anthony Hospital</a><br><span class="when">Chicago · EIN 51-0217097</span></td><td class="num">$13.7M</td><td class="num">$5.5M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362170133">Holy Cross Hospital</a><br><span class="when">Chicago · EIN 36-2170133</span></td><td class="num">$5.5M</td><td class="num">$5.0M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370673506">Graham Hospital Association</a><br><span class="when">Canton · EIN 37-0673506</span></td><td class="num">$1.1M</td><td class="num">$1.4M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=862358048">Insights Hospital And Medical Center</a><br><span class="when">Chicago · EIN 86-2358048</span></td><td class="num">$2.8M</td><td class="num">$1.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370681540">Proctor Hospital</a><br><span class="when">Peoria · EIN 37-0681540</span></td><td class="num">$369K</td><td class="num">$1.6M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370860281">Paris Community Hospital</a><br><span class="when">Paris · EIN 37-0860281</span></td><td class="num">$2.5M</td><td class="num">$826K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370662580">Ssm Health St. Marys Hospital</a><br><span class="when">Centralia · EIN 37-0662580</span></td><td class="num">$606K</td><td class="num">$1.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=366000085">Thorek Memorial Hospital</a><br><span class="when">Chicago · EIN 36-6000085 · 2 CCNs</span></td><td class="num">$313K</td><td class="num">$717K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362448028">Jackson Park Hospital</a><br><span class="when">Chicago · EIN 36-2448028</span></td><td class="num">$7.0M</td><td class="num">$1.6M</td><td class="nowrap">2023-03-31</td></tr>
+        <tr><td><a href="/hospitals/#h=361703630">Roseland Community Hospital</a><br><span class="when">Chicago · EIN 36-1703630</span></td><td class="num">$0</td><td class="num">$603K</td><td class="nowrap">2023-03-31</td></tr>
+        <tr><td><a href="/hospitals/#h=362167884">St. Margarets Health - Spring Valley</a><br><span class="when">Spring Valley · EIN 36-2167884 · one line missing</span></td><td class="num">$544K</td><td class="num">not reported</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362170143">Larabida Childrens Hospital</a><br><span class="when">Chicago · EIN 36-2170143 · one line missing</span></td><td class="num">$7K</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370661215">Kirby Hospital</a><br><span class="when">Monticello · EIN 37-0661215</span></td><td class="num">$623K</td><td class="num">$553K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=371208459">St. Josephs Hospital</a><br><span class="when">Breese · EIN 37-1208459</span></td><td class="num">$244K</td><td class="num">$691K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=237426289">Harrisburg Medical Center Inc.</a><br><span class="when">Harrisburg · EIN 23-7426289</span></td><td class="num">$715K</td><td class="num">$625K</td><td class="nowrap">2023-03-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370661202">Fairfield Memorial Hospital</a><br><span class="when">Fairfield · EIN 37-0661202</span></td><td class="num">$906K</td><td class="num">$338K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362548549">Rochelle Community Hospital</a><br><span class="when">Rochelle · EIN 36-2548549</span></td><td class="num">$445K</td><td class="num">$619K</td><td class="nowrap">2023-04-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370692351">Pekin Memorial Hospital</a><br><span class="when">Pekin · EIN 37-0692351</span></td><td class="num">$209K</td><td class="num">$528K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370661236">St. Francis Hospital</a><br><span class="when">Litchfield · EIN 37-0661236</span></td><td class="num">$123K</td><td class="num">$546K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=361799520">South Shore Hospital Corporation</a><br><span class="when">Chicago · EIN 36-1799520</span></td><td class="num">$342K</td><td class="num">$731K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=201244058">Ferrell Hospital</a><br><span class="when">El Dorado · EIN 20-1244058</span></td><td class="num">$0</td><td class="num">$744K</td><td class="nowrap">2023-03-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370663568">St. Josephs Hospital-highland Il</a><br><span class="when">Highland · EIN 37-0663568</span></td><td class="num">$141K</td><td class="num">$529K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370684691">Memorial Hospital Association</a><br><span class="when">Carthage · EIN 37-0684691</span></td><td class="num">$500K</td><td class="num">$1.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370645239">Carlinville Area Hospital</a><br><span class="when">Carlinville · EIN 37-0645239</span></td><td class="num">$46K</td><td class="num">$46K</td><td class="nowrap">2023-07-31</td></tr>
+        <tr><td><a href="/hospitals/#h=920573933">Crossroads Community Hospital</a><br><span class="when">Mt Vernon · EIN 92-0573933</span></td><td class="num">$28K</td><td class="num">$206K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=201890414">Fayette County Hospital</a><br><span class="when">Vandalia · EIN 20-1890414</span></td><td class="num">$325K</td><td class="num">$325K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=362167785">Mendota Community Hospital</a><br><span class="when">Mendota · EIN 36-2167785</span></td><td class="num">$478K</td><td class="num">$634K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370673512">Iroquois Memorial Hospital</a><br><span class="when">Watseka · EIN 37-0673512 · different periods</span></td><td class="num">$97K</td><td class="num">$109K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=204560540">Midwest Medical Center</a><br><span class="when">Galena · EIN 20-4560540</span></td><td class="num">$137K</td><td class="num">$203K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370808925">Hopedale Medical Complex</a><br><span class="when">Hopedale · EIN 37-0808925</span></td><td class="num">$155K</td><td class="num">$132K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=371396010">Bcc Dba Illini Community Hospital</a><br><span class="when">Pittsfield · EIN 37-1396010</span></td><td class="num">$363K</td><td class="num">$528K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370661218">Marshall Browning Hospital</a><br><span class="when">Duquoin · EIN 37-0661218</span></td><td class="num">$130K</td><td class="num">$133K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=376062326">Pana Community Hospital</a><br><span class="when">Pana · EIN 37-6062326</span></td><td class="num">$580K</td><td class="num">$7K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370661208">Hillsboro Area Hospital</a><br><span class="when">Hillsboro · EIN 37-0661208</span></td><td class="num">$127K</td><td class="num">$118K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=311551871">Harvard Memorial Hospital</a><br><span class="when">Harvard · EIN 31-1551871</span></td><td class="num">$65K</td><td class="num">$467K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=884142509">Red Bud Regional Hospital</a><br><span class="when">Red Bud · EIN 88-4142509</span></td><td class="num">$29K</td><td class="num">$191K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370792770">Greenville Regional Hospital</a><br><span class="when">Greenville · EIN 37-0792770</span></td><td class="num">$85K</td><td class="num">$302K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=800618988">Lawrence County Memorial Hospital</a><br><span class="when">Lawrenceville · EIN 80-0618988 · one line missing</span></td><td class="num">$1.0M</td><td class="num">not reported</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=850688306">Carle Eureka Hospital</a><br><span class="when">Eureka · EIN 85-0688306 · one line missing</span></td><td class="num">$200K</td><td class="num">not reported</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=920574426">Union County Hospital District</a><br><span class="when">Anna · EIN 92-0574426</span></td><td class="num">$51K</td><td class="num">$186K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370624255">Community Hospital Of Staunton</a><br><span class="when">Staunton · EIN 37-0624255</span></td><td class="num">$185K</td><td class="num">$431K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370512290">Hshs Good Shepherd Hospital</a><br><span class="when">Shelbybille · EIN 37-0512290</span></td><td class="num">$59K</td><td class="num">$206K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=454475683">Genesis Medical Center - Aledo</a><br><span class="when">Aledo · EIN 45-4475683</span></td><td class="num">$143K</td><td class="num">$177K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=370673461">Thomas H Boyd Critical Acc Hospital</a><br><span class="when">Carrollton · EIN 37-0673461</span></td><td class="num">$66K</td><td class="num">$66K</td><td class="nowrap">2023-08-31</td></tr>
+        <tr><td><a href="/hospitals/#h=370702309">Hardin County General Hospital</a><br><span class="when">Rosiclare · EIN 37-0702309</span></td><td class="num">$416K</td><td class="num">$68K</td><td class="nowrap">2023-03-31</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Query Illinois hospitals with DuckDB</h2>
+<pre><code>SELECT hospital_name, ein,
+       sched_h_financial_assistance_at_cost::BIGINT AS irs_7a_net,
+       hcris_charity_care_cost::BIGINT AS cms_s10_line23,
+       charity_gap::BIGINT AS cms_minus_irs
+FROM &#x27;https://troveproject.com/data/community_benefit_gap_2022.parquet&#x27;
+WHERE state = &#x27;IL&#x27; AND period_aligned
+ORDER BY abs(charity_gap) DESC NULLS LAST;</code></pre>
+  <p>Or install the <a href="/skills/hcris-analyst/"><code>hcris-analyst</code> Claude Code skill</a> and ask: <em>"Which Illinois hospitals have the largest difference between IRS Schedule H 7a and CMS S-10 line 23?"</em></p>
+
+  <h2>Browse another state</h2>
+  <ul class="yearnav">
+    <li><a href="/hospitals/alaska/">AK</a></li>
+    <li><a href="/hospitals/alabama/">AL</a></li>
+    <li><a href="/hospitals/arkansas/">AR</a></li>
+    <li><a href="/hospitals/arizona/">AZ</a></li>
+    <li><a href="/hospitals/california/">CA</a></li>
+    <li><a href="/hospitals/colorado/">CO</a></li>
+    <li><a href="/hospitals/connecticut/">CT</a></li>
+    <li><a href="/hospitals/district-of-columbia/">DC</a></li>
+    <li><a href="/hospitals/delaware/">DE</a></li>
+    <li><a href="/hospitals/florida/">FL</a></li>
+    <li><a href="/hospitals/georgia/">GA</a></li>
+    <li><a href="/hospitals/hawaii/">HI</a></li>
+    <li><a href="/hospitals/iowa/">IA</a></li>
+    <li><a href="/hospitals/idaho/">ID</a></li>
+    <li><strong>IL</strong></li>
+    <li><a href="/hospitals/indiana/">IN</a></li>
+    <li><a href="/hospitals/kansas/">KS</a></li>
+    <li><a href="/hospitals/kentucky/">KY</a></li>
+    <li><a href="/hospitals/louisiana/">LA</a></li>
+    <li><a href="/hospitals/massachusetts/">MA</a></li>
+    <li><a href="/hospitals/maryland/">MD</a></li>
+    <li><a href="/hospitals/maine/">ME</a></li>
+    <li><a href="/hospitals/michigan/">MI</a></li>
+    <li><a href="/hospitals/minnesota/">MN</a></li>
+    <li><a href="/hospitals/missouri/">MO</a></li>
+    <li><a href="/hospitals/mississippi/">MS</a></li>
+    <li><a href="/hospitals/montana/">MT</a></li>
+    <li><a href="/hospitals/north-carolina/">NC</a></li>
+    <li><a href="/hospitals/north-dakota/">ND</a></li>
+    <li><a href="/hospitals/nebraska/">NE</a></li>
+    <li><a href="/hospitals/new-hampshire/">NH</a></li>
+    <li><a href="/hospitals/new-jersey/">NJ</a></li>
+    <li><a href="/hospitals/new-mexico/">NM</a></li>
+    <li><a href="/hospitals/nevada/">NV</a></li>
+    <li><a href="/hospitals/new-york/">NY</a></li>
+    <li><a href="/hospitals/ohio/">OH</a></li>
+    <li><a href="/hospitals/oklahoma/">OK</a></li>
+    <li><a href="/hospitals/oregon/">OR</a></li>
+    <li><a href="/hospitals/pennsylvania/">PA</a></li>
+    <li><a href="/hospitals/rhode-island/">RI</a></li>
+    <li><a href="/hospitals/south-carolina/">SC</a></li>
+    <li><a href="/hospitals/south-dakota/">SD</a></li>
+    <li><a href="/hospitals/tennessee/">TN</a></li>
+    <li><a href="/hospitals/texas/">TX</a></li>
+    <li><a href="/hospitals/utah/">UT</a></li>
+    <li><a href="/hospitals/virginia/">VA</a></li>
+    <li><a href="/hospitals/vermont/">VT</a></li>
+    <li><a href="/hospitals/washington/">WA</a></li>
+    <li><a href="/hospitals/wisconsin/">WI</a></li>
+    <li><a href="/hospitals/west-virginia/">WV</a></li>
+    <li><a href="/hospitals/wyoming/">WY</a></li>
+  </ul>
+
+  <footer>
+    <p><a href="/hospitals/">← All hospital reporting</a> · <a href="/notes/charity-care-gap/">Method note</a> · <a href="/docs/hcris/">What is HCRIS?</a> · <a href="/docs/schedule-h/">What is Schedule H?</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
+    <p>Page updated December 10, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical, legal, or financial advice. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>Sources: CMS HCRIS Hospital Cost Reports (form 2552-10, FY2022–FY2023), IRS Form 990 e-file (Schedule H, TY2022), Community Benefit Insight CCN↔EIN crosswalk, and CDC/ATSDR Social Vulnerability Index 2022.</p>
+  </footer>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

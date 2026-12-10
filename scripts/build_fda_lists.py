@@ -22,6 +22,7 @@ from __future__ import annotations
 import csv
 import json
 import statistics
+from collections import Counter
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -39,6 +40,7 @@ from fda_site_common import (
     cber_use,
     designations,
     esc,
+    faq_jsonld,
     fmt_date,
     fmt_date_long,
     is_priority,
@@ -55,7 +57,7 @@ from fda_site_common import (
 COMPILATION_CSV = Path("web/data/fda_nme_compilation.csv")
 COMPILATION_SOURCE = Path("web/data/fda_nme_compilation_source.json")
 DRUGS_INDEX = Path("web/drugs/index.html")
-RESERVED_SLUGS = {"statistics", "compilation"}
+RESERVED_SLUGS = {"statistics", "compilation", "cell-and-gene-therapies", "classes", "sponsors"}
 
 _FLAG_SHORT = {
     "priority review": None,  # shown in its own column
@@ -801,6 +803,17 @@ GROUP BY 1 ORDER BY 1 DESC;</code></pre>"""
             "dateModified": modified,
             "isBasedOn": [COMPILATION_PAGE_URL, f"{SITE}/drugs/compilation/"],
         },
+        faq_jsonld(
+            [
+                ("How many novel drugs does the FDA approve each year?", q_per_year),
+                ("How long does FDA take to approve a novel drug?", q_time),
+                (
+                    "How many novel approvals use priority review, orphan designation or an expedited program?",
+                    q_share,
+                ),
+                ("How many drugs has the FDA approved in total?", q_total),
+            ]
+        ),
         breadcrumbs([("trove", "/"), ("FDA drug approvals", "/drugs/"), ("Statistics", path)]),
     ]
     page = page_shell(
@@ -1048,6 +1061,22 @@ df = pd.read_csv("{SITE}/data/fda_nme_compilation.csv", dtype={{"application_num
                 },
             ],
         },
+        faq_jsonld(
+            [
+                (
+                    f"Where can I download FDA's NME compilation ({y0}–{y1}) as CSV or Parquet?",
+                    f"trove converts FDA's official Excel workbook ({file_name}) into UTF-8 CSV "
+                    f"({SITE}/data/fda_nme_compilation.csv) and Parquet ({SITE}/data/fda_nme_compilation.parquet) "
+                    f"with all {n:,} CDER novel approvals from {y0} through {y1}.",
+                ),
+                (
+                    "Does FDA's CDER NME compilation include cell and gene therapies or generics?",
+                    "No. The compilation covers CDER new molecular entities (NDAs) and new therapeutic "
+                    "biologics (BLAs) at original approval. CBER cell and gene therapies, vaccines, "
+                    "generics, biosimilars, and supplemental indications are not included.",
+                ),
+            ]
+        ),
         breadcrumbs([("trove", "/"), ("FDA drug approvals", "/drugs/"), ("Compilation", path)]),
     ]
     page = page_shell(
@@ -1092,6 +1121,412 @@ df = pd.read_csv("{SITE}/data/fda_nme_compilation.csv", dtype={{"application_num
     return page, "\n".join(md)
 
 
+# --- CBER cell & gene therapies, pharmacologic classes, sponsors ------------
+
+
+def render_cber(index_rows: list[dict], modified: str) -> tuple[str, str]:
+    cber = sorted(
+        (r for r in index_rows if r.get("regulatory_center") == "CBER"),
+        key=lambda r: (r["approval_date"], r["drug_name"]),
+        reverse=True,
+    )
+    years = sorted({r["year"] for r in cber})
+    y0, y1 = years[0], years[-1]
+    n = len(cber)
+    by_year = Counter(r["year"] for r in cber)
+    path = "/drugs/cell-and-gene-therapies/"
+    title = f"FDA approved cell and gene therapies ({y0}–{y1}): {n} CBER approvals | trove"
+    description = (
+        f"Complete list of {n} FDA CBER cell and gene therapy approvals from {y0} through {y1}, "
+        f"with approval dates, active ingredients, manufacturers, BLA numbers, and direct links to "
+        f"package inserts and FDA product pages."
+    )
+    lead = (
+        f"FDA's Center for Biologics Evaluation and Research (CBER) approved "
+        f"<strong>{n} cellular and gene therapy products from {y0} through {y1}</strong> "
+        f"in trove's index. Because CBER products are listed separately from CDER's annual "
+        f"<em>Novel Drug Approvals</em> table, they are often missed in drug-approval counts."
+    )
+    year_summary = ", ".join(f"{y}: {by_year[y]}" for y in sorted(by_year, reverse=True))
+    table_rows = "\n".join(
+        "        <tr>"
+        f'<td class="nowrap">{esc(fmt_date(r["approval_date"]))}</td>'
+        f'<td><a href="/drugs/{slugify(r["drug_name"])}/">{esc(r["drug_name"])}</a></td>'
+        f"<td>{esc(r.get('active_ingredient') or '—')}</td>"
+        f"<td>{esc(title_case(r.get('sponsor')) or '—')}</td>"
+        f'<td class="nowrap">{esc((r.get("application_type") or "") + " " + (r.get("application_number") or ""))}</td>'
+        f'<td class="use">{esc(short_use(cber_use(r.get("indication")), 200))}</td>'
+        "</tr>"
+        for r in cber
+    )
+    sql = (
+        "SELECT approval_date, drug_name, active_ingredient, sponsor, application_number\n"
+        f"FROM '{SITE}/data/fda_approvals_nme_recent.parquet'\n"
+        "WHERE regulatory_center = 'CBER'\n"
+        "ORDER BY approval_date DESC;"
+    )
+    body = f"""  <header>
+    <h1>FDA approved cell and gene therapies ({y0}–{y1})</h1>
+    <p class="subtitle">{n} CBER approvals · {esc(year_summary)}</p>
+  </header>
+
+  <p class="lead">{lead}</p>
+  <p class="note">Every row below links to a dedicated page with the approval date, BLA number, manufacturer, FDA package insert PDF, and CBER product page (Summary Basis for Regulatory Action and review memos).</p>
+
+  <h2>All {n} CBER cell and gene therapy approvals ({y0}–{y1})</h2>
+  <div class="scroll">
+    <table>
+      <caption>FDA CBER cellular and gene therapy approvals, newest first.</caption>
+      <thead><tr><th>Approved</th><th>Brand name</th><th>Active ingredient</th><th>Manufacturer</th><th>Application</th><th>Indication</th></tr></thead>
+      <tbody>
+{table_rows}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Query CBER approvals with DuckDB</h2>
+<pre><code>{esc(sql)}</code></pre>
+  <p>Source: FDA <a href="{CBER_PRODUCTS_URL}" rel="noopener">Approved Cellular and Gene Therapy Products ↗</a>. See also <a href="/drugs/">all 331 novel approvals (CDER + CBER)</a> and <a href="/drugs/statistics/">CDER approval statistics</a>.</p>"""
+
+    nodes = [
+        {
+            "@context": "https://schema.org",
+            "@type": "Dataset",
+            "name": f"FDA CBER cell and gene therapy approvals ({y0}–{y1})",
+            "description": description,
+            "url": f"{SITE}{path}",
+            "isBasedOn": CBER_PRODUCTS_URL,
+            "license": "https://www.usa.gov/government-works",
+            "isAccessibleForFree": True,
+            "creator": PERSON,
+            "publisher": PUBLISHER,
+            "temporalCoverage": f"{y0}/{y1}",
+            "spatialCoverage": "United States",
+            "dateModified": modified,
+        },
+        faq_jsonld(
+            [
+                (
+                    f"How many cell and gene therapies has the FDA approved from {y0} to {y1}?",
+                    f"FDA's CBER approved {n} cellular and gene therapy products in trove's "
+                    f"{y0}–{y1} index ({year_summary}).",
+                ),
+                (
+                    "Why are cell and gene therapies missing from FDA's CDER Novel Drug Approvals list?",
+                    "Cell and gene therapies are regulated by FDA's Center for Biologics Evaluation "
+                    "and Research (CBER), whereas the annual Novel Drug Approvals list covers only "
+                    "CDER small-molecule drugs and antibody biologics. trove indexes both centers.",
+                ),
+            ]
+        ),
+        breadcrumbs(
+            [("trove", "/"), ("FDA drug approvals", "/drugs/"), ("Cell and gene therapies", path)]
+        ),
+    ]
+    html_out = page_shell(
+        title=title,
+        description=description,
+        path=path,
+        og_title=f"FDA approved cell and gene therapies ({y0}–{y1}) — {n} CBER approvals",
+        nodes=nodes,
+        crumbs_html='<a href="/">trove</a> / <a href="/drugs/">FDA drug approvals</a> / Cell and gene therapies',
+        body=body,
+        footer=standard_footer(modified),
+        markdown_path=f"{path}index.md",
+        wide=True,
+    )
+    md = [
+        f"# FDA approved cell and gene therapies ({y0}–{y1})",
+        "",
+        _strip_tags(lead),
+        "",
+        f"Approvals by year: {year_summary}.",
+        "",
+        "| Approved | Brand name | Active ingredient | Manufacturer | Application |",
+        "|---|---|---|---|---|",
+        *[
+            f"| {r['approval_date']} | [{r['drug_name']}]({SITE}/drugs/{slugify(r['drug_name'])}/index.md) | "
+            f"{r.get('active_ingredient') or '—'} | {title_case(r.get('sponsor')) or '—'} | "
+            f"{((r.get('application_type') or '') + ' ' + (r.get('application_number') or '')).strip()} |"
+            for r in cber
+        ],
+        "",
+        "## DuckDB query",
+        "",
+        "```sql",
+        sql,
+        "```",
+        "",
+        f"Source: FDA Approved Cellular and Gene Therapy Products ({CBER_PRODUCTS_URL}). "
+        f"Page: {SITE}{path} (updated {modified}).",
+        "",
+    ]
+    return html_out, "\n".join(md)
+
+
+def render_classes(index_rows: list[dict], modified: str) -> tuple[str, str]:
+    by_class: dict[str, list[dict]] = {}
+    with_epc = 0
+    for r in index_rows:
+        epc = r.get("pharm_class_epc") or ""
+        classes = [c.strip() for c in epc.split(";") if c.strip()]
+        if classes:
+            with_epc += 1
+        for c in classes:
+            by_class.setdefault(c, []).append(r)
+
+    ordered_classes = sorted(by_class.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))
+    y0 = min(r["year"] for r in index_rows)
+    y1 = max(r["year"] for r in index_rows)
+    path = "/drugs/classes/"
+    title = f"FDA novel drug approvals by pharmacologic class ({y0}–{y1}) | trove"
+    description = (
+        f"Browse {len(ordered_classes)} FDA established pharmacologic classes (EPCs) across "
+        f"{with_epc} novel drug approvals ({y0}–{y1}), with links to each drug's approval facts "
+        f"and FDA review package."
+    )
+    lead = (
+        f"openFDA labeling data assigns an <strong>established pharmacologic class (EPC)</strong> "
+        f"to <strong>{with_epc} of the {len(index_rows)}</strong> novel drug approvals in trove's "
+        f"{y0}–{y1} index, spanning <strong>{len(ordered_classes)} classes</strong>. "
+        f"A drug can belong to more than one class."
+    )
+
+    rows_html = []
+    md_rows = []
+    for cls, drugs in ordered_classes:
+        drugs_sorted = sorted(
+            drugs, key=lambda r: (r["approval_date"], r["drug_name"]), reverse=True
+        )
+        links = " · ".join(
+            f'<a href="/drugs/{slugify(d["drug_name"])}/">{esc(d["drug_name"])}</a> '
+            f'<span class="when">({d["year"]})</span>'
+            for d in drugs_sorted
+        )
+        rows_html.append(
+            f'        <tr id="{slugify(cls)}">'
+            f"<td><strong>{esc(cls)}</strong></td>"
+            f'<td class="num">{len(drugs_sorted)}</td>'
+            f"<td>{links}</td>"
+            "</tr>"
+        )
+        md_links = ", ".join(
+            f"[{d['drug_name']}]({SITE}/drugs/{slugify(d['drug_name'])}/index.md) ({d['year']})"
+            for d in drugs_sorted
+        )
+        md_rows.append(f"| {cls} | {len(drugs_sorted)} | {md_links} |")
+
+    body = f"""  <header>
+    <h1>FDA novel drug approvals by pharmacologic class</h1>
+    <p class="subtitle">{len(ordered_classes)} established pharmacologic classes (EPCs) · {with_epc} tagged approvals ({y0}–{y1})</p>
+  </header>
+
+  <p class="lead">{lead}</p>
+  <p class="note">Pharmacologic classes are read from FDA's openFDA drug labeling endpoint. Newly approved drugs and some CBER biologics do not yet carry an EPC in openFDA and are omitted from this table; all {len(index_rows)} approvals remain in the <a href="/drugs/">main index</a>.</p>
+
+  <h2>Approvals grouped by established pharmacologic class</h2>
+  <div class="scroll">
+    <table>
+      <caption>Ordered by number of indexed novel approvals, then alphabetically.</caption>
+      <thead><tr><th>Pharmacologic class (EPC)</th><th class="num">Drugs</th><th>Approved drugs ({y0}–{y1})</th></tr></thead>
+      <tbody>
+{chr(10).join(rows_html)}
+      </tbody>
+    </table>
+  </div>"""
+
+    nodes = [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": f"FDA novel drug approvals by pharmacologic class ({y0}–{y1})",
+            "description": description,
+            "url": f"{SITE}{path}",
+            "author": PERSON,
+            "publisher": PUBLISHER,
+            "dateModified": modified,
+        },
+        breadcrumbs(
+            [("trove", "/"), ("FDA drug approvals", "/drugs/"), ("Pharmacologic classes", path)]
+        ),
+    ]
+    html_out = page_shell(
+        title=title,
+        description=description,
+        path=path,
+        og_title=f"FDA novel drug approvals by pharmacologic class ({y0}–{y1})",
+        nodes=nodes,
+        crumbs_html='<a href="/">trove</a> / <a href="/drugs/">FDA drug approvals</a> / Pharmacologic classes',
+        body=body,
+        footer=standard_footer(modified),
+        markdown_path=f"{path}index.md",
+        wide=True,
+    )
+    md = [
+        f"# FDA novel drug approvals by pharmacologic class ({y0}–{y1})",
+        "",
+        _strip_tags(lead),
+        "",
+        "| Pharmacologic class (EPC) | Drugs | Approved drugs |",
+        "|---|---:|---|",
+        *md_rows,
+        "",
+        f"Page: {SITE}{path} (updated {modified}). Main index: {SITE}/drugs/.",
+        "",
+    ]
+    return html_out, "\n".join(md)
+
+
+def render_sponsors(
+    index_rows: list[dict], comp_rows: list[dict], modified: str
+) -> tuple[str, str]:
+    y0 = min(r["year"] for r in index_rows)
+    y1 = max(r["year"] for r in index_rows)
+    cy0 = min(r["approval_year"] for r in comp_rows)
+    cy1 = max(r["approval_year"] for r in comp_rows)
+    path = "/drugs/sponsors/"
+
+    # Group recent index (2021-2026) by normalized title-cased sponsor
+    recent_by_sp: dict[str, list[dict]] = {}
+    for r in index_rows:
+        sp = title_case(r.get("sponsor")) or "(not listed)"
+        recent_by_sp.setdefault(sp, []).append(r)
+    recent_ordered = sorted(recent_by_sp.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))
+
+    # Group long-run compilation (1985-2025) by applicant
+    comp_by_sp: dict[str, list[dict]] = {}
+    for r in comp_rows:
+        sp = title_case(r.get("applicant")) or "(not listed)"
+        comp_by_sp.setdefault(sp, []).append(r)
+    comp_top = sorted(comp_by_sp.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))[:50]
+
+    title = f"FDA novel drug approvals by sponsor ({cy0}–{y1}) | trove"
+    description = (
+        f"FDA novel drug approvals grouped by sponsor/applicant: all {len(recent_ordered)} sponsors "
+        f"from {y0}–{y1} (with links to every drug's approval package) and the top 50 applicants "
+        f"from {cy0}–{cy1}."
+    )
+    lead = (
+        f"Across the <strong>{len(index_rows)} novel drug approvals from {y0} through {y1}</strong>, "
+        f"FDA recorded <strong>{len(recent_ordered)} distinct sponsor names</strong> as written on "
+        f"each application. Below are sponsors with two or more recent approvals (linking to every "
+        f"drug page), followed by the top 50 applicants across FDA's {cy0}–{cy1} CDER compilation "
+        f"({len(comp_rows):,} approvals)."
+    )
+
+    multi_recent = [(sp, ds) for sp, ds in recent_ordered if len(ds) >= 2]
+    recent_rows_html = []
+    recent_md_rows = []
+    for sp, ds in multi_recent:
+        ds_sorted = sorted(ds, key=lambda r: (r["approval_date"], r["drug_name"]), reverse=True)
+        links = " · ".join(
+            f'<a href="/drugs/{slugify(d["drug_name"])}/">{esc(d["drug_name"])}</a> '
+            f'<span class="when">({d["year"]})</span>'
+            for d in ds_sorted
+        )
+        recent_rows_html.append(
+            f"        <tr><td><strong>{esc(sp)}</strong></td>"
+            f'<td class="num">{len(ds_sorted)}</td><td>{links}</td></tr>'
+        )
+        md_links = ", ".join(
+            f"[{d['drug_name']}]({SITE}/drugs/{slugify(d['drug_name'])}/index.md) ({d['year']})"
+            for d in ds_sorted
+        )
+        recent_md_rows.append(f"| {sp} | {len(ds_sorted)} | {md_links} |")
+
+    comp_rows_html = []
+    comp_md_rows = []
+    for sp, ds in comp_top:
+        s = summarize(ds)
+        comp_rows_html.append(
+            f"        <tr><td>{esc(sp)}</td>"
+            f'<td class="num">{s["n"]}</td><td class="num">{s["nda"]}</td>'
+            f'<td class="num">{s["bla"]}</td>'
+            f'<td class="num">{s["priority"]} ({pct(s["priority"], s["n"])})</td>'
+            f'<td class="num">{dash(s["orphan"])}</td></tr>'
+        )
+        comp_md_rows.append(
+            f"| {sp} | {s['n']} | {s['nda']} | {s['bla']} | {s['priority']} ({pct(s['priority'], s['n'])}) | {dash(s['orphan'])} |"
+        )
+
+    body = f"""  <header>
+    <h1>FDA novel drug approvals by sponsor</h1>
+    <p class="subtitle">Recent approvals ({y0}–{y1}, CDER + CBER) and long-run CDER compilation ({cy0}–{cy1})</p>
+  </header>
+
+  <p class="lead">{lead}</p>
+  <p class="note">Sponsor names are kept as FDA records them on the original application — subsidiaries and corporate acquisitions are not merged (for example, Genentech and Hoffmann-La Roche appear separately).</p>
+
+  <h2>Sponsors with 2+ novel approvals, {y0}–{y1} ({len(multi_recent)} sponsors)</h2>
+  <div class="scroll">
+    <table>
+      <caption>CDER and CBER novel drug approvals in trove's {y0}–{y1} index, ordered by approval count.</caption>
+      <thead><tr><th>Sponsor (as filed)</th><th class="num">Approvals</th><th>Drugs</th></tr></thead>
+      <tbody>
+{chr(10).join(recent_rows_html)}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Top 50 CDER applicants, {cy0}–{cy1}</h2>
+  <div class="scroll">
+    <table>
+      <caption>Counts from FDA's Compilation of CDER NME and New Biologic Approvals ({cy0}–{cy1}).</caption>
+      <thead><tr><th>Applicant (as filed)</th><th class="num">Total</th><th class="num">NDA</th><th class="num">BLA</th><th class="num">Priority review</th><th class="num">Orphan</th></tr></thead>
+      <tbody>
+{chr(10).join(comp_rows_html)}
+      </tbody>
+    </table>
+  </div>"""
+
+    nodes = [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": f"FDA novel drug approvals by sponsor ({cy0}–{y1})",
+            "description": description,
+            "url": f"{SITE}{path}",
+            "author": PERSON,
+            "publisher": PUBLISHER,
+            "dateModified": modified,
+        },
+        breadcrumbs([("trove", "/"), ("FDA drug approvals", "/drugs/"), ("Sponsors", path)]),
+    ]
+    html_out = page_shell(
+        title=title,
+        description=description,
+        path=path,
+        og_title=f"FDA novel drug approvals by sponsor ({cy0}–{y1})",
+        nodes=nodes,
+        crumbs_html='<a href="/">trove</a> / <a href="/drugs/">FDA drug approvals</a> / Sponsors',
+        body=body,
+        footer=standard_footer(modified),
+        markdown_path=f"{path}index.md",
+        wide=True,
+    )
+    md = [
+        f"# FDA novel drug approvals by sponsor ({cy0}–{y1})",
+        "",
+        _strip_tags(lead),
+        "",
+        f"## Sponsors with 2+ novel approvals ({y0}–{y1})",
+        "",
+        "| Sponsor | Approvals | Drugs |",
+        "|---|---:|---|",
+        *recent_md_rows,
+        "",
+        f"## Top 50 CDER applicants ({cy0}–{cy1})",
+        "",
+        "| Applicant | Total | NDA | BLA | Priority review | Orphan |",
+        "|---|---:|---:|---:|---:|---:|",
+        *comp_md_rows,
+        "",
+        f"Page: {SITE}{path} (updated {modified}). Full compilation CSV: {SITE}/drugs/compilation/.",
+        "",
+    ]
+    return html_out, "\n".join(md)
+
+
 # --- static list inside /drugs/ ---------------------------------------------
 
 
@@ -1122,9 +1557,9 @@ def render_static_list(
             f'    <h3><a href="/drugs/{y}/">{y}</a>: {len(rows)} approvals</h3>\n'
             f'    <p class="drug-links">{links}</p>'
         )
-    return f"""  <section>
+    return f"""  <section id="by-year">
     <h2>Browse FDA novel drug approvals by year</h2>
-    <p>Every new molecular entity and new biologic approved by FDA's CDER since {years[0]}, one page per year, with the number of approvals in parentheses.{f" The {current['year']} count runs through {fmt_date_long(current['as_of'])}." if current else ""} See also <a href="/drugs/statistics/">approval statistics, {years[0]}–{years[-1]}</a> and the <a href="/drugs/compilation/">full list as CSV</a>.</p>
+    <p>Every new molecular entity and new biologic approved by FDA's CDER since {years[0]}, one page per year, with the number of approvals in parentheses.{f" The {current['year']} count runs through {fmt_date_long(current['as_of'])}." if current else ""} See also <a href="/drugs/statistics/">approval statistics ({years[0]}–{years[-1]})</a>, <a href="/drugs/cell-and-gene-therapies/">CBER cell &amp; gene therapies</a>, <a href="/drugs/classes/">pharmacologic classes</a>, <a href="/drugs/sponsors/">approvals by sponsor</a>, and the <a href="/drugs/compilation/">full list as CSV</a>.</p>
     <ul class="year-links">
 {year_links}
     </ul>
@@ -1169,6 +1604,14 @@ def write_all(index: dict, today: str) -> list[tuple[str, str, str, str]]:
         )
     emit("/drugs/statistics/", lambda d: render_statistics(comp_rows, vintage, d, current), "0.8")
     emit("/drugs/compilation/", lambda d: render_compilation(comp_rows, source, vintage, d), "0.8")
+    emit("/drugs/cell-and-gene-therapies/", lambda d: render_cber(index_rows, d), "0.8", "monthly")
+    emit("/drugs/classes/", lambda d: render_classes(index_rows, d), "0.8", "monthly")
+    emit(
+        "/drugs/sponsors/",
+        lambda d: render_sponsors(index_rows, comp_rows, d),
+        "0.8",
+        "monthly",
+    )
 
     DRUGS_INDEX.write_text(
         splice(
@@ -1178,7 +1621,8 @@ def write_all(index: dict, today: str) -> list[tuple[str, str, str, str]]:
         )
     )
     print(
-        f"  → wrote {len(years)} per-year pages, statistics and compilation pages under {DRUGS_DIR}/"
+        f"  → wrote {len(years)} per-year pages, statistics, compilation, cell-and-gene-therapies, "
+        f"classes and sponsors pages under {DRUGS_DIR}/"
     )
     return entries
 

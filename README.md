@@ -1,6 +1,19 @@
 # trove
 
-Open-source parsers, published data files, and Claude Code skills for public-domain U.S. healthcare data that is widely cited but hard to use raw. The first area sets two public hospital filings side by side; the second indexes FDA novel drug approvals.
+[![CI](https://github.com/cbetz/trove/actions/workflows/ci.yml/badge.svg)](https://github.com/cbetz/trove/actions/workflows/ci.yml)
+[![Live site](https://img.shields.io/badge/site-troveproject.com-111111)](https://troveproject.com)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-plugin%201.3.0-a04413)](https://troveproject.com/skills/)
+[![Data: HTTPS Parquet](https://img.shields.io/badge/data-HTTPS%20Parquet-1f5793)](https://troveproject.com/llms.txt)
+
+Open-source parsers, published Parquet/CSV/JSON data files, and Claude Code skills for public-domain U.S. healthcare data that is widely cited but hard to use raw. The first area sets two public hospital filings side by side; the second indexes FDA novel drug approvals.
+
+| Use trove | How |
+|---|---|
+| **Browse on the web** | [Hospital charity care lookup & 51 state tables](https://troveproject.com/hospitals/) · [FDA novel drug approvals (1985–2026)](https://troveproject.com/drugs/) |
+| **Query in one line** | Read Parquet directly over HTTPS in DuckDB, pandas, or R — no API key, no download |
+| **Ask Claude Code** | `/plugin marketplace add anthropics/claude-plugins-community` then `/plugin install trove@claude-community` |
+| **AI agents / LLMs** | [`llms.txt`](https://troveproject.com/llms.txt) · [`llms-full.txt`](https://troveproject.com/llms-full.txt) · `Accept: text/markdown` on every page |
 
 **Hospital charity care: the IRS figure and the CMS figure, side by side.** Nonprofit hospitals publish a financial-assistance figure on IRS Form 990 Schedule H (Part I, line 7a) and a charity-care figure on the CMS cost report (Worksheet S-10, line 23). trove puts the two next to each other for 2,099 matched hospital systems, tax year 2022, with the components from each filing that show what is in the difference. The two lines are defined differently, so they can differ when both are filed correctly.
 
@@ -12,7 +25,9 @@ An example, Yale New Haven Hospital (fiscal year ending 2023-09-30 on both filin
 - CMS S-10 line 23: **$35.6M**. S-10 line 5: −$71.5M.
 - Of the $77.5M difference, about $71.5M appears to be Connecticut's hospital provider tax net of the state supplemental payments it funds: the amount on S-10 line 5, which the cost report keeps separate from charity care. The worksheet behind the IRS line is not public, so this is a reconciliation from the hospital's own filings, not a figure the hospital has stated.
 
-**[Look up any hospital →](https://troveproject.com/hospitals/)** · **[How to read a difference →](https://troveproject.com/notes/charity-care-gap/)** · [ranked index](artifacts/charity_care_gap_index_2022.md) · [method](artifacts/community_benefit_gap_2022_summary.md)
+**[Look up any hospital →](https://troveproject.com/hospitals/)** · **[Browse by state →](https://troveproject.com/hospitals/connecticut/)** · **[How to read a difference →](https://troveproject.com/notes/charity-care-gap/)** · [ranked index](artifacts/charity_care_gap_index_2022.md) · [method](artifacts/community_benefit_gap_2022_summary.md)
+
+![Hospital charity care: CMS Worksheet S-10 line 23 vs IRS Form 990 Schedule H line 7a across 493 single-facility nonprofit hospitals (TY2022)](artifacts/charity_care_gap_chart.png)
 
 > A difference between the two figures is a reason to open both filings and read the components. It does not, by itself, say anything about either filing.
 
@@ -85,11 +100,12 @@ Or skip SQL: the [`hcris-analyst`](https://troveproject.com/skills/hcris-analyst
 
 ## Look it up
 
-- **[troveproject.com/hospitals/](https://troveproject.com/hospitals/)**: the ranked index of 493 hospitals, plus a lookup of 2,099 matched nonprofit hospital systems with both figures, their components, and links to both filings
-- **[troveproject.com/drugs/](https://troveproject.com/drugs/)**: 331 FDA novel drug approvals, 2021–2026 (295 CDER NMEs and novel BLAs + 36 CBER cell and gene therapies); click any record for its full approval package
+- **[troveproject.com/hospitals/](https://troveproject.com/hospitals/)**: the ranked index of 493 hospitals (each with its own page, e.g. [Yale New Haven Hospital](https://troveproject.com/hospitals/yale-new-haven-hospital/)), 51 state tables ([Connecticut](https://troveproject.com/hospitals/connecticut/), [Texas](https://troveproject.com/hospitals/texas/), …), plus a lookup of all 2,099 matched nonprofit hospital systems with both figures, their components, and links to both filings
+- **[troveproject.com/drugs/](https://troveproject.com/drugs/)**: 331 FDA novel drug approvals, 2021–2026 (295 CDER NMEs and novel BLAs + 36 CBER cell and gene therapies), plus [CBER cell & gene therapies](https://troveproject.com/drugs/cell-and-gene-therapies/), [pharmacologic classes](https://troveproject.com/drugs/classes/), [approvals by sponsor](https://troveproject.com/drugs/sponsors/), [1985–2025 statistics](https://troveproject.com/drugs/statistics/), and the [CSV/Parquet compilation](https://troveproject.com/drugs/compilation/)
 - **[troveproject.com/skills/](https://troveproject.com/skills/)**: install the trove Claude Code plugin (`fda-analyst` + `hcris-analyst`)
 - **[troveproject.com/docs/](https://troveproject.com/docs/)**: plain-language explainers: [what is HCRIS](https://troveproject.com/docs/hcris/), [what is IRS 990 Schedule H](https://troveproject.com/docs/schedule-h/), [what is an FDA novel drug approval](https://troveproject.com/docs/fda-nme/)
 - **[troveproject.com/notes/](https://troveproject.com/notes/)**: write-ups from the published tables
+- **[troveproject.com/llms.txt](https://troveproject.com/llms.txt)** & **[llms-full.txt](https://troveproject.com/llms-full.txt)**: machine-readable index and full reference; every HTML page also serves a Markdown twin via `Accept: text/markdown`
 
 ## What this is
 
@@ -176,15 +192,17 @@ uv run python scripts/build_gap_dataset.py   # artifacts CSV + sources JSON (sou
 uv run python scripts/build_gap_index.py     # ranked index + summary (MD) and index JSON
 uv run python scripts/build_web_data.py      # site lookup JSON
 uv run python scripts/build_web_bundles.py   # published Parquet files + CSV copy
+uv run python scripts/build_hospital_pages.py # 493 hospital pages + 51 state pages (HTML + Markdown) + /hospitals/ sitemap entries
 
 # Optional flags
 uv run python scripts/build_gap_dataset.py --refresh-hcris   # re-download the CMS files
 uv run python scripts/build_gap_dataset.py --refresh-990     # re-ingest every IRS ZIP (~17 GB)
 uv run python scripts/build_gap_index.py --inject-chart      # also rewrite the chart in the site pages
 
-# /drugs
+# /drugs & site-wide AEO
 uv run python scripts/build_fda_index.py     # per-drug index + FDA's NME compilation as CSV/Parquet
-uv run python scripts/build_drug_pages.py    # per-drug, per-year, statistics and compilation pages (HTML + Markdown) AND the /drugs/ entries in web/sitemap.xml
+uv run python scripts/build_drug_pages.py    # per-drug, per-year, hub, statistics and compilation pages (HTML + Markdown) + /drugs/ sitemap + llms.txt / llms-full.txt
+uv run python scripts/build_markdown_twins.py # Markdown twins (index.md) for all hand-written pages
 ```
 
 CDC SVI and the UW ADI file (if you have your own license) are read from `data/raw/svi/` and `data/raw/adi/`. ADI never enters the public bundles — see the license note below.

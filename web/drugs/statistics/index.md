@@ -66,4 +66,4 @@ This page counts novel approvals only: 1,387 new molecular entities and new biol
 | 1986 | 23 | 20 | 3 | 14 | 3 | — | — | — | 965 |
 | 1985 | 31 | 31 | 0 | 18 | 3 | — | — | — | 980 |
 
-Source: FDA, Compilation of CDER NME and New Biologic Approvals (https://www.fda.gov/drugs/drug-approvals-and-databases/compilation-cder-new-molecular-entity-nme-drug-and-new-biologic-approvals), file dated May 12, 2026; counts computed by trove. Page: https://troveproject.com/drugs/statistics/ (updated 2026-11-28). Data: https://troveproject.com/data/fda_nme_compilation.csv
+Source: FDA, Compilation of CDER NME and New Biologic Approvals (https://www.fda.gov/drugs/drug-approvals-and-databases/compilation-cder-new-molecular-entity-nme-drug-and-new-biologic-approvals), file dated May 12, 2026; counts computed by trove. Page: https://troveproject.com/drugs/statistics/ (updated 2026-12-10). Data: https://troveproject.com/data/fda_nme_compilation.csv

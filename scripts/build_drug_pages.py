@@ -191,7 +191,13 @@ def fact_rows(r: dict) -> list[tuple[str, str, str]]:
         days = days_between(r["fda_receipt_date"], r["approval_date"])
         if days and days > 0:
             add("Receipt to approval", f"{days:,} days")
-    add("Pharmacologic class", r.get("pharm_class_epc"))
+    epc = r.get("pharm_class_epc")
+    if epc:
+        classes = [c.strip() for c in epc.split(";") if c.strip()]
+        epc_html = "; ".join(
+            f'<a href="/drugs/classes/#{slugify(c)}">{esc(c)}</a>' for c in classes
+        )
+        add("Pharmacologic class", epc, epc_html)
     add("Dosage form", r.get("dosage_form"))
     add("Route of administration", r.get("route_of_administration"))
     if from_drugs_at_fda(r):
@@ -211,7 +217,15 @@ def fact_rows(r: dict) -> list[tuple[str, str, str]]:
     if is_yes(r.get("priority_review_voucher_redeemed")):
         add("Priority review voucher redeemed", "Yes")
     add("Submission classification", r.get("submission_classification"))
-    add("FDA center", _CENTERS.get(r.get("regulatory_center"), r.get("regulatory_center")))
+    center_label = _CENTERS.get(r.get("regulatory_center"), r.get("regulatory_center"))
+    if is_cber(r) and center_label:
+        add(
+            "FDA center",
+            center_label,
+            f'<a href="/drugs/cell-and-gene-therapies/">{esc(center_label)}</a>',
+        )
+    else:
+        add("FDA center", center_label)
     return rows
 
 
@@ -437,6 +451,22 @@ def build_related(r: dict, ordered: list[dict]) -> str:
             )
             shown |= {id(x) for x in same_sponsor[:MAX_RELATED]}
 
+    epc_set = {c.strip() for c in (r.get("pharm_class_epc") or "").split(";") if c.strip()}
+    if epc_set:
+        same_class = [
+            x
+            for x in ordered
+            if id(x) not in shown
+            and epc_set
+            & {c.strip() for c in (x.get("pharm_class_epc") or "").split(";") if c.strip()}
+        ]
+        if same_class:
+            blocks.append(
+                '  <h3>Same pharmacologic class (<a href="/drugs/classes/">all classes</a>)</h3>\n'
+                + _related_list(same_class[:MAX_RELATED])
+            )
+            shown |= {id(x) for x in same_class[:MAX_RELATED]}
+
     center = r.get("regulatory_center")
     same_year = [
         (abs(k - i), x)
@@ -573,7 +603,7 @@ def render_drug(
     <li><em>"What postmarketing requirements are in the {esc(name)} approval letter?"</em></li>
   </ul>"""
 
-    footer = f"""    <p><a href="/drugs/">← All FDA novel drug approvals</a> · <a href="/drugs/{r["year"]}/">{r["year"]} approvals</a> · <a href="/drugs/statistics/">Approval statistics</a> · <a href="/">trove home</a> · <a href="/skills/">Claude skills</a> · <a href="{REPO_URL}">Source on GitHub</a></p>
+    footer = f"""    <p><a href="/drugs/">← All FDA novel drug approvals</a> · <a href="/drugs/{r["year"]}/">{r["year"]} approvals</a> · <a href="/drugs/statistics/">Approval statistics</a> · <a href="/">trove home</a> · <a href="/skills/">Claude skills</a> · <a href="{REPO_URL}">★ Star on GitHub</a></p>
     <p>One record from the <a href="/drugs/">FDA novel drug approvals index</a> ({esc(coverage)}) at <a href="/">trove</a>. Page updated {esc(fmt_date_long(modified))}. Built by <a href="https://github.com/cbetz">Chris Betz</a>. Not medical advice; the FDA approval package is the source of truth.</p>
     <p>Source: U.S. Food and Drug Administration, <a href="{NOVEL_APPROVALS_URL}">Novel Drug Approvals</a>; <a href="{DRUGS_AT_FDA_URL}">Drugs@FDA database</a>. US government work, public domain.</p>
     <p>More from Chris: <a href="https://cbetz.com">cbetz.com</a> · <a href="https://x.com/thechrisbetz">@thechrisbetz</a> on X · <a href="https://github.com/cbetz">github.com/cbetz</a>.</p>"""

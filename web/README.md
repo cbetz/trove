@@ -14,13 +14,14 @@ and this way there's nothing to build and nothing to break.
 |---|---|
 | `index.html` | Homepage — leads with the hospital side-by-side, then the dataset areas |
 | `notes/` | Write-ups from the published tables. `notes/index.html` is the hub |
-| `hospitals/` | IRS Schedule H line 7a and CMS S-10 line 23 side by side: the ranked index (493 hospitals) plus a lookup over every matched system (2,099) |
-| `drugs/` | FDA novel approvals: search page plus 331 generated per-drug pages |
+| `hospitals/` | IRS Schedule H line 7a and CMS S-10 line 23 side by side: lookup over 2,099 matched systems, 51 generated state pages, and 493 generated per-hospital pages |
+| `drugs/` | FDA novel approvals: search page plus 331 generated per-drug pages, 42 year lists, statistics, compilation, CBER cell & gene therapies, classes, and sponsors |
 | `docs/` | Plain-language explainers — HCRIS, 990 Schedule H, FDA NMEs |
 | `skills/` | Install pages for the two Claude Code skills |
 | `data/` | Published JSON/CSV/Parquet files the pages and skills read over HTTPS |
-| `og-20261119.jpg` | The social card every page's `og:image` points at (generated, see below) |
-| `sitemap.xml`, `robots.txt` | Generated — see below |
+| `og-20261209.jpg` | The social card every page's `og:image` points at (generated, see below) |
+| `llms.txt`, `llms-full.txt` | Generated LLM overview and full single-fetch reference |
+| `sitemap.xml`, `robots.txt` | Generated / maintained — see below |
 
 ## Regenerating
 
@@ -34,10 +35,13 @@ hand-edit them. `drugs/index.html` (the search page) is hand-written.
 uv run python scripts/build_gap_dataset.py   # artifacts CSV + sources JSON (source of truth)
 uv run python scripts/build_gap_index.py     # ranked index + summary: artifacts MD + data/charity_care_gap_index_2022.json
 uv run python scripts/build_web_data.py      # data/community_benefit_gap_2022.json (site lookup)
-uv run python scripts/build_web_bundles.py   # data/*.parquet + the CSV copy for the site
-uv run python scripts/build_fda_index.py     # data/fda_approvals_nme_recent.{json,parquet} + data/fda_nme_compilation.{csv,parquet}
-uv run python scripts/build_drug_pages.py    # drugs/<slug>/, drugs/<year>/, drugs/statistics/, drugs/compilation/ (index.html + index.md), the static list in drugs/index.html, AND every /drugs/ entry in sitemap.xml
-uv run python scripts/build_og_image.py      # the og-YYYYMMDD.jpg social card
+uv run python scripts/build_web_bundles.py    # data/*.parquet + the CSV copy for the site
+uv run python scripts/build_hospital_pages.py # hospitals/<state>/ + hospitals/<slug>/ (HTML + MD), static top-25 & state links in hospitals/index.html, and /hospitals/ entries in sitemap.xml
+uv run python scripts/build_fda_index.py      # data/fda_approvals_nme_recent.{json,parquet} + data/fda_nme_compilation.{csv,parquet}
+uv run python scripts/build_drug_pages.py     # drugs/<slug>/, drugs/<year>/, hubs, statistics & compilation (HTML + MD), static list in drugs/index.html, /drugs/ sitemap entries, and llms.txt + llms-full.txt
+uv run python scripts/build_markdown_twins.py # index.md twins for all hand-written HTML pages
+uv run python scripts/build_og_image.py       # the og-YYYYMMDD.jpg social card
+uv run python scripts/build_readme_chart.py   # artifacts/charity_care_gap_chart.png for README.md
 ```
 
 Run them in that order — each reads the previous one's output. Only the first two and
@@ -125,22 +129,9 @@ headers cannot fix it: the options are a `routes` rule with `methods: ["OPTIONS"
 small middleware function. In that case remove the inert headers block rather than
 leaving it in, as with the www redirect below.
 
-## Host canonicalization (a dashboard setting, not a repo setting)
+## Host canonicalization (Vercel dashboard setting)
 
-`www.troveproject.com` redirects to the apex with a **307 Temporary**. It should be a
-**308 Permanent**: a temporary redirect tells Google the canonical host might change
-back, so it keeps the `www` variant as an index candidate instead of consolidating
-signals onto one host. This is why the Page indexing report lists `www` and `http://`
-variants under "Page with redirect".
-
-**It cannot be fixed from this repo.** A domain configured as a redirect in Vercel is
-handled at the edge *before* the deployment's routing config is read, so a `redirects`
-entry in `vercel.json` never fires for that host (verified: the response carries
-`content-type: text/plain` and no `x-vercel-cache`, and it fires for every path).
-
-Fix it in the Vercel dashboard: **Project → Settings → Domains → `www.troveproject.com`
-→ change the redirect status code from 307 to 308 (Permanent).** The `http://` hops are
-already 308 and need nothing.
+`www.troveproject.com` is configured in the Vercel dashboard (**Project → Settings → Domains**) to redirect to `troveproject.com` with a **308 Permanent** redirect so Google consolidates all signals onto the apex host. (Domain redirects in Vercel fire at the edge before `vercel.json` is evaluated, so keep this managed in the dashboard rather than `vercel.json`.)
 
 ## Conventions
 

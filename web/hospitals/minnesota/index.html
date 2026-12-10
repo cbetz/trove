@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minnesota nonprofit hospital charity care: IRS 990 vs CMS S-10 | trove</title>
+  <meta name="description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Minnesota (tax year 2022).">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://troveproject.com/hospitals/minnesota/">
+  <link rel="alternate" type="text/markdown" href="/hospitals/minnesota/index.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Minnesota nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta property="og:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Minnesota (tax year 2022).">
+  <meta property="og:url" content="https://troveproject.com/hospitals/minnesota/">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minnesota nonprofit hospital charity care (TY2022) — IRS 990 vs CMS S-10">
+  <meta name="twitter:description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Minnesota (tax year 2022).">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Minnesota nonprofit hospital charity care: IRS Schedule H vs CMS S-10 (TY2022)",
+    "description": "Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care for all 71 matched nonprofit hospital systems in Minnesota (tax year 2022).",
+    "url": "https://troveproject.com/hospitals/minnesota/",
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "creator": {
+      "@type": "Person",
+      "name": "Chris Betz",
+      "url": "https://cbetz.com",
+      "sameAs": [
+        "https://cbetz.com",
+        "https://x.com/thechrisbetz",
+        "https://github.com/cbetz"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "trove",
+      "url": "https://troveproject.com/"
+    },
+    "temporalCoverage": "2022/2023",
+    "spatialCoverage": "Minnesota, United States",
+    "dateModified": "2026-12-10",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/vnd.apache.parquet",
+        "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "trove",
+        "item": "https://troveproject.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hospital reporting",
+        "item": "https://troveproject.com/hospitals/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Minnesota",
+        "item": "https://troveproject.com/hospitals/minnesota/"
+      }
+    ]
+  }
+]
+  </script>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    body.wide { max-width: 68rem; }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
+    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
+    .breadcrumb a { text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.025em; font-weight: 700; }
+    .subtitle { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.05rem; }
+    .lead { font-size: 1.02rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 0.7rem; font-weight: 700; letter-spacing: -0.005em; }
+    h3 { font-size: 0.95rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
+    p, li, h1, h2, h3, dd { overflow-wrap: anywhere; }
+    td, th { overflow-wrap: break-word; }
+    td.use { min-width: 16rem; }
+    td.flags { min-width: 9rem; }
+    a { color: inherit; }
+    a:hover { opacity: 0.7; }
+    code { background: var(--border); padding: 0.05em 0.35em; border-radius: 3px; font-size: 0.9em; }
+    pre { background: var(--border); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .muted { color: var(--muted); }
+    .note { color: var(--muted); font-size: 0.9em; }
+    .callout { border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; background: var(--row-hover); }
+    .callout p:first-child { margin-top: 0; }
+    .callout p:last-child { margin-bottom: 0; }
+    .facts { border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.5rem; margin: 0; }
+    .facts div { display: flex; gap: 0.8rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+    .facts div:last-child { border-bottom: 0; }
+    .facts dt { color: var(--muted); min-width: 13rem; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; }
+    .facts dd { margin: 0; }
+    .links { list-style: none; padding: 0; margin: 0; }
+    .links li { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+    .links li:last-child { border-bottom: 0; }
+    .links .what { display: block; color: var(--muted); font-size: 0.85em; }
+    .related { list-style: none; padding: 0; margin: 0; }
+    .related li { padding: 0.3rem 0; }
+    .when { color: var(--muted); font-size: 0.85em; }
+    .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
+    caption { caption-side: top; text-align: left; padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.95em; }
+    th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: var(--row-hover); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    .yearnav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; padding: 0; margin: 0.5rem 0 0; list-style: none; font-size: 0.92em; }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
+    footer p { margin: 0 0 0.5rem; }
+    @media (max-width: 640px) {
+      body { padding-top: 1.5rem; }
+      h1 { font-size: 1.65rem; }
+      .facts div { flex-direction: column; gap: 0.1rem; }
+      .facts dt { min-width: auto; }
+    }
+  </style>
+</head>
+<body class="wide">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
+  <p class="breadcrumb"><a href="/">trove</a> / <a href="/hospitals/">Hospital reporting</a> / Minnesota</p>
+
+  <header>
+    <h1>Minnesota nonprofit hospital charity care</h1>
+    <p class="subtitle">71 matched nonprofit hospital systems · 9 in the ranked single-facility index · tax year 2022</p>
+  </header>
+
+  <p class="lead">trove matches <strong>71 nonprofit hospital systems in Minnesota</strong> across IRS Form 990 Schedule H (tax year 2022) and CMS Medicare cost reports (Worksheet S-10, FY2022–FY2023). 66 have both figures reported, and 9 meet the single-facility, same-period criteria for the ranked index.</p>
+  <p class="callout">Among the 9 ranked single-facility hospitals in Minnesota, 3 list direct offsetting revenue in IRS line 7a column (d) and 0 report an amount on CMS Worksheet S-10 line 5. The two lines are defined differently, so they can differ even when both filings are completed correctly. A missing figure is published as not reported, never $0.</p>
+
+  <h2>Ranked single-facility hospitals in Minnesota (9)</h2>
+  <p class="note">One cost report under the EIN, fiscal periods ending within one month of each other, both figures at least $1M, and total expenses within 5%. Click any hospital for filing components and source links.</p>
+  <div class="scroll">
+    <table>
+      <caption>Minnesota hospitals in the TY2022 ranked index, ordered by national dollar-difference rank.</caption>
+      <thead><tr><th class="num">#</th><th>Hospital</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th class="num">CMS − IRS</th><th class="num">% of larger</th></tr></thead>
+      <tbody>
+        <tr><td class="num">69</td><td><a href="/hospitals/regions-hospital/">Regions Hospital</a><br><span class="when">St Paul · EIN 41-0956618</span></td><td class="num">$21.3M</td><td class="num">$14.1M</td><td class="num">−$7.2M</td><td class="num">34%</td></tr>
+        <tr><td class="num">133</td><td><a href="/hospitals/north-memorial-health-hospital/">North Memorial Health Hospital</a><br><span class="when">Robbinsdale · EIN 41-0729979</span></td><td class="num">$9.5M</td><td class="num">$5.6M</td><td class="num">−$3.9M</td><td class="num">41%</td></tr>
+        <tr><td class="num">184</td><td><a href="/hospitals/maple-grove-hospital/">Maple Grove Hospital</a><br><span class="when">Maple Grove · EIN 20-8316475</span></td><td class="num">$4.3M</td><td class="num">$1.9M</td><td class="num">−$2.4M</td><td class="num">55%</td></tr>
+        <tr><td class="num">207</td><td><a href="/hospitals/st-cloud-hospital/">St. Cloud Hospital</a><br><span class="when">St Cloud · EIN 41-0695596</span></td><td class="num">$2.1M</td><td class="num">$4.2M</td><td class="num">+$2.0M</td><td class="num">49%</td></tr>
+        <tr><td class="num">259</td><td><a href="/hospitals/st-marys-medical-center/">St. Marys Medical Center</a><br><span class="when">Duluth · EIN 41-0695604</span></td><td class="num">$1.6M</td><td class="num">$3.0M</td><td class="num">+$1.5M</td><td class="num">49%</td></tr>
+        <tr><td class="num">330</td><td><a href="/hospitals/healtheast-st-johns-hospital/">Healtheast  St Johns Hospital</a><br><span class="when">Maplewood · EIN 41-1456897</span></td><td class="num">$4.7M</td><td class="num">$3.9M</td><td class="num">−$841K</td><td class="num">18%</td></tr>
+        <tr><td class="num">343</td><td><a href="/hospitals/healtheast-woodwinds-hospital/">Healtheast Woodwinds Hospital</a><br><span class="when">Woodbury · EIN 41-1592761</span></td><td class="num">$3.1M</td><td class="num">$2.3M</td><td class="num">−$757K</td><td class="num">25%</td></tr>
+        <tr><td class="num">367</td><td><a href="/hospitals/st-lukes-hospital-of-duluth/">St. Lukes Hospital Of Duluth</a><br><span class="when">Duluth · EIN 41-0714079</span></td><td class="num">$2.1M</td><td class="num">$2.7M</td><td class="num">+$593K</td><td class="num">22%</td></tr>
+        <tr><td class="num">372</td><td><a href="/hospitals/glencoe-regional-health-services/">Glencoe Regional Health Services</a><br><span class="when">Glencoe · EIN 41-1949230</span></td><td class="num">$1.5M</td><td class="num">$2.0M</td><td class="num">+$562K</td><td class="num">28%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Other matched nonprofit hospital systems in Minnesota (62)</h2>
+  <p class="note">Multi-hospital systems filed under one EIN, facilities under $1M on either line, non-aligned fiscal periods, or systems with one line not reported. Select any row to open its full breakdown in the interactive lookup.</p>
+  <div class="scroll">
+    <table>
+      <caption>Additional matched nonprofit hospital systems in Minnesota (TY2022).</caption>
+      <thead><tr><th>Hospital or system</th><th class="num">IRS 7a (net)</th><th class="num">CMS S-10 L23</th><th>990 period end</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/hospitals/#h=383952644">Mayo Clinic Group Return</a><br><span class="when">Rochester · EIN 38-3952644 · 19 CCNs</span></td><td class="num">$36.1M</td><td class="num">$49.5M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=363261413">Allina Health System</a><br><span class="when">Minneapolis · EIN 36-3261413 · 10 CCNs · different periods</span></td><td class="num">$13.7M</td><td class="num">$30.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410991680">Fairview Health Services</a><br><span class="when">Minneapolis · EIN 41-0991680 · 5 CCNs</span></td><td class="num">$20.7M</td><td class="num">$22.3M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=455023260">Park Nicollet Methodist Hospital</a><br><span class="when">St Louis Park · EIN 45-5023260</span></td><td class="num">$6.7M</td><td class="num">$4.0M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=421707837">Hennepin County Medical Center</a><br><span class="when">Minneapolis · EIN 42-1707837</span></td><td class="num">$34.4M</td><td class="num">$33.1M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411754276">Childrens Health Care</a><br><span class="when">Minneapolis · EIN 41-1754276 · one line missing</span></td><td class="num">$1.7M</td><td class="num">not reported</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411878730">Smdc Medical Center</a><br><span class="when">Duluth · EIN 41-1878730 · 2 CCNs</span></td><td class="num">$1.9M</td><td class="num">$1.2M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411813221">Centracare Health System</a><br><span class="when">Willmar · EIN 41-1813221 · 5 CCNs</span></td><td class="num">$543K</td><td class="num">$2.0M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=311667875">Ridgeview Medical Center</a><br><span class="when">Waconia · EIN 31-1667875</span></td><td class="num">$1.4M</td><td class="num">$291K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=363379150">Gillette Childrens Specialty Health</a><br><span class="when">St Paul · EIN 36-3379150 · one line missing</span></td><td class="num">$759K</td><td class="num">not reported</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410695602">St. Josephs Medical Center</a><br><span class="when">Brainerd · EIN 41-0695602</span></td><td class="num">$1.2M</td><td class="num">$1.3M</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410855367">Olmsted Medical Center</a><br><span class="when">Rochester · EIN 41-0855367</span></td><td class="num">$1.2M</td><td class="num">$614K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411724637">Cuyuna Regional Medical Center</a><br><span class="when">Crosby · EIN 41-1724637</span></td><td class="num">$3.1M</td><td class="num">$957K</td><td class="nowrap">2023-03-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410907986">St. Francis Regional Medical Center</a><br><span class="when">Shakopee · EIN 41-0907986</span></td><td class="num">$590K</td><td class="num">$2.2M</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410730602">Lake Region Healthcare</a><br><span class="when">Fergus Falls · EIN 41-0730602</span></td><td class="num">$515K</td><td class="num">$1.1M</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411620386">St. Marys Regional Health Center</a><br><span class="when">Detroit Lakes · EIN 41-1620386</span></td><td class="num">$647K</td><td class="num">$701K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410811697">Lakeview Memorial</a><br><span class="when">Stillwater · EIN 41-0811697</span></td><td class="num">$1.5M</td><td class="num">$244K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410919153">Avera Marshall Regional Medical Ctr</a><br><span class="when">Marshall · EIN 41-0919153</span></td><td class="num">$416K</td><td class="num">$416K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411293970">Range Regional Health Services</a><br><span class="when">Hibbing · EIN 41-1293970</span></td><td class="num">$1.1M</td><td class="num">$537K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411842965">Lakewood Health System</a><br><span class="when">Staples · EIN 41-1842965</span></td><td class="num">$689K</td><td class="num">$378K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410713914">Winona Health Services</a><br><span class="when">Winona · EIN 41-0713914</span></td><td class="num">$424K</td><td class="num">$286K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=845163224">Welia Health</a><br><span class="when">Mora · EIN 84-5163224</span></td><td class="num">$613K</td><td class="num">$399K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411865874">Grand Itasca Clinic And Hospital</a><br><span class="when">Grand Rapids · EIN 41-1865874</span></td><td class="num">$1.1M</td><td class="num">$892K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410745522">Riverwood Healthcare Center</a><br><span class="when">Aitkin · EIN 41-0745522</span></td><td class="num">$1.4M</td><td class="num">$163K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=841715908">Hutchinson Health Care</a><br><span class="when">Hutchinson · EIN 84-1715908</span></td><td class="num">$385K</td><td class="num">$593K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410721642">St. Gabriels Hospital</a><br><span class="when">Little Falls · EIN 41-0721642</span></td><td class="num">$335K</td><td class="num">$504K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410713913">Astera Health</a><br><span class="when">Wadena · EIN 41-0713913</span></td><td class="num">$735K</td><td class="num">$760K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410743546">Community Memorial Hospital</a><br><span class="when">Cloquet · EIN 41-0743546</span></td><td class="num">$1.8M</td><td class="num">$97K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410724029">Riverview Healthcare Association</a><br><span class="when">Crookston · EIN 41-0724029</span></td><td class="num">$244K</td><td class="num">$206K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410785161">Mille Lacs Hospital</a><br><span class="when">Onamia · EIN 41-0785161 · one line missing</span></td><td class="num">not reported</td><td class="num">$163K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411804205">Lifecare Medical Center</a><br><span class="when">Roseau · EIN 41-1804205</span></td><td class="num">$97K</td><td class="num">$88K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411865315">Melrose Area Hospital Centracare</a><br><span class="when">Melrose · EIN 41-1865315</span></td><td class="num">$205K</td><td class="num">$521K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410695603">St. Josephs Area Health Services</a><br><span class="when">Park Rapids · EIN 41-0695603</span></td><td class="num">$333K</td><td class="num">$553K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=363311936">Stevens Community Medical Center</a><br><span class="when">Morris · EIN 36-3311936</span></td><td class="num">$836K</td><td class="num">$181K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410693877">St. Elizabeth Hosp. Of Wabasha Inc.</a><br><span class="when">Wabasha · EIN 41-0693877</span></td><td class="num">$201K</td><td class="num">$260K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410693880">Healtheast St Josephs Hospital</a><br><span class="when">St Paul · EIN 41-0693880 · different periods</span></td><td class="num">$1.3M</td><td class="num">$544K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410844574">Deer River Healthcare Center Inc.</a><br><span class="when">Deer River · EIN 41-0844574</span></td><td class="num">$205K</td><td class="num">$280K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=845099016">Essentia Health Moose Lake</a><br><span class="when">Moose Lake · EIN 84-5099016 · one line missing</span></td><td class="num">not reported</td><td class="num">$148K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=454165628">United Hospital District</a><br><span class="when">Blue Earth · EIN 45-4165628</span></td><td class="num">$377K</td><td class="num">$483K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411924645">Long Prairie Memorial Hospital</a><br><span class="when">Long Prairie · EIN 41-1924645</span></td><td class="num">$378K</td><td class="num">$657K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=452438973">Cch - Sauk Centre</a><br><span class="when">Sauk Centre · EIN 45-2438973</span></td><td class="num">$128K</td><td class="num">$294K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410726171">Intl Falls Memorial Hospital</a><br><span class="when">International Falls · EIN 41-0726171</span></td><td class="num">$86K</td><td class="num">$149K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410706143">First Care Medical Services</a><br><span class="when">Fosston · EIN 41-0706143</span></td><td class="num">$324K</td><td class="num">$469K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410808719">Ely-bloomenson Community Hospital</a><br><span class="when">Ely · EIN 41-0808719</span></td><td class="num">$217K</td><td class="num">$209K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=844261122">Olivia Hospital And Clinics</a><br><span class="when">Olivia · EIN 84-4261122</span></td><td class="num">$686K</td><td class="num">$24K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=843156881">Avera Granite Falls</a><br><span class="when">Granite Falls · EIN 84-3156881</span></td><td class="num">$19K</td><td class="num">$19K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411884597">Pine Medical Center</a><br><span class="when">Sandstone · EIN 41-1884597</span></td><td class="num">$198K</td><td class="num">$274K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410786046">Lake View Memorial Hospital</a><br><span class="when">Two Harbors · EIN 41-0786046</span></td><td class="num">$360K</td><td class="num">$248K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410841441">Northern Pines Medical Center</a><br><span class="when">Aurora · EIN 41-0841441</span></td><td class="num">$110K</td><td class="num">$132K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410706115">Madison Healthcare Services</a><br><span class="when">Madison · EIN 41-0706115</span></td><td class="num">$6K</td><td class="num">$6K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410758512">Madelia Health</a><br><span class="when">Madelia · EIN 41-0758512</span></td><td class="num">$495K</td><td class="num">$100K</td><td class="nowrap">2023-05-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410695598">St. Francis Medical Center</a><br><span class="when">Breckenridge · EIN 41-0695598</span></td><td class="num">$358K</td><td class="num">$589K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411763968">Prairie Ridge Hospital</a><br><span class="when">Elbow Lake · EIN 41-1763968</span></td><td class="num">$52K</td><td class="num">$14K</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410758434">Lakewood Health Center</a><br><span class="when">Baudette · EIN 41-0758434</span></td><td class="num">$95K</td><td class="num">$202K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410724034">Kittson Memorial Hospital</a><br><span class="when">Hallock · EIN 41-0724034 · one line missing</span></td><td class="num">not reported</td><td class="num">not reported</td><td class="nowrap">2023-09-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410307617">Hendricks Community Hospital Assoc</a><br><span class="when">Hendricks · EIN 41-0307617</span></td><td class="num">$27K</td><td class="num">$24K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=411384358">North Valley Health Center</a><br><span class="when">Warren · EIN 41-1384358</span></td><td class="num">$23K</td><td class="num">$22K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=411801967">Sibley Medical Center</a><br><span class="when">Arlington · EIN 41-1801967</span></td><td class="num">$21K</td><td class="num">$76K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410837659">Minnesota Valley Health Center Inc.</a><br><span class="when">Le Sueur · EIN 41-0837659</span></td><td class="num">$146K</td><td class="num">$9K</td><td class="nowrap">2022-12-31</td></tr>
+        <tr><td><a href="/hospitals/#h=410853163">Tyler Healthcare Center</a><br><span class="when">Tyler · EIN 41-0853163</span></td><td class="num">$63K</td><td class="num">$63K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=410726173">Graceville Health Center</a><br><span class="when">Graceville · EIN 41-0726173</span></td><td class="num">$47K</td><td class="num">$42K</td><td class="nowrap">2023-06-30</td></tr>
+        <tr><td><a href="/hospitals/#h=200479568">Bridges Medical Center</a><br><span class="when">Ada · EIN 20-0479568</span></td><td class="num">$66K</td><td class="num">$99K</td><td class="nowrap">2023-06-30</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Query Minnesota hospitals with DuckDB</h2>
+<pre><code>SELECT hospital_name, ein,
+       sched_h_financial_assistance_at_cost::BIGINT AS irs_7a_net,
+       hcris_charity_care_cost::BIGINT AS cms_s10_line23,
+       charity_gap::BIGINT AS cms_minus_irs
+FROM &#x27;https://troveproject.com/data/community_benefit_gap_2022.parquet&#x27;
+WHERE state = &#x27;MN&#x27; AND period_aligned
+ORDER BY abs(charity_gap) DESC NULLS LAST;</code></pre>
+  <p>Or install the <a href="/skills/hcris-analyst/"><code>hcris-analyst</code> Claude Code skill</a> and ask: <em>"Which Minnesota hospitals have the largest difference between IRS Schedule H 7a and CMS S-10 line 23?"</em></p>
+
+  <h2>Browse another state</h2>
+  <ul class="yearnav">
+    <li><a href="/hospitals/alaska/">AK</a></li>
+    <li><a href="/hospitals/alabama/">AL</a></li>
+    <li><a href="/hospitals/arkansas/">AR</a></li>
+    <li><a href="/hospitals/arizona/">AZ</a></li>
+    <li><a href="/hospitals/california/">CA</a></li>
+    <li><a href="/hospitals/colorado/">CO</a></li>
+    <li><a href="/hospitals/connecticut/">CT</a></li>
+    <li><a href="/hospitals/district-of-columbia/">DC</a></li>
+    <li><a href="/hospitals/delaware/">DE</a></li>
+    <li><a href="/hospitals/florida/">FL</a></li>
+    <li><a href="/hospitals/georgia/">GA</a></li>
+    <li><a href="/hospitals/hawaii/">HI</a></li>
+    <li><a href="/hospitals/iowa/">IA</a></li>
+    <li><a href="/hospitals/idaho/">ID</a></li>
+    <li><a href="/hospitals/illinois/">IL</a></li>
+    <li><a href="/hospitals/indiana/">IN</a></li>
+    <li><a href="/hospitals/kansas/">KS</a></li>
+    <li><a href="/hospitals/kentucky/">KY</a></li>
+    <li><a href="/hospitals/louisiana/">LA</a></li>
+    <li><a href="/hospitals/massachusetts/">MA</a></li>
+    <li><a href="/hospitals/maryland/">MD</a></li>
+    <li><a href="/hospitals/maine/">ME</a></li>
+    <li><a href="/hospitals/michigan/">MI</a></li>
+    <li><strong>MN</strong></li>
+    <li><a href="/hospitals/missouri/">MO</a></li>
+    <li><a href="/hospitals/mississippi/">MS</a></li>
+    <li><a href="/hospitals/montana/">MT</a></li>
+    <li><a href="/hospitals/north-carolina/">NC</a></li>
+    <li><a href="/hospitals/north-dakota/">ND</a></li>
+    <li><a href="/hospitals/nebraska/">NE</a></li>
+    <li><a href="/hospitals/new-hampshire/">NH</a></li>
+    <li><a href="/hospitals/new-jersey/">NJ</a></li>
+    <li><a href="/hospitals/new-mexico/">NM</a></li>
+    <li><a href="/hospitals/nevada/">NV</a></li>
+    <li><a href="/hospitals/new-york/">NY</a></li>
+    <li><a href="/hospitals/ohio/">OH</a></li>
+    <li><a href="/hospitals/oklahoma/">OK</a></li>
+    <li><a href="/hospitals/oregon/">OR</a></li>
+    <li><a href="/hospitals/pennsylvania/">PA</a></li>
+    <li><a href="/hospitals/rhode-island/">RI</a></li>
+    <li><a href="/hospitals/south-carolina/">SC</a></li>
+    <li><a href="/hospitals/south-dakota/">SD</a></li>
+    <li><a href="/hospitals/tennessee/">TN</a></li>
+    <li><a href="/hospitals/texas/">TX</a></li>
+    <li><a href="/hospitals/utah/">UT</a></li>
+    <li><a href="/hospitals/virginia/">VA</a></li>
+    <li><a href="/hospitals/vermont/">VT</a></li>
+    <li><a href="/hospitals/washington/">WA</a></li>
+    <li><a href="/hospitals/wisconsin/">WI</a></li>
+    <li><a href="/hospitals/west-virginia/">WV</a></li>
+    <li><a href="/hospitals/wyoming/">WY</a></li>
+  </ul>
+
+  <footer>
+    <p><a href="/hospitals/">← All hospital reporting</a> · <a href="/notes/charity-care-gap/">Method note</a> · <a href="/docs/hcris/">What is HCRIS?</a> · <a href="/docs/schedule-h/">What is Schedule H?</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
+    <p>Page updated December 10, 2026. Built by <a href="https://github.com/cbetz">Chris Betz</a> on personal time. Not medical, legal, or financial advice. Corrections: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>Sources: CMS HCRIS Hospital Cost Reports (form 2552-10, FY2022–FY2023), IRS Form 990 e-file (Schedule H, TY2022), Community Benefit Insight CCN↔EIN crosswalk, and CDC/ATSDR Social Vulnerability Index 2022.</p>
+  </footer>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

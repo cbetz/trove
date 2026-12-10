@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hospital charity care on two public filings: what is in the difference | trove</title>
-  <meta name="description" content="IRS Form 990 Schedule H line 7a and CMS cost report Worksheet S-10 line 23 are defined differently. This note sets the two figures side by side for 493 nonprofit hospitals in 48 states, tax year 2022, and works through Yale New Haven Hospital&#x27;s two filings line by line.">
+  <title>Hospital charity care on two filings: what is in the difference | trove</title>
+  <meta name="description" content="IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 side by side for 493 nonprofit hospitals (TY2022), with a line-by-line Yale New Haven reconciliation.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="text/markdown" href="/notes/charity-care-gap/index.md">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Hospital charity care on two public filings: what is in the difference">
   <meta property="og:description" content="IRS Schedule H line 7a and CMS Worksheet S-10 line 23 for 493 hospitals, tax year 2022: what each line measures, why they can differ when both are filed correctly, and one hospital worked through line by line.">
   <meta property="og:url" content="https://troveproject.com/notes/charity-care-gap/">
-  <meta property="og:image" content="https://troveproject.com/og-20261119.jpg">
-  <meta property="og:image:secure_url" content="https://troveproject.com/og-20261119.jpg">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:secure_url" content="https://troveproject.com/og-20261209.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -19,10 +20,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hospital charity care on two public filings: what is in the difference">
   <meta name="twitter:description" content="IRS Schedule H line 7a and CMS Worksheet S-10 line 23 for 493 hospitals, tax year 2022: what each line measures, why they can differ when both are filed correctly, and one hospital worked through line by line.">
-  <meta name="twitter:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
   <meta name="twitter:image:alt" content="trove: hospital charity care, the IRS figure and the CMS figure side by side.">
   <link rel="canonical" href="https://troveproject.com/notes/charity-care-gap/">
   <script type="application/ld+json">
+[
   {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -31,11 +33,21 @@
     "author": {"@type": "Person", "name": "Chris Betz", "url": "https://cbetz.com"},
     "publisher": {"@type": "Organization", "name": "trove", "url": "https://troveproject.com/"},
     "mainEntityOfPage": "https://troveproject.com/notes/charity-care-gap/",
-    "image": "https://troveproject.com/og-20261119.jpg",
+    "image": "https://troveproject.com/og-20261209.jpg",
     "datePublished": "2026-07-25",
     "dateModified": "2026-11-19",
     "isAccessibleForFree": true
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "trove", "item": "https://troveproject.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Notes", "item": "https://troveproject.com/notes/"},
+      {"@type": "ListItem", "position": 3, "name": "Hospital charity care on two filings", "item": "https://troveproject.com/notes/charity-care-gap/"}
+    ]
   }
+]
   </script>
   <style>
     :root {
@@ -48,7 +60,7 @@
       :root { --bg:#111111; --fg:#f2f2f2; --muted:#adadad; --pos:#f0a26b; --neg:#82b6e6; --accent: rgba(255,255,255,0.06); }
     }
     * { box-sizing: border-box; }
-    body { margin: 0 auto; padding: 4rem 1.5rem 6rem; max-width: 44rem;
+    body { margin: 0 auto; padding: 2.25rem 1.5rem 6rem; max-width: 44rem;
       font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg); color: var(--fg); }
     .breadcrumb { color: var(--muted); margin: 0 0 1.5rem; font-size: 0.9em; font-family: ui-monospace, Menlo, monospace; }
@@ -121,9 +133,19 @@
       table.sys tbody td.name { grid-column: 1 / -1; }
       table.cmp tbody td { padding: 0; }
     }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
   </style>
 </head>
 <body>
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
   <p class="breadcrumb"><a href="/">trove</a> / <a href="/notes/">notes</a> / hospital charity care, two filings</p>
 
   <h1>Hospital charity care on two public filings: what is in the difference</h1>

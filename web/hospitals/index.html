@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hospital charity care: IRS Schedule H line 7a and CMS S-10 line 23, side by side | trove</title>
-  <meta name="description" content="Two public figures for U.S. nonprofit hospitals, side by side: financial assistance on IRS Form 990 Schedule H line 7a and charity care on CMS cost report Worksheet S-10 line 23, tax year 2022. Look up any of 2,099 matched systems, with the components from each filing that show what is in the difference. Ranked index of 493 hospitals in 48 states.">
+  <title>Hospital charity care: IRS Schedule H vs CMS S-10 | trove</title>
+  <meta name="description" content="Compare IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 charity care side by side for 2,099 nonprofit hospital systems (TY2022), with a ranked index of 493 hospitals in 48 states.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="text/markdown" href="/hospitals/index.md">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hospital charity care: the IRS figure and the CMS figure, side by side">
   <meta property="og:description" content="IRS Form 990 Schedule H line 7a and CMS Worksheet S-10 line 23 for 2,099 matched nonprofit hospital systems, tax year 2022, with the components from each filing that show what is in the difference.">
   <meta property="og:url" content="https://troveproject.com/hospitals/">
-  <meta property="og:image" content="https://troveproject.com/og-20261119.jpg">
-  <meta property="og:image:secure_url" content="https://troveproject.com/og-20261119.jpg">
+  <meta property="og:image" content="https://troveproject.com/og-20261209.jpg">
+  <meta property="og:image:secure_url" content="https://troveproject.com/og-20261209.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -19,14 +20,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hospital charity care: the IRS figure and the CMS figure, side by side">
   <meta name="twitter:description" content="IRS Schedule H line 7a and CMS Worksheet S-10 line 23 for 2,099 matched nonprofit hospital systems, tax year 2022, with the components that show what is in the difference.">
-  <meta name="twitter:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261209.jpg">
   <meta name="twitter:image:alt" content="trove: hospital charity care, the IRS figure and the CMS figure side by side.">
   <link rel="canonical" href="https://troveproject.com/hospitals/">
   <script type="application/ld+json">
+[
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    "name": "Ranked index: IRS 990 Schedule H line 7a and CMS Worksheet S-10 line 23, side by side (TY2022) | trove",
+    "name": "Hospital charity care: IRS 990 Schedule H line 7a and CMS Worksheet S-10 line 23, side by side (TY2022) | trove",
     "description": "Per-hospital side-by-side of two public figures for tax year 2022: financial assistance at cost on IRS Form 990 Schedule H Part I line 7a (columns c, d and e) and the cost of charity care on CMS cost report Worksheet S-10 line 23 (uninsured, insured and total), with S-10 line 5, fiscal periods and cost report status. 2,099 matched nonprofit hospital systems, 1,904 with both figures, and a ranked index of 493 single-facility hospitals whose two filings cover the same fiscal period. The two lines are defined differently; a difference is not by itself evidence that either filing is incorrect.",
     "url": "https://troveproject.com/hospitals/",
     "sameAs": "https://github.com/cbetz/trove",
@@ -44,15 +46,54 @@
     "spatialCoverage": "United States",
     "distribution": [
       {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.csv"},
-      {"@type": "DataDownload", "encodingFormat": "application/x-parquet", "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"},
+      {"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.parquet"},
       {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://troveproject.com/data/community_benefit_gap_2022.json"},
       {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://troveproject.com/data/charity_care_gap_index_2022.json"},
-      {"@type": "DataDownload", "encodingFormat": "application/x-parquet", "contentUrl": "https://troveproject.com/data/hcris_2022_wide.parquet"},
-      {"@type": "DataDownload", "encodingFormat": "application/x-parquet", "contentUrl": "https://troveproject.com/data/hcris_2023_wide.parquet"},
-      {"@type": "DataDownload", "encodingFormat": "application/x-parquet", "contentUrl": "https://troveproject.com/data/schedule_h_2022.parquet"}
+      {"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://troveproject.com/data/hcris_2022_wide.parquet"},
+      {"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://troveproject.com/data/hcris_2023_wide.parquet"},
+      {"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://troveproject.com/data/schedule_h_2022.parquet"}
     ],
     "citation": "RTI Press DOI 10.3768/rtipress.2023.op.0080.2302 (CCN↔EIN crosswalk via Community Benefit Insight)"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why can IRS Form 990 Schedule H line 7a differ from CMS Worksheet S-10 line 23 for the same hospital?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The two lines are defined differently, so they can differ even when both are filed correctly. Under the IRS Schedule H instructions (Worksheet 1), a filer may include Medicaid or provider taxes in line 7a when state uncompensated-care pool or DSH payments primarily offset financial assistance, with pool revenue reported in column (d). CMS keeps Medicaid DSH and supplemental payments net of provider taxes on a separate line (S-10 line 5). In addition, S-10 line 23 column 2 counts deductibles and coinsurance written off for insured patients, and the two forms use different costing methods and reporting units (EIN vs CCN)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What hospitals are included in the ranked charity care index?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The ranked index covers 493 nonprofit hospitals across 48 states for tax year 2022 where four conditions hold: one CCN with a cost report under the EIN (single facility), the cost report period ends within one month of the Form 990 tax period, both figures are at least $1M, and total expenses on the two filings are within 5%. All 2,099 matched nonprofit hospital systems are available in the lookup and state tables."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does a blank CMS S-10 line 23 mean $0 in charity care?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. CMS HCRIS numeric files do not store zeros; an absent line can mean zero, blank, or that Worksheet S-10 was not filed. trove publishes missing values as not reported and never converts them to $0."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "trove", "item": "https://troveproject.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Hospital reporting", "item": "https://troveproject.com/hospitals/"}
+    ]
   }
+]
   </script>
   <style>
     :root {
@@ -74,12 +115,20 @@
     * { box-sizing: border-box; }
     body {
       margin: 0 auto;
-      padding: 4rem 1.5rem 6rem;
+      padding: 2.25rem 1.5rem 6rem;
       max-width: 64rem;
       font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       background: var(--bg);
       color: var(--fg);
     }
+    .topnav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); font-size: 0.85em; }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: var(--fg); opacity: 1; }
+    .topnav .brand { font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+    .topnav .nav-links { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; align-items: baseline; }
+    .topnav .nav-gh { color: var(--fg); }
+    .state-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; list-style: none; padding: 0; margin: 0.75rem 0 0; font-size: 0.92em; }
+    .state-links .when { color: var(--muted); font-size: 0.85em; }
     .narrow { max-width: 44rem; }
     h1 { font-size: 2.2rem; margin: 0 0 0.75rem; letter-spacing: -0.03em; font-weight: 700; line-height: 1.15; }
     .tagline { color: var(--muted); margin: 0 0 2rem; font-size: 1.05rem; }
@@ -241,6 +290,10 @@
 </head>
 <body>
   <a class="skip" id="skip-search" href="#lookup">Skip to hospital search</a>
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="/">trove</a>
+    <span class="nav-links"><a href="/hospitals/">Hospitals</a><a href="/drugs/">Drugs</a><a href="/notes/">Notes</a><a href="/docs/">Docs</a><a href="/skills/">Skills</a><a class="nav-gh" href="https://github.com/cbetz/trove">★ GitHub</a></span>
+  </nav>
   <header class="narrow">
     <p class="breadcrumb"><a href="/">trove</a> / hospital reporting</p>
     <h1>Hospital charity care: the IRS figure and the CMS figure, side by side</h1>
@@ -995,7 +1048,7 @@
       </label>
       <span class="board-status" id="board-status" role="status" aria-live="polite"></span>
     </div>
-    <div class="board-scroll js-only">
+    <div class="board-scroll">
       <table class="board" id="board" role="table">
         <thead role="rowgroup">
           <tr role="row">
@@ -1007,7 +1060,35 @@
             <th role="columnheader" scope="col">% of larger<br>figure</th>
           </tr>
         </thead>
-        <tbody id="board-body" role="rowgroup"><tr role="row"><td role="cell" colspan="6" class="match-empty">Loading…</td></tr></tbody>
+        <tbody id="board-body" role="rowgroup">
+<!-- hospitals-static-board:start -->
+<tr role="row" data-ein="60646652"><td role="cell" class="l b-rank">1</td><td role="cell" class="l b-name"><a href="/hospitals/yale-new-haven-hospital/">Yale New Haven Hospital</a><span class="b-place">New Haven, CT</span></td><td role="cell" data-label="IRS 7a (net)">$113.1M</td><td role="cell" data-label="CMS S-10 L23">$35.6M</td><td role="cell" class="neg" data-label="CMS − IRS">−$77.5M</td><td role="cell" class="b-pct" data-label="% of larger">69%</td></tr>
+<tr role="row" data-ein="593458145"><td role="cell" class="l b-rank">2</td><td role="cell" class="l b-name"><a href="/hospitals/tampa-general-hospital/">Tampa General Hospital</a><span class="b-place">Tampa, FL</span></td><td role="cell" data-label="IRS 7a (net)">$51.0M</td><td role="cell" data-label="CMS S-10 L23">$102.2M</td><td role="cell" class="pos" data-label="CMS − IRS">+$51.2M</td><td role="cell" class="b-pct" data-label="% of larger">50%</td></tr>
+<tr role="row" data-ein="112241326"><td role="cell" class="l b-rank">3</td><td role="cell" class="l b-name"><a href="/hospitals/long-island-jewish-medical-center/">Long Island Jewish Medical Center</a><span class="b-place">New Hyde Park, NY</span></td><td role="cell" data-label="IRS 7a (net)">$73.0M</td><td role="cell" data-label="CMS S-10 L23">$36.9M</td><td role="cell" class="neg" data-label="CMS − IRS">−$36.1M</td><td role="cell" class="b-pct" data-label="% of larger">50%</td></tr>
+<tr role="row" data-ein="221487330"><td role="cell" class="l b-rank">4</td><td role="cell" class="l b-name"><a href="/hospitals/st-peters-university-hospital/">St. Peters University Hospital</a><span class="b-place">New Brunswick, NJ</span></td><td role="cell" data-label="IRS 7a (net)">$2.1M</td><td role="cell" data-label="CMS S-10 L23">$34.7M</td><td role="cell" class="pos" data-label="CMS − IRS">+$32.6M</td><td role="cell" class="b-pct" data-label="% of larger">94%</td></tr>
+<tr role="row" data-ein="590774199"><td role="cell" class="l b-rank">5</td><td role="cell" class="l b-name"><a href="/hospitals/st-josephs-hospital/">St. Josephs Hospital</a><span class="b-place">Tampa, FL</span></td><td role="cell" data-label="IRS 7a (net)">$24.3M</td><td role="cell" data-label="CMS S-10 L23">$56.8M</td><td role="cell" class="pos" data-label="CMS − IRS">+$32.5M</td><td role="cell" class="b-pct" data-label="% of larger">57%</td></tr>
+<tr role="row" data-ein="111562701"><td role="cell" class="l b-rank">6</td><td role="cell" class="l b-name"><a href="/hospitals/north-shore-university-hospital/">North Shore University Hospital</a><span class="b-place">Manhasset, NY</span></td><td role="cell" data-label="IRS 7a (net)">$58.9M</td><td role="cell" data-label="CMS S-10 L23">$26.9M</td><td role="cell" class="neg" data-label="CMS − IRS">−$32.0M</td><td role="cell" class="b-pct" data-label="% of larger">54%</td></tr>
+<tr role="row" data-ein="271344467"><td role="cell" class="l b-rank">7</td><td role="cell" class="l b-name"><a href="/hospitals/st-josephs-university-medical-cent/">St. Josephs University Medical Cent</a><span class="b-place">Paterson, NJ</span></td><td role="cell" data-label="IRS 7a (net)">$15.7M</td><td role="cell" data-label="CMS S-10 L23">$46.7M</td><td role="cell" class="pos" data-label="CMS − IRS">+$30.9M</td><td role="cell" class="b-pct" data-label="% of larger">66%</td></tr>
+<tr role="row" data-ein="111635081"><td role="cell" class="l b-rank">8</td><td role="cell" class="l b-name"><a href="/hospitals/maimonides-medical-center/">Maimonides Medical Center</a><span class="b-place">Brooklyn, NY</span></td><td role="cell" data-label="IRS 7a (net)">$45.9M</td><td role="cell" data-label="CMS S-10 L23">$20.1M</td><td role="cell" class="neg" data-label="CMS − IRS">−$25.8M</td><td role="cell" class="b-pct" data-label="% of larger">56%</td></tr>
+<tr role="row" data-ein="620479367"><td role="cell" class="l b-rank">9</td><td role="cell" class="l b-name"><a href="/hospitals/methodist-h-c-memphis-hospt/">Methodist H/C Memphis Hospt.</a><span class="b-place">Memphis, TN</span></td><td role="cell" data-label="IRS 7a (net)">$106.2M</td><td role="cell" data-label="CMS S-10 L23">$131.6M</td><td role="cell" class="pos" data-label="CMS − IRS">+$25.4M</td><td role="cell" class="b-pct" data-label="% of larger">19%</td></tr>
+<tr role="row" data-ein="941458282"><td role="cell" class="l b-rank">10</td><td role="cell" class="l b-name"><a href="/hospitals/northbay-hospital-group/">Northbay Hospital Group</a><span class="b-place">Fairfield, CA</span></td><td role="cell" data-label="IRS 7a (net)">$30.0M</td><td role="cell" data-label="CMS S-10 L23">$6.7M</td><td role="cell" class="neg" data-label="CMS − IRS">−$23.3M</td><td role="cell" class="b-pct" data-label="% of larger">78%</td></tr>
+<tr role="row" data-ein="750827446"><td role="cell" class="l b-rank">11</td><td role="cell" class="l b-name"><a href="/hospitals/hendrick-medical-center/">Hendrick Medical Center</a><span class="b-place">Abilene, TX</span></td><td role="cell" data-label="IRS 7a (net)">$4.5M</td><td role="cell" data-label="CMS S-10 L23">$24.5M</td><td role="cell" class="pos" data-label="CMS − IRS">+$19.9M</td><td role="cell" class="b-pct" data-label="% of larger">82%</td></tr>
+<tr role="row" data-ein="231689692"><td role="cell" class="l b-rank">12</td><td role="cell" class="l b-name"><a href="/hospitals/lehigh-valley/">Lehigh Valley</a><span class="b-place">Allentown, PA</span></td><td role="cell" data-label="IRS 7a (net)">$6.1M</td><td role="cell" data-label="CMS S-10 L23">$25.7M</td><td role="cell" class="pos" data-label="CMS − IRS">+$19.6M</td><td role="cell" class="b-pct" data-label="% of larger">76%</td></tr>
+<tr role="row" data-ein="60646659"><td role="cell" class="l b-rank">13</td><td role="cell" class="l b-name"><a href="/hospitals/greenwich-hospital/">Greenwich Hospital</a><span class="b-place">Greenwich, CT</span></td><td role="cell" data-label="IRS 7a (net)">$23.6M</td><td role="cell" data-label="CMS S-10 L23">$4.0M</td><td role="cell" class="neg" data-label="CMS − IRS">−$19.6M</td><td role="cell" class="b-pct" data-label="% of larger">83%</td></tr>
+<tr role="row" data-ein="131624070"><td role="cell" class="l b-rank">14</td><td role="cell" class="l b-name"><a href="/hospitals/lenox-hill-hospital/">Lenox Hill Hospital</a><span class="b-place">New York, NY</span></td><td role="cell" data-label="IRS 7a (net)">$40.7M</td><td role="cell" data-label="CMS S-10 L23">$22.0M</td><td role="cell" class="neg" data-label="CMS − IRS">−$18.7M</td><td role="cell" class="b-pct" data-label="% of larger">46%</td></tr>
+<tr role="row" data-ein="620347580"><td role="cell" class="l b-rank">15</td><td role="cell" class="l b-name"><a href="/hospitals/saint-thomas-west-hospital/">Saint Thomas West Hospital</a><span class="b-place">Nashville, TN</span></td><td role="cell" data-label="IRS 7a (net)">$33.5M</td><td role="cell" data-label="CMS S-10 L23">$51.5M</td><td role="cell" class="pos" data-label="CMS − IRS">+$18.0M</td><td role="cell" class="b-pct" data-label="% of larger">35%</td></tr>
+<tr role="row" data-ein="590747311"><td role="cell" class="l b-rank">16</td><td role="cell" class="l b-name"><a href="/hospitals/baptist-medical-center/">Baptist Medical Center</a><span class="b-place">Jacksonville, FL</span></td><td role="cell" data-label="IRS 7a (net)">$34.8M</td><td role="cell" data-label="CMS S-10 L23">$52.6M</td><td role="cell" class="pos" data-label="CMS − IRS">+$17.8M</td><td role="cell" class="b-pct" data-label="% of larger">34%</td></tr>
+<tr role="row" data-ein="741109636"><td role="cell" class="l b-rank">17</td><td role="cell" class="l b-name"><a href="/hospitals/ascension-providence/">Ascension Providence</a><span class="b-place">Waco, TX</span></td><td role="cell" data-label="IRS 7a (net)">$7.3M</td><td role="cell" data-label="CMS S-10 L23">$24.5M</td><td role="cell" class="pos" data-label="CMS − IRS">+$17.2M</td><td role="cell" class="b-pct" data-label="% of larger">70%</td></tr>
+<tr role="row" data-ein="320197974"><td role="cell" class="l b-rank">18</td><td role="cell" class="l b-name"><a href="/hospitals/western-regional-medical-center/">Western Regional Medical Center</a><span class="b-place">Goodyear, AZ</span></td><td role="cell" data-label="IRS 7a (net)">$1.1M</td><td role="cell" data-label="CMS S-10 L23">$18.1M</td><td role="cell" class="pos" data-label="CMS − IRS">+$16.9M</td><td role="cell" class="b-pct" data-label="% of larger">94%</td></tr>
+<tr role="row" data-ein="60646704"><td role="cell" class="l b-rank">19</td><td role="cell" class="l b-name"><a href="/hospitals/lawrence-memorial-hospital/">Lawrence &amp; Memorial Hospital</a><span class="b-place">New London, CT</span></td><td role="cell" data-label="IRS 7a (net)">$21.1M</td><td role="cell" data-label="CMS S-10 L23">$4.8M</td><td role="cell" class="neg" data-label="CMS − IRS">−$16.3M</td><td role="cell" class="b-pct" data-label="% of larger">77%</td></tr>
+<tr role="row" data-ein="274658935"><td role="cell" class="l b-rank">20</td><td role="cell" class="l b-name"><a href="/hospitals/martin-luther-king-community-hosp/">Martin Luther King Community Hosp</a><span class="b-place">Los Angeles, CA</span></td><td role="cell" data-label="IRS 7a (net)">$31.1M</td><td role="cell" data-label="CMS S-10 L23">$15.6M</td><td role="cell" class="neg" data-label="CMS − IRS">−$15.5M</td><td role="cell" class="b-pct" data-label="% of larger">50%</td></tr>
+<tr role="row" data-ein="752051646"><td role="cell" class="l b-rank">21</td><td role="cell" class="l b-name"><a href="/hospitals/cook-childrens-medical-center/">Cook Childrens Medical Center</a><span class="b-place">Fort Worth, TX</span></td><td role="cell" data-label="IRS 7a (net)">$11.3M</td><td role="cell" data-label="CMS S-10 L23">$26.8M</td><td role="cell" class="pos" data-label="CMS − IRS">+$15.5M</td><td role="cell" class="b-pct" data-label="% of larger">58%</td></tr>
+<tr role="row" data-ein="131740114"><td role="cell" class="l b-rank">22</td><td role="cell" class="l b-name"><a href="/hospitals/montefiore-medical-center/">Montefiore Medical Center</a><span class="b-place">Bronx, NY</span></td><td role="cell" data-label="IRS 7a (net)">$38.9M</td><td role="cell" data-label="CMS S-10 L23">$24.0M</td><td role="cell" class="neg" data-label="CMS − IRS">−$15.0M</td><td role="cell" class="b-pct" data-label="% of larger">38%</td></tr>
+<tr role="row" data-ein="860110232"><td role="cell" class="l b-rank">23</td><td role="cell" class="l b-name"><a href="/hospitals/flagstaff-medical-center/">Flagstaff Medical Center</a><span class="b-place">Flagstaff, AZ</span></td><td role="cell" data-label="IRS 7a (net)">$22.0M</td><td role="cell" data-label="CMS S-10 L23">$7.4M</td><td role="cell" class="neg" data-label="CMS − IRS">−$14.6M</td><td role="cell" class="b-pct" data-label="% of larger">66%</td></tr>
+<tr role="row" data-ein="620475842"><td role="cell" class="l b-rank">24</td><td role="cell" class="l b-name"><a href="/hospitals/saint-thomas-rutherford-hospital/">Saint Thomas Rutherford Hospital</a><span class="b-place">Murfreesboro, TN</span></td><td role="cell" data-label="IRS 7a (net)">$22.0M</td><td role="cell" data-label="CMS S-10 L23">$35.6M</td><td role="cell" class="pos" data-label="CMS − IRS">+$13.7M</td><td role="cell" class="b-pct" data-label="% of larger">38%</td></tr>
+<tr role="row" data-ein="845074208"><td role="cell" class="l b-rank">25</td><td role="cell" class="l b-name"><a href="/hospitals/bayfront-health-st-petersburg/">Bayfront Health St. Petersburg</a><span class="b-place">St Petersburg, FL</span></td><td role="cell" data-label="IRS 7a (net)">$4.4M</td><td role="cell" data-label="CMS S-10 L23">$17.6M</td><td role="cell" class="pos" data-label="CMS − IRS">+$13.2M</td><td role="cell" class="b-pct" data-label="% of larger">75%</td></tr>
+<!-- hospitals-static-board:end -->
+        </tbody>
       </table>
     </div>
     <div class="board-more js-only">
@@ -1089,6 +1170,66 @@
     <p class="empty-hint js-only" id="empty-hint">Search all <span data-n="matched">2,099</span> matched systems, including those that are not in the ranked index: multi-hospital systems filed under one EIN, filings that cover different fiscal periods, smaller filers, and the <span data-n="notcomp">195</span> where one of the two lines is not reported.</p>
     <div id="detail-mount"></div>
   </section>
+
+<!-- hospitals-state-links:start -->
+  <section class="narrow" id="by-state">
+    <h2>Browse nonprofit hospitals by state</h2>
+    <p>Every matched nonprofit hospital system grouped by state (counts in parentheses), with links to each ranked single-facility hospital's filing breakdown.</p>
+    <ul class="state-links">
+      <li><a href="/hospitals/alabama/">Alabama</a> <span class="when">(21)</span></li>
+      <li><a href="/hospitals/alaska/">Alaska</a> <span class="when">(5)</span></li>
+      <li><a href="/hospitals/arizona/">Arizona</a> <span class="when">(24)</span></li>
+      <li><a href="/hospitals/arkansas/">Arkansas</a> <span class="when">(48)</span></li>
+      <li><a href="/hospitals/california/">California</a> <span class="when">(104)</span></li>
+      <li><a href="/hospitals/colorado/">Colorado</a> <span class="when">(25)</span></li>
+      <li><a href="/hospitals/connecticut/">Connecticut</a> <span class="when">(26)</span></li>
+      <li><a href="/hospitals/delaware/">Delaware</a> <span class="when">(6)</span></li>
+      <li><a href="/hospitals/district-of-columbia/">District of Columbia</a> <span class="when">(5)</span></li>
+      <li><a href="/hospitals/florida/">Florida</a> <span class="when">(71)</span></li>
+      <li><a href="/hospitals/georgia/">Georgia</a> <span class="when">(70)</span></li>
+      <li><a href="/hospitals/hawaii/">Hawaii</a> <span class="when">(7)</span></li>
+      <li><a href="/hospitals/idaho/">Idaho</a> <span class="when">(15)</span></li>
+      <li><a href="/hospitals/illinois/">Illinois</a> <span class="when">(104)</span></li>
+      <li><a href="/hospitals/indiana/">Indiana</a> <span class="when">(62)</span></li>
+      <li><a href="/hospitals/iowa/">Iowa</a> <span class="when">(46)</span></li>
+      <li><a href="/hospitals/kansas/">Kansas</a> <span class="when">(49)</span></li>
+      <li><a href="/hospitals/kentucky/">Kentucky</a> <span class="when">(45)</span></li>
+      <li><a href="/hospitals/louisiana/">Louisiana</a> <span class="when">(33)</span></li>
+      <li><a href="/hospitals/maine/">Maine</a> <span class="when">(25)</span></li>
+      <li><a href="/hospitals/maryland/">Maryland</a> <span class="when">(44)</span></li>
+      <li><a href="/hospitals/massachusetts/">Massachusetts</a> <span class="when">(38)</span></li>
+      <li><a href="/hospitals/michigan/">Michigan</a> <span class="when">(83)</span></li>
+      <li><a href="/hospitals/minnesota/">Minnesota</a> <span class="when">(71)</span></li>
+      <li><a href="/hospitals/mississippi/">Mississippi</a> <span class="when">(30)</span></li>
+      <li><a href="/hospitals/missouri/">Missouri</a> <span class="when">(48)</span></li>
+      <li><a href="/hospitals/montana/">Montana</a> <span class="when">(50)</span></li>
+      <li><a href="/hospitals/nebraska/">Nebraska</a> <span class="when">(47)</span></li>
+      <li><a href="/hospitals/nevada/">Nevada</a> <span class="when">(6)</span></li>
+      <li><a href="/hospitals/new-hampshire/">New Hampshire</a> <span class="when">(22)</span></li>
+      <li><a href="/hospitals/new-jersey/">New Jersey</a> <span class="when">(26)</span></li>
+      <li><a href="/hospitals/new-mexico/">New Mexico</a> <span class="when">(10)</span></li>
+      <li><a href="/hospitals/new-york/">New York</a> <span class="when">(129)</span></li>
+      <li><a href="/hospitals/north-carolina/">North Carolina</a> <span class="when">(42)</span></li>
+      <li><a href="/hospitals/north-dakota/">North Dakota</a> <span class="when">(36)</span></li>
+      <li><a href="/hospitals/ohio/">Ohio</a> <span class="when">(76)</span></li>
+      <li><a href="/hospitals/oklahoma/">Oklahoma</a> <span class="when">(32)</span></li>
+      <li><a href="/hospitals/oregon/">Oregon</a> <span class="when">(28)</span></li>
+      <li><a href="/hospitals/pennsylvania/">Pennsylvania</a> <span class="when">(93)</span></li>
+      <li><a href="/hospitals/rhode-island/">Rhode Island</a> <span class="when">(8)</span></li>
+      <li><a href="/hospitals/south-carolina/">South Carolina</a> <span class="when">(22)</span></li>
+      <li><a href="/hospitals/south-dakota/">South Dakota</a> <span class="when">(30)</span></li>
+      <li><a href="/hospitals/tennessee/">Tennessee</a> <span class="when">(33)</span></li>
+      <li><a href="/hospitals/texas/">Texas</a> <span class="when">(98)</span></li>
+      <li><a href="/hospitals/utah/">Utah</a> <span class="when">(5)</span></li>
+      <li><a href="/hospitals/vermont/">Vermont</a> <span class="when">(14)</span></li>
+      <li><a href="/hospitals/virginia/">Virginia</a> <span class="when">(34)</span></li>
+      <li><a href="/hospitals/washington/">Washington</a> <span class="when">(22)</span></li>
+      <li><a href="/hospitals/west-virginia/">West Virginia</a> <span class="when">(34)</span></li>
+      <li><a href="/hospitals/wisconsin/">Wisconsin</a> <span class="when">(93)</span></li>
+      <li><a href="/hospitals/wyoming/">Wyoming</a> <span class="when">(4)</span></li>
+    </ul>
+  </section>
+<!-- hospitals-state-links:end -->
 
   <section class="narrow">
     <h2>Method and definitions</h2>

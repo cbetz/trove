@@ -156,6 +156,21 @@ def test_llms_txt_is_generated_from_the_bundles(index) -> None:
     text = build_llms_txt.render()
     assert text == (WEB / "llms.txt").read_text()
     assert f"each of {index['totals']['drugs']} novel approvals" in text
+    full_text = build_llms_txt.render_full()
+    assert full_text == (WEB / "llms-full.txt").read_text()
+    assert "Yale New Haven Hospital" in full_text
+    assert "hcris_2023_wide.parquet" in text
+
+
+def test_every_hand_written_page_has_a_markdown_twin() -> None:
+    import build_markdown_twins
+
+    for src_s, _ in build_markdown_twins.HAND_WRITTEN_PAGES:
+        html_path = ROOT / src_s
+        md_path = html_path.with_name("index.md")
+        assert md_path.exists(), md_path
+        assert len(md_path.read_text().splitlines()) > 10, md_path
+        assert 'type="text/markdown"' in html_path.read_text(), html_path
 
 
 def test_write_page_changes_the_date_only_when_the_content_changes(tmp_path: Path) -> None:
@@ -307,8 +322,17 @@ def test_sitemap_lists_every_generated_page_and_nothing_missing(index) -> None:
         assert (WEB / loc.strip("/") / "index.html").exists(), loc
     for r in index["rows"]:
         assert f"/drugs/{fda_site_common.slugify(r['drug_name'])}/" in locs
-    for path in ("/drugs/statistics/", "/drugs/compilation/", "/drugs/1985/", "/drugs/2025/"):
+    for path in (
+        "/drugs/statistics/",
+        "/drugs/compilation/",
+        "/drugs/cell-and-gene-therapies/",
+        "/drugs/classes/",
+        "/drugs/sponsors/",
+        "/drugs/1985/",
+        "/drugs/2025/",
+    ):
         assert path in locs
+        assert (WEB / path.strip("/") / "index.md").exists(), path
 
 
 def test_internal_links_resolve() -> None:
