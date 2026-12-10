@@ -5,7 +5,7 @@ The FDA approved Hemgenix (etranacogene dezaparvovec-drlb) on November 22, 2022.
 ## Hemgenix approval facts
 
 - Brand name: Hemgenix
-- Active ingredient: etranacogene dezaparvovec-drlb
+- Active ingredient (generic name): etranacogene dezaparvovec-drlb
 - Manufacturer: CSL Behring LLC
 - Application: BLA 125772
 - FDA approval date: November 22, 2022

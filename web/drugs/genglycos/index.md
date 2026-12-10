@@ -5,7 +5,7 @@ The FDA approved Genglycos (pariglasgene brecaparvovec-opnr) on August 19, 2026.
 ## Genglycos approval facts
 
 - Brand name: Genglycos
-- Active ingredient: pariglasgene brecaparvovec-opnr
+- Active ingredient (generic name): pariglasgene brecaparvovec-opnr
 - Manufacturer: Ultragenyx Pharmaceutical Inc
 - Application: BLA 125858
 - FDA approval date: August 19, 2026

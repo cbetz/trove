@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, orphan drug designation, bre
 ## Revuforj approval facts
 
 - Brand name: Revuforj
-- Active ingredient: revumenib
+- Active ingredient (generic name): revumenib
 - Sponsor: Syndax
 - Application: NDA 218944
 - FDA approval date: November 15, 2024
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review, orphan drug designation, bre
 
 ## Revuforj FDA documents
 
-- [Revuforj FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218944s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Revuforj FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218944s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Revuforj FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/218944Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Revuforj FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218944Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Revuforj Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-revuforj): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

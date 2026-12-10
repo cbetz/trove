@@ -5,7 +5,7 @@ The FDA approved Casgevy (exagamglogene autotemcel) on December 8, 2023. It is l
 ## Casgevy approval facts
 
 - Brand name: Casgevy
-- Active ingredient: exagamglogene autotemcel
+- Active ingredient (generic name): exagamglogene autotemcel
 - Manufacturer: Vertex Pharmaceuticals Incorporated
 - Application: BLA 125787
 - FDA approval date: December 8, 2023

@@ -5,7 +5,7 @@ The FDA approved Zevaskyn (prademagene zamikeracel) on April 28, 2025. It is lic
 ## Zevaskyn approval facts
 
 - Brand name: Zevaskyn
-- Active ingredient: prademagene zamikeracel
+- Active ingredient (generic name): prademagene zamikeracel
 - Manufacturer: Abeona Therapeutics, Inc
 - Application: BLA 125807
 - FDA approval date: April 28, 2025

@@ -5,7 +5,7 @@ The FDA approved Beqvez (fidanacogene elaparvovec-dzkt) on April 25, 2024. It is
 ## Beqvez approval facts
 
 - Brand name: Beqvez
-- Active ingredient: fidanacogene elaparvovec-dzkt
+- Active ingredient (generic name): fidanacogene elaparvovec-dzkt
 - Manufacturer: Pfizer, Inc
 - Application: BLA 125786
 - FDA approval date: April 25, 2024

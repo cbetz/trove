@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 ## Evkeeza approval facts
 
 - Brand name: Evkeeza
-- Active ingredient: evinacumab-dgnb
+- Active ingredient (generic name): evinacumab-dgnb
 - Sponsor: Regeneron Pharmaceuticals
 - Application: BLA 761181
 - FDA approval date: February 11, 2021
@@ -25,7 +25,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 
 ## Evkeeza FDA documents
 
-- [Evkeeza FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761181s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Evkeeza FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761181s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Evkeeza FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/761181Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Evkeeza FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761181Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Evkeeza Drug Trials Snapshot](https://www.fda.gov/node/404136): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

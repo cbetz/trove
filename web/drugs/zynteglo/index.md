@@ -5,7 +5,7 @@ The FDA approved Zynteglo (betibeglogene autotemcel) on August 17, 2022. It is l
 ## Zynteglo approval facts
 
 - Brand name: Zynteglo
-- Active ingredient: betibeglogene autotemcel
+- Active ingredient (generic name): betibeglogene autotemcel
 - Manufacturer: bluebird bio Inc
 - Application: BLA 125717
 - FDA approval date: August 17, 2022

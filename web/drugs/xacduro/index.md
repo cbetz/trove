@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, fast track designation and q
 ## Xacduro approval facts
 
 - Brand name: Xacduro
-- Active ingredient: sulbactam, durlobactam
+- Active ingredient (generic name): sulbactam, durlobactam
 - Sponsor: Entasis Therap
 - Application: NDA 216974
 - FDA approval date: May 23, 2023
@@ -27,7 +27,7 @@ At original approval, FDA recorded priority review, fast track designation and q
 
 ## Xacduro FDA documents
 
-- [Xacduro FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216974Orig1s000Correctedlbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Xacduro FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216974Orig1s000Correctedlbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Xacduro FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/216974Orig1s000Correctedltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Xacduro FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216974Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Xacduro Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-xacduro): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

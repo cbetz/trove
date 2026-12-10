@@ -102,7 +102,7 @@ def test_cber_summary_leaves_a_long_indication_to_its_own_section() -> None:
 def test_document_links_depend_on_the_center() -> None:
     cder = [text for _, text, _ in build_drug_pages.document_links(_row())]
     assert cder == [
-        "Testavir FDA label (prescribing information), PDF",
+        "Testavir FDA label / package insert (prescribing information, PI), PDF",
         "Testavir FDA approval letter, PDF",
         "Testavir FDA review documents (approval package)",
         "Testavir Drug Trials Snapshot",
@@ -311,7 +311,7 @@ def test_a_drugs_at_fda_sourced_row_makes_no_claim_about_other_designations() ->
     note = build_drug_pages.source_note(row, {})
     assert "had not posted the review documents" in note and "November 28, 2026" in note
     page, _ = build_drug_pages.render_drug(row, [row], "2021–2026", {}, "2026-11-28")
-    assert "date, application, approval letter" in page.split("</title>")[0]
+    assert "approval date, application &amp; approval letter" in page.split("</title>")[0]
 
 
 def test_sitemap_lists_every_generated_page_and_nothing_missing(index) -> None:

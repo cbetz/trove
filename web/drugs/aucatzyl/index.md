@@ -5,7 +5,7 @@ The FDA approved Aucatzyl (obecabtagene autoleucel) on November 8, 2024. It is l
 ## Aucatzyl approval facts
 
 - Brand name: Aucatzyl
-- Active ingredient: obecabtagene autoleucel
+- Active ingredient (generic name): obecabtagene autoleucel
 - Manufacturer: Autolus Limited
 - Application: BLA 125813
 - FDA approval date: November 8, 2024

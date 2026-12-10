@@ -7,7 +7,7 @@ FDA reviewed Ngenla on the standard review clock and recorded orphan drug design
 ## Ngenla approval facts
 
 - Brand name: Ngenla
-- Active ingredient: somatrogon-ghla
+- Active ingredient (generic name): somatrogon-ghla
 - Sponsor: Pfizer Ireland Pharmaceuticals
 - Application: BLA 761184
 - FDA approval date: June 27, 2023
@@ -25,7 +25,7 @@ FDA reviewed Ngenla on the standard review clock and recorded orphan drug design
 
 ## Ngenla FDA documents
 
-- [Ngenla FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761184Orig1s000Corrected_lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Ngenla FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761184Orig1s000Corrected_lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Ngenla FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761184Orig1s000Corrected_ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Ngenla FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761184Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Ngenla Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-ngenla): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

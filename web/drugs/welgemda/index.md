@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Welgemda application. Wheth
 ## Welgemda approval facts
 
 - Brand name: Welgemda
-- Active ingredient: ribitol
+- Active ingredient (generic name): ribitol
 - Sponsor: Ml Bio Solutions INC
 - Application: NDA 220905
 - FDA approval date: November 23, 2026

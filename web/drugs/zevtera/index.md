@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, fast track designation (indi
 ## Zevtera approval facts
 
 - Brand name: Zevtera
-- Active ingredient: ceftobiprole medocaril sodium
+- Active ingredient (generic name): ceftobiprole medocaril sodium
 - Sponsor: Istx
 - Application: NDA 218275
 - FDA approval date: April 3, 2024
@@ -27,7 +27,7 @@ At original approval, FDA recorded priority review, fast track designation (indi
 
 ## Zevtera FDA documents
 
-- [Zevtera FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218275s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Zevtera FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218275s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Zevtera FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/218275Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Zevtera FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218275Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Zevtera Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-zevtera): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

@@ -9,7 +9,7 @@ FDA's labeling data puts Alhemo in the established pharmacologic class: Tissue F
 ## Alhemo approval facts
 
 - Brand name: Alhemo
-- Active ingredient: concizumab-mtci
+- Active ingredient (generic name): concizumab-mtci
 - Sponsor: Novo Nordisk INC
 - Application: BLA 761315
 - FDA approval date: December 20, 2024
@@ -29,7 +29,7 @@ FDA's labeling data puts Alhemo in the established pharmacologic class: Tissue F
 
 ## Alhemo FDA documents
 
-- [Alhemo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761315s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Alhemo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761315s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Alhemo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761315Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Alhemo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761315Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Alhemo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-approvals-and-databases/drug-trials-snapshots-webpage): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

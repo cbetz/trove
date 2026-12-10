@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists standard review for the Jideytro application. Wheth
 ## Jideytro approval facts
 
 - Brand name: Jideytro
-- Active ingredient: zidesamtinib
+- Active ingredient (generic name): zidesamtinib
 - Sponsor: Nuvalent
 - Application: NDA 220185
 - FDA approval date: July 22, 2026
@@ -19,7 +19,7 @@ FDA's Drugs@FDA record lists standard review for the Jideytro application. Wheth
 
 ## Jideytro FDA documents
 
-- [Jideytro FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220185s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Jideytro FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220185s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Jideytro FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220185Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Jideytro FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220185Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Drugs@FDA record for NDA 220185](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220185): Every FDA action on the application since approval: supplements, label revisions and letters.

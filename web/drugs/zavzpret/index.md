@@ -7,7 +7,7 @@ FDA reviewed Zavzpret on the standard review clock. Its records show no orphan d
 ## Zavzpret approval facts
 
 - Brand name: Zavzpret
-- Active ingredient: zavegepant
+- Active ingredient (generic name): zavegepant
 - Sponsor: Pfizer
 - Application: NDA 216386
 - FDA approval date: March 9, 2023
@@ -26,7 +26,7 @@ FDA reviewed Zavzpret on the standard review clock. Its records show no orphan d
 
 ## Zavzpret FDA documents
 
-- [Zavzpret FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216386s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Zavzpret FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216386s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Zavzpret FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/216386Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Zavzpret FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216386Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Zavzpret Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-zavzpret): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

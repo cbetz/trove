@@ -5,7 +5,7 @@ The FDA approved Rethymic (allogeneic processed thymus tissue – agdc) on Octob
 ## Rethymic approval facts
 
 - Brand name: Rethymic
-- Active ingredient: allogeneic processed thymus tissue – agdc
+- Active ingredient (generic name): allogeneic processed thymus tissue – agdc
 - Manufacturer: Enzyvant Therapeutics GmbH
 - Application: BLA 125685
 - FDA approval date: October 8, 2021

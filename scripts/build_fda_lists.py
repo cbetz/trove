@@ -299,7 +299,7 @@ def render_year(
     has_pages = any(r["slug"] for r in rows)
     path = f"/drugs/{year}/"
     if partial:
-        title = f"FDA novel drug approvals {year}: {s['n']} NMEs and new biologics so far | trove"
+        title = f"FDA novel drug approvals {year}: full list ({s['n']} so far) | trove"
         description = (
             f"Novel drugs FDA's CDER has approved in {year}, as of {fmt_date_long(as_of)}: "
             f"{s['n']} new molecular entities and new biologics"

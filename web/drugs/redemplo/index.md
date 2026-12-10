@@ -9,7 +9,7 @@ FDA's labeling data puts Redemplo in the established pharmacologic classes: APOC
 ## Redemplo approval facts
 
 - Brand name: Redemplo
-- Active ingredient: plozasiran
+- Active ingredient (generic name): plozasiran
 - Sponsor: Arrowhead Pharmaceuticals, Inc.
 - Application: NDA 219947
 - FDA approval date: November 18, 2025
@@ -29,7 +29,7 @@ FDA's labeling data puts Redemplo in the established pharmacologic classes: APOC
 
 ## Redemplo FDA documents
 
-- [Redemplo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219947s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Redemplo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219947s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Redemplo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219947Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Redemplo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219947Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Redemplo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-redemplo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

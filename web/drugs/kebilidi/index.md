@@ -5,7 +5,7 @@ The FDA approved Kebilidi (eladocagene exuparvovec-tneq) on November 13, 2024. I
 ## Kebilidi approval facts
 
 - Brand name: Kebilidi
-- Active ingredient: eladocagene exuparvovec-tneq
+- Active ingredient (generic name): eladocagene exuparvovec-tneq
 - Manufacturer: PTC Therapeutics
 - Application: BLA 125722
 - FDA approval date: November 13, 2024

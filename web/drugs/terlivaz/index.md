@@ -9,7 +9,7 @@ FDA's labeling data puts Terlivaz in the established pharmacologic class: Vasopr
 ## Terlivaz approval facts
 
 - Brand name: Terlivaz
-- Active ingredient: terlipressin
+- Active ingredient (generic name): terlipressin
 - Sponsor: Mallinckrodt Ireland
 - Application: NDA 022231
 - FDA approval date: September 14, 2022
@@ -29,7 +29,7 @@ FDA's labeling data puts Terlivaz in the established pharmacologic class: Vasopr
 
 ## Terlivaz FDA documents
 
-- [Terlivaz FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022231s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Terlivaz FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022231s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Terlivaz FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/022231Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Terlivaz FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/022231Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Terlivaz Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-terlivaz): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

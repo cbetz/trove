@@ -5,7 +5,7 @@ The FDA approved Otarmeni (lunsotogene parvec cwha) on April 23, 2026. It is lic
 ## Otarmeni approval facts
 
 - Brand name: Otarmeni
-- Active ingredient: lunsotogene parvec cwha
+- Active ingredient (generic name): lunsotogene parvec cwha
 - Manufacturer: Regeneron Pharmaceuticals, Inc
 - Application: BLA 125874
 - FDA approval date: April 23, 2026

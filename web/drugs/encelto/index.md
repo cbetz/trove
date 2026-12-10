@@ -5,7 +5,7 @@ The FDA approved Encelto (revakinagene taroretcel-lwey) on March 5, 2025. It is 
 ## Encelto approval facts
 
 - Brand name: Encelto
-- Active ingredient: revakinagene taroretcel-lwey
+- Active ingredient (generic name): revakinagene taroretcel-lwey
 - Manufacturer: Neurotech Pharmaceuticals, Inc
 - Application: BLA 125798
 - FDA approval date: March 5, 2025

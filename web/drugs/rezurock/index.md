@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 ## Rezurock approval facts
 
 - Brand name: Rezurock
-- Active ingredient: belumosudil
+- Active ingredient (generic name): belumosudil
 - Sponsor: Kadmon Pharms LLC
 - Application: NDA 214783
 - FDA approval date: July 16, 2021
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 
 ## Rezurock FDA documents
 
-- [Rezurock FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214783s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Rezurock FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214783s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Rezurock FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/214783Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Rezurock FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214783Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Rezurock Drug Trials Snapshot](https://www.fda.gov/node/405954): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

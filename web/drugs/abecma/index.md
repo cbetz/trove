@@ -5,7 +5,7 @@ The FDA approved Abecma (idecabtagene vicleucel) on March 26, 2021. It is licens
 ## Abecma approval facts
 
 - Brand name: Abecma
-- Active ingredient: idecabtagene vicleucel
+- Active ingredient (generic name): idecabtagene vicleucel
 - Manufacturer: Celgene Corporation, a Bristol-Myers Squibb Company
 - Application: BLA 125736
 - FDA approval date: March 26, 2021

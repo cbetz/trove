@@ -9,7 +9,7 @@ FDA's labeling data puts Anzupgo in the established pharmacologic class: Janus K
 ## Anzupgo approval facts
 
 - Brand name: Anzupgo
-- Active ingredient: delgocitinib
+- Active ingredient (generic name): delgocitinib
 - Sponsor: LEO Pharma A/S
 - Application: NDA 219155
 - FDA approval date: July 23, 2025
@@ -29,7 +29,7 @@ FDA's labeling data puts Anzupgo in the established pharmacologic class: Janus K
 
 ## Anzupgo FDA documents
 
-- [Anzupgo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219155s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Anzupgo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219155s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Anzupgo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219155Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Anzupgo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219155Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Anzupgo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-anzupgo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

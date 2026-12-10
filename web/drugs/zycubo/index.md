@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Zycubo application. Whether
 ## Zycubo approval facts
 
 - Brand name: Zycubo
-- Active ingredient: copper histidinate
+- Active ingredient (generic name): copper histidinate
 - Sponsor: Sentynl Theraps INC
 - Application: NDA 211241
 - FDA approval date: January 12, 2026
@@ -19,7 +19,7 @@ FDA's Drugs@FDA record lists priority review for the Zycubo application. Whether
 
 ## Zycubo FDA documents
 
-- [Zycubo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211241s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Zycubo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211241s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Zycubo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Zycubo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/211241Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Zycubo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-zycubo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

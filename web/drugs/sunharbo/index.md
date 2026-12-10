@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Sunharbo application. Wheth
 ## Sunharbo approval facts
 
 - Brand name: Sunharbo
-- Active ingredient: asundexian
+- Active ingredient (generic name): asundexian
 - Sponsor: Bayer Healthcare
 - Application: NDA 221291
 - FDA approval date: November 9, 2026

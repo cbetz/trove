@@ -9,7 +9,7 @@ FDA's labeling data puts Miebo in the established pharmacologic class: Semifluor
 ## Miebo approval facts
 
 - Brand name: Miebo
-- Active ingredient: perfluorhexyloctane
+- Active ingredient (generic name): perfluorhexyloctane
 - Sponsor: Bausch And Lomb INC
 - Application: NDA 216675
 - FDA approval date: May 18, 2023
@@ -29,7 +29,7 @@ FDA's labeling data puts Miebo in the established pharmacologic class: Semifluor
 
 ## Miebo FDA documents
 
-- [Miebo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216675s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Miebo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216675s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Miebo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/216675Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Miebo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216675Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Miebo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-miebo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

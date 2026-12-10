@@ -9,7 +9,7 @@ FDA's labeling data puts Lybalvi in the established pharmacologic class: Atypica
 ## Lybalvi approval facts
 
 - Brand name: Lybalvi
-- Active ingredient: olanzapine and samidorphan
+- Active ingredient (generic name): olanzapine and samidorphan
 - Sponsor: Alkermes INC
 - Application: NDA 213378
 - FDA approval date: May 28, 2021
@@ -29,7 +29,7 @@ FDA's labeling data puts Lybalvi in the established pharmacologic class: Atypica
 
 ## Lybalvi FDA documents
 
-- [Lybalvi FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/213378s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Lybalvi FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/213378s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Lybalvi FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/213378Orig1s000,%20Orig2s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Lybalvi FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/213378Orig1Orig2s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Lybalvi Drug Trials Snapshot](https://www.fda.gov/node/407542): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

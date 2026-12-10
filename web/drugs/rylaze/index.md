@@ -9,7 +9,7 @@ FDA's labeling data puts Rylaze in the established pharmacologic class: Asparagi
 ## Rylaze approval facts
 
 - Brand name: Rylaze
-- Active ingredient: asparaginase erwinia chrysanthemi (recombinant)-rywn
+- Active ingredient (generic name): asparaginase erwinia chrysanthemi (recombinant)-rywn
 - Sponsor: Jazz Pharms
 - Application: BLA 761179
 - FDA approval date: June 30, 2021
@@ -28,7 +28,7 @@ FDA's labeling data puts Rylaze in the established pharmacologic class: Asparagi
 
 ## Rylaze FDA documents
 
-- [Rylaze FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761179s000lbledt.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Rylaze FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761179s000lbledt.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Rylaze FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/761179Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Rylaze FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761179Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Rylaze Drug Trials Snapshot](https://www.fda.gov/node/405654): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

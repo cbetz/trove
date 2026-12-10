@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists standard review for the Xocova application. Whether
 ## Xocova approval facts
 
 - Brand name: Xocova
-- Active ingredient: ensitrelvir
+- Active ingredient (generic name): ensitrelvir
 - Sponsor: Shionogi
 - Application: NDA 220442
 - FDA approval date: May 29, 2026
@@ -18,7 +18,7 @@ FDA's Drugs@FDA record lists standard review for the Xocova application. Whether
 
 ## Xocova FDA documents
 
-- [Xocova FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220442Orig1s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Xocova FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220442Orig1s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Xocova FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220442Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Xocova FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/NDA/2026/220442Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Drugs@FDA record for NDA 220442](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220442): Every FDA action on the application since approval: supplements, label revisions and letters.

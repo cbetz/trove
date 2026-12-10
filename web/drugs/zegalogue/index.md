@@ -9,7 +9,7 @@ FDA's labeling data puts Zegalogue in the established pharmacologic class: Antih
 ## Zegalogue approval facts
 
 - Brand name: Zegalogue
-- Active ingredient: dasiglucagon
+- Active ingredient (generic name): dasiglucagon
 - Sponsor: Zealand Pharma
 - Application: NDA 214231
 - FDA approval date: March 22, 2021
@@ -29,7 +29,7 @@ FDA's labeling data puts Zegalogue in the established pharmacologic class: Antih
 
 ## Zegalogue FDA documents
 
-- [Zegalogue FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214231s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Zegalogue FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214231s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Zegalogue FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/214231Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Zegalogue FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214231Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Zegalogue Drug Trials Snapshot](https://www.fda.gov/node/407019): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

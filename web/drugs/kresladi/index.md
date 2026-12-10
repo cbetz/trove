@@ -5,7 +5,7 @@ The FDA approved Kresladi (marnetegragene autotemcel) on March 26, 2026. It is l
 ## Kresladi approval facts
 
 - Brand name: Kresladi
-- Active ingredient: marnetegragene autotemcel
+- Active ingredient (generic name): marnetegragene autotemcel
 - Manufacturer: Rocket Pharmaceuticals, Inc
 - Application: BLA 125806
 - FDA approval date: March 26, 2026

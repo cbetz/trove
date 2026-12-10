@@ -7,7 +7,7 @@ FDA reviewed Rapiblyk on the standard review clock. Its records show no orphan d
 ## Rapiblyk approval facts
 
 - Brand name: Rapiblyk
-- Active ingredient: landiolol
+- Active ingredient (generic name): landiolol
 - Sponsor: Aop Hlth Us
 - Application: NDA 217202
 - FDA approval date: November 22, 2024
@@ -26,7 +26,7 @@ FDA reviewed Rapiblyk on the standard review clock. Its records show no orphan d
 
 ## Rapiblyk FDA documents
 
-- [Rapiblyk FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217202s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Rapiblyk FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217202s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Rapiblyk FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217202Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Rapiblyk FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217202Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Rapiblyk Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-rapiblyk): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

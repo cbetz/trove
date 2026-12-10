@@ -5,7 +5,7 @@ The FDA approved Fayuvi (rebisufligene etisparvovec-hopf) on September 17, 2026.
 ## Fayuvi approval facts
 
 - Brand name: Fayuvi
-- Active ingredient: rebisufligene etisparvovec-hopf
+- Active ingredient (generic name): rebisufligene etisparvovec-hopf
 - Manufacturer: Ultragenyx Pharmaceutical Inc
 - Application: BLA 125845
 - FDA approval date: September 17, 2026

@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists standard review for the Pimjetmi application. Wheth
 ## Pimjetmi approval facts
 
 - Brand name: Pimjetmi
-- Active ingredient: pimicotinib
+- Active ingredient (generic name): pimicotinib
 - Sponsor: Emd Serono
 - Application: NDA 220414
 - FDA approval date: November 10, 2026
@@ -18,7 +18,7 @@ FDA's Drugs@FDA record lists standard review for the Pimjetmi application. Wheth
 
 ## Pimjetmi FDA documents
 
-- [Pimjetmi FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220414s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Pimjetmi FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220414s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Pimjetmi FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220414Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Drugs@FDA record for NDA 220414](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220414): Every FDA action on the application since approval: supplements, label revisions and letters.
 

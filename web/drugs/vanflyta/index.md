@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 ## Vanflyta approval facts
 
 - Brand name: Vanflyta
-- Active ingredient: quizartinib
+- Active ingredient (generic name): quizartinib
 - Sponsor: Daiichi Sankyo INC
 - Application: NDA 216993
 - FDA approval date: July 20, 2023
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 
 ## Vanflyta FDA documents
 
-- [Vanflyta FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216993s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Vanflyta FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216993s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Vanflyta FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/216993Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Vanflyta FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216993Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Vanflyta Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-vanflyta): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

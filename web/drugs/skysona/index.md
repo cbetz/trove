@@ -5,7 +5,7 @@ The FDA approved Skysona (elivaldogene autotemcel) on September 16, 2022. It is 
 ## Skysona approval facts
 
 - Brand name: Skysona
-- Active ingredient: elivaldogene autotemcel
+- Active ingredient (generic name): elivaldogene autotemcel
 - Manufacturer: bluebird bio, Inc
 - Application: BLA 125755
 - FDA approval date: September 16, 2022

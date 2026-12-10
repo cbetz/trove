@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Hibsago application. Whethe
 ## Hibsago approval facts
 
 - Brand name: Hibsago
-- Active ingredient: bepirovirsen
+- Active ingredient (generic name): bepirovirsen
 - Sponsor: Glaxosmithkline
 - Application: NDA 221276
 - FDA approval date: October 20, 2026
@@ -18,7 +18,7 @@ FDA's Drugs@FDA record lists priority review for the Hibsago application. Whethe
 
 ## Hibsago FDA documents
 
-- [Hibsago FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Hibsago FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Hibsago FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221276Orig1s000Ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Drugs@FDA record for NDA 221276](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221276): Every FDA action on the application since approval: supplements, label revisions and letters.
 

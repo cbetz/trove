@@ -5,7 +5,7 @@ The FDA approved Roctavian (valoctocogene roxaparvovec-rvox) on June 30, 2023. I
 ## Roctavian approval facts
 
 - Brand name: Roctavian
-- Active ingredient: valoctocogene roxaparvovec-rvox
+- Active ingredient (generic name): valoctocogene roxaparvovec-rvox
 - Manufacturer: BioMarin Pharmaceutical Inc
 - Application: BLA 125720
 - FDA approval date: June 30, 2023

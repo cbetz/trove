@@ -9,7 +9,7 @@ FDA's labeling data puts Imjudo in the established pharmacologic class: CTLA-4-d
 ## Imjudo approval facts
 
 - Brand name: Imjudo
-- Active ingredient: tremelimumab
+- Active ingredient (generic name): tremelimumab
 - Sponsor: Astrazeneca AB
 - Application: BLA 761289
 - FDA approval date: October 21, 2022
@@ -29,7 +29,7 @@ FDA's labeling data puts Imjudo in the established pharmacologic class: CTLA-4-d
 
 ## Imjudo FDA documents
 
-- [Imjudo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761289s001lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Imjudo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761289s001lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Imjudo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/761289Orig1s000Correctedltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Imjudo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761289Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Imjudo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-imjudo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

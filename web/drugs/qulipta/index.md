@@ -9,7 +9,7 @@ FDA's labeling data puts Qulipta in the established pharmacologic class: Calcito
 ## Qulipta approval facts
 
 - Brand name: Qulipta
-- Active ingredient: atogepant
+- Active ingredient (generic name): atogepant
 - Sponsor: Abbvie
 - Application: NDA 215206
 - FDA approval date: September 28, 2021
@@ -30,7 +30,7 @@ FDA's labeling data puts Qulipta in the established pharmacologic class: Calcito
 
 ## Qulipta FDA documents
 
-- [Qulipta FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215206Orig1s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Qulipta FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215206Orig1s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Qulipta FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/215206Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Qulipta FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215206Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Qulipta Drug Trials Snapshot](https://www.fda.gov/node/406952): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

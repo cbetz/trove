@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review and fast track designation fo
 ## Cabenuva approval facts
 
 - Brand name: Cabenuva
-- Active ingredient: cabotegravir and rilpivirine (co-packaged)
+- Active ingredient (generic name): cabotegravir and rilpivirine (co-packaged)
 - Sponsor: Viiv Hlthcare
 - Application: NDA 212888
 - FDA approval date: January 21, 2021
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review and fast track designation fo
 
 ## Cabenuva FDA documents
 
-- [Cabenuva FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/212888s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Cabenuva FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/212888s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Cabenuva FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/212888Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Cabenuva FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/212887Orig1s000,212888Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Cabenuva Drug Trials Snapshot](https://www.fda.gov/node/396237): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 ## Imaavy approval facts
 
 - Brand name: Imaavy
-- Active ingredient: nipocalimab-aahu
+- Active ingredient (generic name): nipocalimab-aahu
 - Sponsor: Janssen Biotech, Inc.
 - Application: BLA 761430
 - FDA approval date: April 29, 2025
@@ -25,7 +25,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 
 ## Imaavy FDA documents
 
-- [Imaavy FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761430s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Imaavy FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761430s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Imaavy FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761430Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Imaavy FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761430Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Imaavy Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-imaavy): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

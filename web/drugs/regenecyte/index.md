@@ -5,7 +5,7 @@ The FDA approved Regenecyte (HPC, Cord Blood) on November 20, 2024. It is licens
 ## Regenecyte approval facts
 
 - Brand name: Regenecyte
-- Active ingredient: HPC, Cord Blood
+- Active ingredient (generic name): HPC, Cord Blood
 - Manufacturer: StemCyte, Inc
 - Application: BLA 125764
 - FDA approval date: November 20, 2024

@@ -9,7 +9,7 @@ FDA's labeling data puts Opdualag in the established pharmacologic classes: Prog
 ## Opdualag approval facts
 
 - Brand name: Opdualag
-- Active ingredient: nivolumab and relatlimab-rmbw
+- Active ingredient (generic name): nivolumab and relatlimab-rmbw
 - Sponsor: Bristol Myers Squibb
 - Application: BLA 761234
 - FDA approval date: March 18, 2022
@@ -28,7 +28,7 @@ FDA's labeling data puts Opdualag in the established pharmacologic classes: Prog
 
 ## Opdualag FDA documents
 
-- [Opdualag FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761234s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Opdualag FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761234s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Opdualag FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/761234Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Opdualag FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761234Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Opdualag Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-opdualag): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

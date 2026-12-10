@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Nelkarmi application. Wheth
 ## Nelkarmi approval facts
 
 - Brand name: Nelkarmi
-- Active ingredient: neladalkib
+- Active ingredient (generic name): neladalkib
 - Sponsor: Nuvalent
 - Application: NDA 220936
 - FDA approval date: November 17, 2026

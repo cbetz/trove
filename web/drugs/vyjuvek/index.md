@@ -5,7 +5,7 @@ The FDA approved Vyjuvek (beremagene geperpavec-svdt) on May 19, 2023. It is lic
 ## Vyjuvek approval facts
 
 - Brand name: Vyjuvek
-- Active ingredient: beremagene geperpavec-svdt
+- Active ingredient (generic name): beremagene geperpavec-svdt
 - Manufacturer: Krystal Biotech, Inc
 - Application: BLA 125774
 - FDA approval date: May 19, 2023

@@ -5,7 +5,7 @@ The FDA approved Papzimeos (zopapogene imadenovec-drba) on August 14, 2025. It i
 ## Papzimeos approval facts
 
 - Brand name: Papzimeos
-- Active ingredient: zopapogene imadenovec-drba
+- Active ingredient (generic name): zopapogene imadenovec-drba
 - Manufacturer: Precigen, Inc
 - Application: BLA 125832
 - FDA approval date: August 14, 2025

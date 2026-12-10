@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Ekitna application. Whether
 ## Ekitna approval facts
 
 - Brand name: Ekitna
-- Active ingredient: bezuclastinib
+- Active ingredient (generic name): bezuclastinib
 - Sponsor: Cogent Biosciences INC
 - Application: NDA 221283
 - FDA approval date: November 24, 2026

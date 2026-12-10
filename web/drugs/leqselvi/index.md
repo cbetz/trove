@@ -7,7 +7,7 @@ FDA reviewed Leqselvi on the standard review clock and recorded fast track desig
 ## Leqselvi approval facts
 
 - Brand name: Leqselvi
-- Active ingredient: deuruxolitinib
+- Active ingredient (generic name): deuruxolitinib
 - Sponsor: Sun Pharm Inds INC
 - Application: NDA 217900
 - FDA approval date: July 25, 2024
@@ -26,7 +26,7 @@ FDA reviewed Leqselvi on the standard review clock and recorded fast track desig
 
 ## Leqselvi FDA documents
 
-- [Leqselvi FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217900Orig1s000correctedlbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Leqselvi FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217900Orig1s000correctedlbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Leqselvi FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217900Orig1s000correctedltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Leqselvi FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217900Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Leqselvi Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-leqselvi): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

@@ -5,7 +5,7 @@ The FDA approved Adstiladrin (nadofaragene firadenovec-vncg) on December 16, 202
 ## Adstiladrin approval facts
 
 - Brand name: Adstiladrin
-- Active ingredient: nadofaragene firadenovec-vncg
+- Active ingredient (generic name): nadofaragene firadenovec-vncg
 - Manufacturer: Ferring Pharmaceuticals A/S
 - Application: BLA 125700
 - FDA approval date: December 16, 2022

@@ -9,7 +9,7 @@ FDA's labeling data puts Keytruda Qlex in the established pharmacologic classes:
 ## Keytruda Qlex approval facts
 
 - Brand name: Keytruda Qlex
-- Active ingredient: pembrolizumab and berahyaluronidase alfa-pmph
+- Active ingredient (generic name): pembrolizumab and berahyaluronidase alfa-pmph
 - Sponsor: Merck Sharp and Dohme, LLC.
 - Application: BLA 761467
 - FDA approval date: September 19, 2025
@@ -29,7 +29,7 @@ FDA's labeling data puts Keytruda Qlex in the established pharmacologic classes:
 
 ## Keytruda Qlex FDA documents
 
-- [Keytruda Qlex FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lblOrig2.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Keytruda Qlex FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lblOrig2.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Keytruda Qlex FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761467Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Keytruda Qlex FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761467Orig1,Orig2s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Drugs@FDA record for BLA 761467](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761467): Every FDA action on the application since approval: supplements, label revisions and letters.

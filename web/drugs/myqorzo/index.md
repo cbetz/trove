@@ -7,7 +7,7 @@ FDA reviewed Myqorzo on the standard review clock and recorded orphan drug desig
 ## Myqorzo approval facts
 
 - Brand name: Myqorzo
-- Active ingredient: aficamten
+- Active ingredient (generic name): aficamten
 - Sponsor: Cytokinetics, Inc.
 - Application: NDA 219083
 - FDA approval date: December 19, 2025
@@ -26,7 +26,7 @@ FDA reviewed Myqorzo on the standard review clock and recorded orphan drug desig
 
 ## Myqorzo FDA documents
 
-- [Myqorzo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219083s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Myqorzo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219083s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Myqorzo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219083Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Myqorzo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219083Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Myqorzo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-myqorzo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

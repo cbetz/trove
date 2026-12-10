@@ -5,7 +5,7 @@ The FDA approved Tecelra (afamitresgene autoleucel) on August 1, 2024. It is lic
 ## Tecelra approval facts
 
 - Brand name: Tecelra
-- Active ingredient: afamitresgene autoleucel
+- Active ingredient (generic name): afamitresgene autoleucel
 - Manufacturer: Adaptimmune LLC
 - Application: BLA 125789
 - FDA approval date: August 1, 2024

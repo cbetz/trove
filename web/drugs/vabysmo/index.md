@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review (used priority review voucher
 ## Vabysmo approval facts
 
 - Brand name: Vabysmo
-- Active ingredient: faricimab-svoa
+- Active ingredient (generic name): faricimab-svoa
 - Sponsor: Genentech INC
 - Application: BLA 761235
 - FDA approval date: January 28, 2022
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review (used priority review voucher
 
 ## Vabysmo FDA documents
 
-- [Vabysmo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761235s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Vabysmo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761235s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Vabysmo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/761235Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Vabysmo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761235Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Vabysmo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-vabysmo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

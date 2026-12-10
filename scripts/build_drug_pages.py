@@ -177,7 +177,7 @@ def fact_rows(r: dict) -> list[tuple[str, str, str]]:
 
     year = r["year"]
     add("Brand name", r["drug_name"])
-    add("Active ingredient", r.get("active_ingredient"))
+    add("Active ingredient (generic name)", r.get("active_ingredient"))
     add("Manufacturer" if is_cber(r) else "Sponsor", title_case(r.get("sponsor")))
     add("Application", application(r))
     add("FDA approval date", fmt_date_long(r["approval_date"]))
@@ -255,8 +255,8 @@ def document_links(r: dict) -> list[tuple[str, str, str]]:
         links.append(
             (
                 r["label_pdf_url"],
-                f"{name} FDA label (prescribing information), PDF",
-                "The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.",
+                f"{name} FDA label / package insert (prescribing information, PI), PDF",
+                "The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.",
             )
         )
     if r.get("approval_letter_url"):
@@ -509,21 +509,21 @@ def render_drug(
 
     kinds = document_kinds(r)
     if r.get("review_url") or is_cber(r):
-        title = f"{named} FDA approval: date, label, review documents | trove"
+        title = f"{named} FDA approval date, label (PI) & reviews | trove"
     elif r.get("label_pdf_url"):
-        title = f"{named} FDA approval: date, application, label | trove"
+        title = f"{named} FDA approval date, label (PI) & package insert | trove"
     elif r.get("approval_letter_url"):
-        title = f"{named} FDA approval: date, application, approval letter | trove"
+        title = f"{named} FDA approval date, application & approval letter | trove"
     else:
-        title = f"{named} FDA approval: date and application | trove"
+        title = f"{named} FDA approval date & application | trove"
     description = (
-        f"{named} was approved by the FDA on {fmt_date_long(r['approval_date'])}"
+        f"{named} FDA approval date: {fmt_date_long(r['approval_date'])}"
         + (
             f" ({application(r)}" + (f", {sponsor}" if sponsor else "") + ")"
             if application(r)
             else ""
         )
-        + f". Approval facts and direct links to the FDA {kinds}."
+        + f". Direct links to the FDA {kinds} (prescribing information / package insert)."
     )
     read_line = source_note(r, sources_read)
     fact_html = "\n".join(

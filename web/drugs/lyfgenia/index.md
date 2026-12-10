@@ -5,7 +5,7 @@ The FDA approved Lyfgenia (lovotibeglogene autotemcel) on December 8, 2023. It i
 ## Lyfgenia approval facts
 
 - Brand name: Lyfgenia
-- Active ingredient: lovotibeglogene autotemcel
+- Active ingredient (generic name): lovotibeglogene autotemcel
 - Manufacturer: bluebird bio, Inc
 - Application: BLA 125788
 - FDA approval date: December 8, 2023

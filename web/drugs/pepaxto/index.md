@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review, orphan drug designation and 
 ## Pepaxto approval facts
 
 - Brand name: Pepaxto
-- Active ingredient: melphalan flufenamide
+- Active ingredient (generic name): melphalan flufenamide
 - Sponsor: Oncopeptides AB
 - Application: NDA 214383
 - FDA approval date: February 26, 2021

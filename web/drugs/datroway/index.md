@@ -7,7 +7,7 @@ FDA reviewed Datroway on the standard review clock. Its records show no orphan d
 ## Datroway approval facts
 
 - Brand name: Datroway
-- Active ingredient: datopotamab deruxtecan-dlnk
+- Active ingredient (generic name): datopotamab deruxtecan-dlnk
 - Sponsor: Daiichi Sankyo, Inc.
 - Application: BLA 761394
 - FDA approval date: January 17, 2025
@@ -25,7 +25,7 @@ FDA reviewed Datroway on the standard review clock. Its records show no orphan d
 
 ## Datroway FDA documents
 
-- [Datroway FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761394s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Datroway FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761394s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Datroway FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761394Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Datroway FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761394Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Datroway Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-datroway): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

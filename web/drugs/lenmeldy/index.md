@@ -5,7 +5,7 @@ The FDA approved Lenmeldy (atidarsagene autotemcel) on March 18, 2024. It is lic
 ## Lenmeldy approval facts
 
 - Brand name: Lenmeldy
-- Active ingredient: atidarsagene autotemcel
+- Active ingredient (generic name): atidarsagene autotemcel
 - Manufacturer: Orchard Therapeutics (Europe) Limited
 - Application: BLA 125758
 - FDA approval date: March 18, 2024

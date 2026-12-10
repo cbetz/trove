@@ -5,7 +5,7 @@ The FDA approved Waskyra (etuvetidigene autotemcel) on December 9, 2025. It is l
 ## Waskyra approval facts
 
 - Brand name: Waskyra
-- Active ingredient: etuvetidigene autotemcel
+- Active ingredient (generic name): etuvetidigene autotemcel
 - Manufacturer: Fondazione Telethon ETS
 - Application: BLA 125846
 - FDA approval date: December 9, 2025

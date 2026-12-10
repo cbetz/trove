@@ -5,7 +5,7 @@ The FDA approved Breyanzi (lisocabtagene maraleucel) on February 5, 2021. It is 
 ## Breyanzi approval facts
 
 - Brand name: Breyanzi
-- Active ingredient: lisocabtagene maraleucel
+- Active ingredient (generic name): lisocabtagene maraleucel
 - Manufacturer: Juno Therapeutics, Inc., a Bristol-Myers Squibb Company
 - Application: BLA 125714
 - FDA approval date: February 5, 2021

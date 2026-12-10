@@ -7,7 +7,7 @@ FDA reviewed Vanrafia on the standard review clock and recorded accelerated appr
 ## Vanrafia approval facts
 
 - Brand name: Vanrafia
-- Active ingredient: atrasentan
+- Active ingredient (generic name): atrasentan
 - Sponsor: Novartis Pharmaceuticals Corporation
 - Application: NDA 219208
 - FDA approval date: April 2, 2025
@@ -26,7 +26,7 @@ FDA reviewed Vanrafia on the standard review clock and recorded accelerated appr
 
 ## Vanrafia FDA documents
 
-- [Vanrafia FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219208s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Vanrafia FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219208s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Vanrafia FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219208Orig1s001ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Vanrafia FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219208Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Vanrafia Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-vanrafia): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

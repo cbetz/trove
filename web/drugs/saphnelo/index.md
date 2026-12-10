@@ -9,7 +9,7 @@ FDA's labeling data puts Saphnelo in the established pharmacologic class: Type I
 ## Saphnelo approval facts
 
 - Brand name: Saphnelo
-- Active ingredient: anifrolumab-fnia
+- Active ingredient (generic name): anifrolumab-fnia
 - Sponsor: Astrazeneca AB
 - Application: BLA 761123
 - FDA approval date: July 30, 2021
@@ -28,7 +28,7 @@ FDA's labeling data puts Saphnelo in the established pharmacologic class: Type I
 
 ## Saphnelo FDA documents
 
-- [Saphnelo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761123s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Saphnelo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761123s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Saphnelo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/761123Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Saphnelo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761123Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Saphnelo Drug Trials Snapshot](https://www.fda.gov/node/406670): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

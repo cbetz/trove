@@ -9,7 +9,7 @@ FDA's labeling data puts Pylarify in the established pharmacologic class: Radioa
 ## Pylarify approval facts
 
 - Brand name: Pylarify
-- Active ingredient: piflufolastat F 18
+- Active ingredient (generic name): piflufolastat F 18
 - Sponsor: Progenics Pharms INC
 - Application: NDA 214793
 - FDA approval date: May 26, 2021
@@ -29,7 +29,7 @@ FDA's labeling data puts Pylarify in the established pharmacologic class: Radioa
 
 ## Pylarify FDA documents
 
-- [Pylarify FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214793s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Pylarify FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214793s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Pylarify FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/214793Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Pylarify FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214793Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Pylarify Drug Trials Snapshot](https://www.fda.gov/node/405655): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

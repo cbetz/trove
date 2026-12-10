@@ -7,7 +7,7 @@ FDA reviewed Nereus on the standard review clock. Its records show no orphan dru
 ## Nereus approval facts
 
 - Brand name: Nereus
-- Active ingredient: tradipitant
+- Active ingredient (generic name): tradipitant
 - Sponsor: Vanda Pharmaceuticals, Inc.
 - Application: NDA 220152
 - FDA approval date: December 30, 2025
@@ -26,7 +26,7 @@ FDA reviewed Nereus on the standard review clock. Its records show no orphan dru
 
 ## Nereus FDA documents
 
-- [Nereus FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220152Orig1s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Nereus FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220152Orig1s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Nereus FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220152Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Nereus FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220152Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Drugs@FDA record for NDA 220152](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220152): Every FDA action on the application since approval: supplements, label revisions and letters.

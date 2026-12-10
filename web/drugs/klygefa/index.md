@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists standard review for the Klygefa application. Whethe
 ## Klygefa approval facts
 
 - Brand name: Klygefa
-- Active ingredient: gefurulimab-gaks
+- Active ingredient (generic name): gefurulimab-gaks
 - Sponsor: Alexion Pharm
 - Application: BLA 761488
 - FDA approval date: November 13, 2026
@@ -18,7 +18,7 @@ FDA's Drugs@FDA record lists standard review for the Klygefa application. Whethe
 
 ## Klygefa FDA documents
 
-- [Klygefa FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761488s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Klygefa FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761488s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Klygefa FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761488Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Drugs@FDA record for BLA 761488](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488): Every FDA action on the application since approval: supplements, label revisions and letters.
 

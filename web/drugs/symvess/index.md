@@ -5,7 +5,7 @@ The FDA approved Symvess (acellular tissue engineered vessel-tyod) on December 1
 ## Symvess approval facts
 
 - Brand name: Symvess
-- Active ingredient: acellular tissue engineered vessel-tyod
+- Active ingredient (generic name): acellular tissue engineered vessel-tyod
 - Manufacturer: Humacyte Global, Inc
 - Application: BLA 125812
 - FDA approval date: December 19, 2024

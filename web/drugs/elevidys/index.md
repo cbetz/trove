@@ -5,7 +5,7 @@ The FDA approved Elevidys (delandistrogene moxeparvovec-rokl) on June 22, 2023. 
 ## Elevidys approval facts
 
 - Brand name: Elevidys
-- Active ingredient: delandistrogene moxeparvovec-rokl
+- Active ingredient (generic name): delandistrogene moxeparvovec-rokl
 - Manufacturer: Sarepta Therapeutics, Inc
 - Application: BLA 125781
 - FDA approval date: June 22, 2023

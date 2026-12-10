@@ -7,7 +7,7 @@ FDA reviewed Rezlidhia on the standard review clock and recorded orphan drug des
 ## Rezlidhia approval facts
 
 - Brand name: Rezlidhia
-- Active ingredient: olutasidenib
+- Active ingredient (generic name): olutasidenib
 - Sponsor: Rigel Pharms
 - Application: NDA 215814
 - FDA approval date: December 1, 2022
@@ -26,7 +26,7 @@ FDA reviewed Rezlidhia on the standard review clock and recorded orphan drug des
 
 ## Rezlidhia FDA documents
 
-- [Rezlidhia FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215814s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Rezlidhia FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215814s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Rezlidhia FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215814Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Rezlidhia FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215814Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Rezlidhia Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-rezlidhia): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

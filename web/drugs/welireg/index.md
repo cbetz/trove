@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review and orphan drug designation f
 ## Welireg approval facts
 
 - Brand name: Welireg
-- Active ingredient: belzutifan
+- Active ingredient (generic name): belzutifan
 - Sponsor: Merck Sharp Dohme
 - Application: NDA 215383
 - FDA approval date: August 13, 2021
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review and orphan drug designation f
 
 ## Welireg FDA documents
 
-- [Welireg FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215383s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Welireg FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215383s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Welireg FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/215383Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Welireg FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215383Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Welireg Drug Trials Snapshot](https://www.fda.gov/node/407452): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

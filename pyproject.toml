@@ -31,6 +31,7 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 [tool.ruff.lint.per-file-ignores]
 # HTML/CSS templates, long prose strings, and test HTML fixtures have
 # intentionally long lines.
+"scripts/build_distribution_bundles.py" = ["E501"]
 "scripts/build_drug_pages.py" = ["E501"]
 "scripts/build_gap_index.py" = ["E501"]
 "scripts/build_fda_lists.py" = ["E501"]

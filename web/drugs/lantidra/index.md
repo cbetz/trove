@@ -5,7 +5,7 @@ The FDA approved Lantidra (donislecel) on June 28, 2023. It is licensed by FDA's
 ## Lantidra approval facts
 
 - Brand name: Lantidra
-- Active ingredient: donislecel
+- Active ingredient (generic name): donislecel
 - Manufacturer: CellTrans Inc
 - Application: BLA 125734
 - FDA approval date: June 28, 2023

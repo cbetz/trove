@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review (used priority review voucher
 ## Fabhalta approval facts
 
 - Brand name: Fabhalta
-- Active ingredient: iptacopan
+- Active ingredient (generic name): iptacopan
 - Sponsor: Novartis
 - Application: NDA 218276
 - FDA approval date: December 5, 2023
@@ -27,7 +27,7 @@ At original approval, FDA recorded priority review (used priority review voucher
 
 ## Fabhalta FDA documents
 
-- [Fabhalta FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/218276s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Fabhalta FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/218276s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Fabhalta FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218276Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Fabhalta FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Fabhalta Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-fabhlata): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

@@ -9,7 +9,7 @@ FDA's labeling data puts Komzifti in the established pharmacologic class: Menin 
 ## Komzifti approval facts
 
 - Brand name: Komzifti
-- Active ingredient: ziftomenib
+- Active ingredient (generic name): ziftomenib
 - Sponsor: Kura Oncology, Inc.
 - Application: NDA 220305
 - FDA approval date: November 13, 2025
@@ -29,7 +29,7 @@ FDA's labeling data puts Komzifti in the established pharmacologic class: Menin 
 
 ## Komzifti FDA documents
 
-- [Komzifti FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220305s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Komzifti FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220305s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Komzifti FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/220305Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Komzifti FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/220305Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Komzifti Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-komzifti): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

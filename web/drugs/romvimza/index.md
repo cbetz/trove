@@ -9,7 +9,7 @@ FDA's labeling data puts Romvimza in the established pharmacologic class: Kinase
 ## Romvimza approval facts
 
 - Brand name: Romvimza
-- Active ingredient: vimseltinib
+- Active ingredient (generic name): vimseltinib
 - Sponsor: Deciphera Pharmaceuticals, LLC
 - Application: NDA 219304
 - FDA approval date: February 14, 2025
@@ -29,7 +29,7 @@ FDA's labeling data puts Romvimza in the established pharmacologic class: Kinase
 
 ## Romvimza FDA documents
 
-- [Romvimza FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219304s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Romvimza FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219304s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Romvimza FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219304Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Romvimza FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219304Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Romvimza Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-romvimza): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

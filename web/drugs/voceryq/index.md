@@ -5,7 +5,7 @@ The FDA approved Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmi
 ## Voceryq approval facts
 
 - Brand name: Voceryq
-- Active ingredient: doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd
+- Active ingredient (generic name): doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd
 - Manufacturer: Alliance Medical Products Inc. dba Siegfried (AMP), Irvine, CA
 - Application: BLA 125825
 - FDA approval date: October 30, 2026

@@ -9,7 +9,7 @@ FDA's labeling data puts Inluriyo in the established pharmacologic class: Estrog
 ## Inluriyo approval facts
 
 - Brand name: Inluriyo
-- Active ingredient: imlunestrant
+- Active ingredient (generic name): imlunestrant
 - Sponsor: Eli Lilly and Company
 - Application: NDA 218881
 - FDA approval date: September 25, 2025
@@ -29,7 +29,7 @@ FDA's labeling data puts Inluriyo in the established pharmacologic class: Estrog
 
 ## Inluriyo FDA documents
 
-- [Inluriyo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218881s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Inluriyo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218881s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Inluriyo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218881Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Inluriyo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218881Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Inluriyo Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-inluriyo): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

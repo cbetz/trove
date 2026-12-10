@@ -9,7 +9,7 @@ FDA's labeling data puts Jesduvroq in the established pharmacologic class: Hypox
 ## Jesduvroq approval facts
 
 - Brand name: Jesduvroq
-- Active ingredient: daprodustat
+- Active ingredient (generic name): daprodustat
 - Sponsor: Glaxosmithkline
 - Application: NDA 216951
 - FDA approval date: February 1, 2023
@@ -29,7 +29,7 @@ FDA's labeling data puts Jesduvroq in the established pharmacologic class: Hypox
 
 ## Jesduvroq FDA documents
 
-- [Jesduvroq FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216951s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Jesduvroq FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216951s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Jesduvroq FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/216951Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Jesduvroq FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216951Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Jesduvroq Drug Trials Snapshot](https://www.fda.gov/drugs/drug-approvals-and-databases/drug-trials-snapshots-jesduvroq): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

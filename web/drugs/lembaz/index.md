@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists priority review for the Lembaz application. Whether
 ## Lembaz approval facts
 
 - Brand name: Lembaz
-- Active ingredient: adrabetadex
+- Active ingredient (generic name): adrabetadex
 - Sponsor: Mandos LLC
 - Application: NDA 220996
 - FDA approval date: November 17, 2026

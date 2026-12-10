@@ -7,7 +7,7 @@ FDA's Drugs@FDA record lists standard review for the Juvmo application. Whether 
 ## Juvmo approval facts
 
 - Brand name: Juvmo
-- Active ingredient: tavapadon
+- Active ingredient (generic name): tavapadon
 - Sponsor: Abbvie
 - Application: NDA 220415
 - FDA approval date: September 25, 2026
@@ -18,7 +18,7 @@ FDA's Drugs@FDA record lists standard review for the Juvmo application. Whether 
 
 ## Juvmo FDA documents
 
-- [Juvmo FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220415Orig1s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Juvmo FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220415Orig1s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Juvmo FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220415Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Juvmo FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220415Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Drugs@FDA record for NDA 220415](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220415): Every FDA action on the application since approval: supplements, label revisions and letters.

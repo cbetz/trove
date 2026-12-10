@@ -7,7 +7,7 @@ At original approval, FDA recorded priority review for Brinsupri. FDA received t
 ## Brinsupri approval facts
 
 - Brand name: Brinsupri
-- Active ingredient: brensocatib
+- Active ingredient (generic name): brensocatib
 - Sponsor: Insmed, Inc.
 - Application: NDA 217673
 - FDA approval date: August 12, 2025
@@ -26,7 +26,7 @@ At original approval, FDA recorded priority review for Brinsupri. FDA received t
 
 ## Brinsupri FDA documents
 
-- [Brinsupri FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217673s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Brinsupri FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217673s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Brinsupri FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/217673Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Brinsupri FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/217673Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Brinsupri Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-brinsupri): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

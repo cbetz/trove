@@ -7,7 +7,7 @@ FDA reviewed Agamree on the standard review clock and recorded orphan drug desig
 ## Agamree approval facts
 
 - Brand name: Agamree
-- Active ingredient: vamorolone
+- Active ingredient (generic name): vamorolone
 - Sponsor: Catalyst Pharms
 - Application: NDA 215239
 - FDA approval date: October 26, 2023
@@ -26,7 +26,7 @@ FDA reviewed Agamree on the standard review clock and recorded orphan drug desig
 
 ## Agamree FDA documents
 
-- [Agamree FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/215239s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Agamree FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/215239s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Agamree FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/215239Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Agamree FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215239Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Agamree Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-agamree): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

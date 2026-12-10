@@ -5,7 +5,7 @@ The FDA approved Ryoncil (remestemcel-L-rknd) on December 18, 2024. It is licens
 ## Ryoncil approval facts
 
 - Brand name: Ryoncil
-- Active ingredient: remestemcel-L-rknd
+- Active ingredient (generic name): remestemcel-L-rknd
 - Manufacturer: Mesoblast, Inc
 - Application: BLA 125706
 - FDA approval date: December 18, 2024

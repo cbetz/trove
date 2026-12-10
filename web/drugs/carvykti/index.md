@@ -5,7 +5,7 @@ The FDA approved Carvykti (ciltacabtagene autoleucel) on February 28, 2022. It i
 ## Carvykti approval facts
 
 - Brand name: Carvykti
-- Active ingredient: ciltacabtagene autoleucel
+- Active ingredient (generic name): ciltacabtagene autoleucel
 - Manufacturer: Janssen Biotech, Inc
 - Application: BLA 125746
 - FDA approval date: February 28, 2022

@@ -9,7 +9,7 @@ FDA's labeling data puts Voydeya in the established pharmacologic class: Complem
 ## Voydeya approval facts
 
 - Brand name: Voydeya
-- Active ingredient: danicopan
+- Active ingredient (generic name): danicopan
 - Sponsor: Alexion Pharms INC
 - Application: NDA 218037
 - FDA approval date: March 29, 2024
@@ -29,7 +29,7 @@ FDA's labeling data puts Voydeya in the established pharmacologic class: Complem
 
 ## Voydeya FDA documents
 
-- [Voydeya FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218037s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Voydeya FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218037s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Voydeya FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/218037Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Voydeya FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Voydeya Drug Trials Snapshot](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-voydeya): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

@@ -7,7 +7,7 @@ FDA reviewed Qelbree on the standard review clock. Its records show no orphan dr
 ## Qelbree approval facts
 
 - Brand name: Qelbree
-- Active ingredient: viloxazine
+- Active ingredient (generic name): viloxazine
 - Sponsor: Supernus Pharms
 - Application: NDA 211964
 - FDA approval date: April 2, 2021
@@ -26,7 +26,7 @@ FDA reviewed Qelbree on the standard review clock. Its records show no orphan dr
 
 ## Qelbree FDA documents
 
-- [Qelbree FDA label (prescribing information), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/211964s000lbl.pdf): The label from FDA's approval listing: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
+- [Qelbree FDA label / package insert (prescribing information, PI), PDF](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/211964s000lbl.pdf): The FDA prescribing information (package insert) from approval: indications, dosing, warnings and adverse reactions. Later revisions are on Drugs@FDA.
 - [Qelbree FDA approval letter, PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/211964Orig1s000ltr.pdf): The letter authorizing marketing: the approved indication, postmarketing requirements and commitments, and the FDA contact for the application.
 - [Qelbree FDA review documents (approval package)](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/211964Orig1s000TOC.html): FDA's own reviews of the application: clinical, statistical, clinical pharmacology, nonclinical and chemistry, with the summary review.
 - [Qelbree Drug Trials Snapshot](https://www.fda.gov/node/405246): Who took part in the trials behind the approval, by sex, race, age and ethnicity, and whether results differed among groups.

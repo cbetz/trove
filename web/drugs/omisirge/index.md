@@ -5,7 +5,7 @@ The FDA approved Omisirge (omidubicel-onlv) on April 17, 2023. It is licensed by
 ## Omisirge approval facts
 
 - Brand name: Omisirge
-- Active ingredient: omidubicel-onlv
+- Active ingredient (generic name): omidubicel-onlv
 - Manufacturer: Gamida Cell Ltd
 - Application: BLA 125738
 - FDA approval date: April 17, 2023

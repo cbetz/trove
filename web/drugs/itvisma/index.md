@@ -5,7 +5,7 @@ The FDA approved Itvisma (onasemnogene abeparvovec-brve) on November 24, 2025. I
 ## Itvisma approval facts
 
 - Brand name: Itvisma
-- Active ingredient: onasemnogene abeparvovec-brve
+- Active ingredient (generic name): onasemnogene abeparvovec-brve
 - Manufacturer: Novartis Gene Therapies, Inc
 - Application: BLA 125856
 - FDA approval date: November 24, 2025

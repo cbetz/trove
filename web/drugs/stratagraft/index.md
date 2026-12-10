@@ -5,7 +5,7 @@ The FDA approved Stratagraft (allogeneic cultured keratinocytes and dermal fibro
 ## Stratagraft approval facts
 
 - Brand name: Stratagraft
-- Active ingredient: allogeneic cultured keratinocytes and dermal fibroblasts in murine collagen-dsat
+- Active ingredient (generic name): allogeneic cultured keratinocytes and dermal fibroblasts in murine collagen-dsat
 - Manufacturer: Stratatech Corporation
 - Application: BLA 125730
 - FDA approval date: June 15, 2021

@@ -5,7 +5,7 @@ The FDA approved Tregzi (Allogeneic regulatory T cell immunotherapy with HSPC an
 ## Tregzi approval facts
 
 - Brand name: Tregzi
-- Active ingredient: Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq
+- Active ingredient (generic name): Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq
 - Manufacturer: Orca Biosystems Inc
 - Application: BLA 125868
 - FDA approval date: July 1, 2026

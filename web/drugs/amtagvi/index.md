@@ -5,7 +5,7 @@ The FDA approved Amtagvi (lifileucel) on February 16, 2024. It is licensed by FD
 ## Amtagvi approval facts
 
 - Brand name: Amtagvi
-- Active ingredient: lifileucel
+- Active ingredient (generic name): lifileucel
 - Manufacturer: Iovance Biotherapeutics, Inc
 - Application: BLA 125773
 - FDA approval date: February 16, 2024
