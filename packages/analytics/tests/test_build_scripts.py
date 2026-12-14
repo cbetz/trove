@@ -412,3 +412,24 @@ def test_share_card_text_is_neutral_and_reads_the_index() -> None:
     src = (ROOT / "scripts/build_og_image.py").read_text()
     assert "don't match" not in src
     assert og.OG_SIZE == (1200, 630) and og.SOCIAL_SIZE == (1280, 640)
+
+
+# ---------------------------------------------------------- HCRIS dictionary
+
+
+def test_published_hcris_dictionary_is_current() -> None:
+    """Fails when the YAML changes and the export is not regenerated."""
+    export = _load("build_hcris_dictionary")
+    assert (ROOT / export.OUT).read_text(encoding="utf-8") == export.render()
+
+
+def test_hcris_dictionary_keeps_ranges_aliases_and_padded_codes() -> None:
+    rows = {r["name"]: r for r in json.loads(_load("build_hcris_dictionary").render())}
+
+    icu = rows["icu_beds"]
+    assert (icu["wksht_cd"], icu["clmn_num"]) == ("S300001", "00200")
+    assert (icu["line_num"], icu["line_num_end"], icu["aggregation"]) == ("00800", "00899", "sum")
+
+    charity = rows["charity_care_cost"]
+    assert (charity["wksht_cd"], charity["wksht_cd_aliases"]) == ("S100001", ["S100000"])
+    assert (charity["line_num"], charity["line_num_end"]) == ("02300", None)

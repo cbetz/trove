@@ -93,6 +93,8 @@ for v in load_dictionary():
     print(f"{v.name}: {v.wksht_cd}/{v.line_num}/{v.clmn_num}  [{v.type}]")
 ```
 
+The same entries are published as JSON at `https://troveproject.com/data/hcris_dictionary_2552-10.json`, one object per variable, for tools that need to show which cell a figure comes from. Line and column codes are the zero-padded strings CMS uses. An entry with `line_num_end` is the `aggregation` of the whole line range. After editing the YAML, regenerate the file with `uv run python scripts/build_hcris_dictionary.py`.
+
 ## Invariants enforced (from Sacarny's R pipeline)
 
 - `RPT.rpt_rec_num` is unique within a year (reports are identified by this key).

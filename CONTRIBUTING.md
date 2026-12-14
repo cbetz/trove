@@ -88,8 +88,11 @@ worksheet per PR. The rules, as settled in
   test when they are absent, the way `test_puf_integration.py` does.
 - **S-10 Part II stays separate.** It is welcome as its own variables, never combined
   with Part I.
-- **Regenerate the skill reference.** Run `uv run python scripts/build_skill_references.py`
-  and commit `skills/hcris-analyst/references/dictionary.md` with the YAML change.
+- **Regenerate the skill reference and the export.** Run
+  `uv run python scripts/build_skill_references.py` and
+  `uv run python scripts/build_hcris_dictionary.py`, and commit
+  `skills/hcris-analyst/references/dictionary.md` and
+  `web/data/hcris_dictionary_2552-10.json` with the YAML change.
 
 ## Security
 
