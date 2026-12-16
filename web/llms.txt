@@ -37,6 +37,7 @@ Every figure on the site comes from a named federal source and links back to it.
 - [charity_care_gap_index_2022.json](https://troveproject.com/data/charity_care_gap_index_2022.json): the ranked index of 493 single-facility hospitals with filing components
 - [hcris_2022_wide.parquet](https://troveproject.com/data/hcris_2022_wide.parquet): CMS HCRIS Hospital 2552-10 FY2022 wide table, 52 semantic variables, one row per cost report (6,069 rows)
 - [hcris_2023_wide.parquet](https://troveproject.com/data/hcris_2023_wide.parquet): CMS HCRIS Hospital 2552-10 FY2023 wide table, 52 semantic variables, one row per cost report (6,109 rows)
+- [hcris_dictionary_2552-10.json](https://troveproject.com/data/hcris_dictionary_2552-10.json): the HCRIS field dictionary, one object per named variable, with the worksheet, line and column it reads, its type and a description
 - [schedule_h_2022.parquet](https://troveproject.com/data/schedule_h_2022.parquet): IRS Form 990 Schedule H returns, tax year 2022, Part I columns (c), (d), and (e) (2,360 rows)
 - [fda_approvals_nme_recent.json](https://troveproject.com/data/fda_approvals_nme_recent.json): 332 FDA novel approvals, 2021–2026, one object per drug, with document URLs, review designations and pharmacologic class (also [.parquet](https://troveproject.com/data/fda_approvals_nme_recent.parquet))
 - [fda_nme_compilation.csv](https://troveproject.com/data/fda_nme_compilation.csv): 1,387 CDER novel approvals, 1985–2025 (also [.parquet](https://troveproject.com/data/fda_nme_compilation.parquet))

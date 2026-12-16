@@ -160,6 +160,8 @@ def test_llms_txt_is_generated_from_the_bundles(index) -> None:
     assert full_text == (WEB / "llms-full.txt").read_text()
     assert "Yale New Haven Hospital" in full_text
     assert "hcris_2023_wide.parquet" in text
+    assert "hcris_dictionary_2552-10.json" in text
+    assert "hcris_dictionary_2552-10.json" in full_text
 
 
 def test_every_hand_written_page_has_a_markdown_twin() -> None:
