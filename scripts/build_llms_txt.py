@@ -118,6 +118,7 @@ Every figure on the site comes from a named federal source and links back to it.
 - [charity_care_gap_index_{tax_year}.json]({SITE}/data/charity_care_gap_index_{tax_year}.json): the ranked index of {clean} single-facility hospitals with filing components
 - [hcris_2022_wide.parquet]({SITE}/data/hcris_2022_wide.parquet): CMS HCRIS Hospital 2552-10 FY2022 wide table, 52 semantic variables, one row per cost report (6,069 rows)
 - [hcris_2023_wide.parquet]({SITE}/data/hcris_2023_wide.parquet): CMS HCRIS Hospital 2552-10 FY2023 wide table, 52 semantic variables, one row per cost report (6,109 rows)
+- [hcris_dictionary_2552-10.json]({SITE}/data/hcris_dictionary_2552-10.json): the HCRIS field dictionary, one object per named variable, with the worksheet, line and column it reads, its type and a description
 - [schedule_h_2022.parquet]({SITE}/data/schedule_h_2022.parquet): IRS Form 990 Schedule H returns, tax year 2022, Part I columns (c), (d), and (e) (2,360 rows)
 - [fda_approvals_nme_recent.json]({SITE}/data/fda_approvals_nme_recent.json): {n} FDA novel approvals, {i0}–{i1}, one object per drug, with document URLs, review designations and pharmacologic class (also [.parquet]({SITE}/data/fda_approvals_nme_recent.parquet))
 - [fda_nme_compilation.csv]({SITE}/data/fda_nme_compilation.csv): {total:,} CDER novel approvals, {y0}–{y1} (also [.parquet]({SITE}/data/fda_nme_compilation.parquet))
@@ -294,6 +295,11 @@ SELECT approval_date, drug_name, active_ingredient, sponsor, regulatory_center, 
 FROM '{SITE}/data/fda_approvals_nme_recent.parquet'
 WHERE regulatory_center = 'CBER'
 ORDER BY approval_date DESC;
+
+-- 6. Find the worksheet, line and column a HCRIS variable reads (JSON, fetched whole)
+SELECT name, wksht_cd, line_num, line_num_end, clmn_num, aggregation, description
+FROM '{SITE}/data/hcris_dictionary_2552-10.json'
+WHERE name IN ('charity_care_cost', 'icu_beds');
 ```
 
 ## 4. Claude Code Plugin & Skills

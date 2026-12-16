@@ -5,9 +5,43 @@ are approximate to the month; see `git log` for exact commits.
 
 ## Unreleased
 
-An independent check on the HCRIS dictionary, contributed by Brian Thompson
-([#7](https://github.com/cbetz/trove/pull/7), first step of
-[#6](https://github.com/cbetz/trove/issues/6)). No published figure changed.
+Hospital and state pages, a Markdown copy of every page, one more 2026 approval, and two
+contributions to the HCRIS dictionary from Brian Thompson. No published hospital figure
+changed. The plugin is still 1.3.0; the skill reference changes below ship with the next
+release.
+
+**Hospital and state pages.** Each of the 493 single-facility hospitals in the ranked index
+has its own page at `/hospitals/<hospital>/`: Schedule H line 7a and S-10 line 23 side by
+side, the filing components, links to the filings on ProPublica and data.cms.gov, hospitals
+in the same state, and a DuckDB query. Each state and DC has a page at `/hospitals/<state>/`
+listing every matched system in it. The pages are built by `scripts/build_hospital_pages.py`
+from the published TY2022 files, which did not change.
+
+**FDA hub pages.** `/drugs/classes/` lists approvals by pharmacologic class,
+`/drugs/sponsors/` by sponsor, and `/drugs/cell-and-gene-therapies/` the CBER products.
+
+**Markdown for every page.** All 938 pages have a Markdown copy at `index.md`, and a request
+with `Accept: text/markdown` is redirected to it. `llms-full.txt` is new: one file with the
+definitions, DuckDB queries and summary tables, next to the shorter `llms.txt`.
+
+**Drug page titles.** Titles and descriptions on the drug pages now use the words people
+search for: "label (PI)", "package insert" and "generic name". The facts on the pages are
+the same.
+
+**Mirror bundles.** `scripts/build_distribution_bundles.py` builds upload folders for Hugging
+Face Datasets and Kaggle from the files in `web/data/`. It writes to `dist/`, which is not
+committed.
+
+**FDA data through December 3.** The per-drug index has 332 approvals (296 CDER + 36 CBER),
+up from 331: Velexbru (tirabrutinib), approved December 3, 2026. FDA's 2026 list gives
+December 7 as its "current as of" date. Document links for all 58 CDER rows from 2026 were
+re-read from openFDA on December 9. 12 of the 58 have no review documents and 4 no label
+yet, and Velexbru is in both groups.
+
+The HCRIS dictionary was checked against CMS's own file and then published as JSON. Both
+were contributed by Brian Thompson ([#7](https://github.com/cbetz/trove/pull/7) and
+[#10](https://github.com/cbetz/trove/pull/10), the first steps of
+[#6](https://github.com/cbetz/trove/issues/6)).
 
 **Checked against CMS's own file.** CMS publishes a one-row-per-report Hospital Provider Cost
 Report file built from the same extract, with a data dictionary naming the cell behind each
@@ -32,6 +66,19 @@ read S-3 Part I line 1, which covers adults and pediatrics only, not the hospita
 caches both files under `data/raw/` and exits non-zero if any compared value differs. No CMS
 file is committed, and the real-data test skips when either file is absent, so CI does not
 run it.
+
+**Published as JSON.** The dictionary is at
+`https://troveproject.com/data/hcris_dictionary_2552-10.json`, one object per variable with
+its worksheet, line, column, type and description, so a tool can show which cell a figure
+comes from. Line and column codes are the zero-padded strings CMS uses. `line_num_end` and
+`aggregation` mark a variable that sums a range of lines, and `wksht_cd_aliases` lists the
+other worksheet codes the same cell is filed under. `scripts/build_hcris_dictionary.py`
+writes the file from the YAML, and a test fails if the two differ. It is linked from
+`/docs/hcris/`, `llms.txt` and the queries in `llms-full.txt`.
+
+**`hcris` packaging.** The built wheel and source distribution now include the MIT license
+text, and the package metadata has project links, keywords and classifiers
+([#9](https://github.com/cbetz/trove/pull/9)). `hcris` is not on PyPI yet.
 
 ## 1.3.0 — 2026-11-28
 

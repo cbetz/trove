@@ -79,7 +79,7 @@ Each row is one cost report. Besides the 52 dictionary variables (beds, discharg
 - `proc_dt`: the date CMS processed the report.
 - `s10_filed`: whether the report has a Worksheet S-10 at all.
 
-The full variable list, with the worksheet, line and column for each, is in the [field dictionary on GitHub](https://github.com/cbetz/trove/blob/main/skills/hcris-analyst/references/dictionary.md).
+The full variable list, with the worksheet, line and column for each, is in the [field dictionary on GitHub](https://github.com/cbetz/trove/blob/main/skills/hcris-analyst/references/dictionary.md). The same list is published as JSON at [/data/hcris_dictionary_2552-10.json](https://troveproject.com/data/hcris_dictionary_2552-10.json), one object per variable, with line and column codes as the zero-padded strings CMS uses.
 
 ## Citations
 
@@ -90,4 +90,4 @@ The full variable list, with the worksheet, line and column for each, is in the 
 
 ---
 
-Canonical HTML: https://troveproject.com/docs/hcris/ (updated 2026-11-19). Overview for LLMs: https://troveproject.com/llms.txt · Full briefing: https://troveproject.com/llms-full.txt. Source code (MIT): https://github.com/cbetz/trove. Not medical, legal, or financial advice.
+Canonical HTML: https://troveproject.com/docs/hcris/ (updated 2026-12-16). Overview for LLMs: https://troveproject.com/llms.txt · Full briefing: https://troveproject.com/llms-full.txt. Source code (MIT): https://github.com/cbetz/trove. Not medical, legal, or financial advice.

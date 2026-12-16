@@ -168,6 +168,11 @@ SELECT approval_date, drug_name, active_ingredient, sponsor, regulatory_center, 
 FROM 'https://troveproject.com/data/fda_approvals_nme_recent.parquet'
 WHERE regulatory_center = 'CBER'
 ORDER BY approval_date DESC;
+
+-- 6. Find the worksheet, line and column a HCRIS variable reads (JSON, fetched whole)
+SELECT name, wksht_cd, line_num, line_num_end, clmn_num, aggregation, description
+FROM 'https://troveproject.com/data/hcris_dictionary_2552-10.json'
+WHERE name IN ('charity_care_cost', 'icu_beds');
 ```
 
 ## 4. Claude Code Plugin & Skills
