@@ -5,12 +5,29 @@ description = "Parser for CMS Medicare Cost Reports (HCRIS) with semantic field 
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Chris Betz" }]
+keywords = ["hcris", "medicare", "cost-reports", "cms", "hospital", "healthcare"]
+classifiers = [
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
 dependencies = [
     "pandas>=2.2",
     "pyarrow>=18",
     "pyyaml>=6",
 ]
+
+[project.urls]
+Homepage = "https://troveproject.com"
+Repository = "https://github.com/cbetz/trove"
+Documentation = "https://github.com/cbetz/trove/tree/main/packages/hcris"
+Issues = "https://github.com/cbetz/trove/issues"
+Changelog = "https://github.com/cbetz/trove/blob/main/CHANGELOG.md"
 
 [build-system]
 requires = ["hatchling"]
