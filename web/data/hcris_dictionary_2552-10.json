@@ -1,0 +1,662 @@
+[
+  {
+    "name": "hospital_name",
+    "source": "alpha",
+    "type": "string",
+    "wksht_cd": "S200001",
+    "line_num": "00300",
+    "clmn_num": "00100",
+    "description": "Legal name of the hospital.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "ownership_type",
+    "source": "alpha",
+    "type": "string",
+    "wksht_cd": "S200001",
+    "line_num": "02100",
+    "clmn_num": "00100",
+    "description": "Type of ownership/control (e.g. voluntary nonprofit, for-profit, government).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "chain_name",
+    "source": "alpha",
+    "type": "string",
+    "wksht_cd": "S200001",
+    "line_num": "14100",
+    "clmn_num": "00100",
+    "description": "Name of the parent chain organization, if the hospital is part of one.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_beds",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "01400",
+    "clmn_num": "00200",
+    "description": "Total beds including swing beds and special-care units (ICU, CCU, NICU, etc.).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_beds_grand",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "02700",
+    "clmn_num": "00200",
+    "description": "Grand total beds including subprovider, SNF, nursing facility, and hospice beds.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_discharges",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "00100",
+    "clmn_num": "01500",
+    "description": "Total inpatient discharges for adults, pediatrics, and specialty units.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_bed_days_available",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "00100",
+    "clmn_num": "00300",
+    "description": "Bed-days available for adults and pediatrics (S-3 Part I line 1). Excludes intensive care, nursery and subprovider beds, so it is not the hospital total (line 14).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_bed_days_utilized",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "00100",
+    "clmn_num": "00800",
+    "description": "Inpatient days for adults and pediatrics, all payers (S-3 Part I line 1 column 8). Excludes intensive care, nursery and subprovider days, so it is not the hospital total (line 14).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "net_patient_revenue",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G300000",
+    "line_num": "00300",
+    "clmn_num": "00100",
+    "description": "Net patient revenue — total patient revenues minus allowances and discounts.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_operating_expenses",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G300000",
+    "line_num": "00400",
+    "clmn_num": "00100",
+    "description": "Total operating expenses.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "other_income",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G300000",
+    "line_num": "02500",
+    "clmn_num": "00100",
+    "description": "Total other operating income.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_other_expenses",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G300000",
+    "line_num": "02800",
+    "clmn_num": "00100",
+    "description": "Total other expenses.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_bad_debt",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02600",
+    "clmn_num": "00100",
+    "description": "Total bad debt expense reported on Worksheet S-10 (whole hospital complex).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "charity_care_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02300",
+    "clmn_num": "00300",
+    "description": "Cost of charity care reported on Worksheet S-10 (whole hospital complex).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "uncompensated_care_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "03000",
+    "clmn_num": "00100",
+    "description": "Total cost of uncompensated care reported on Worksheet S-10 (whole hospital complex).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "charity_care_cost_uninsured",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02300",
+    "clmn_num": "00100",
+    "description": "Cost of charity care for uninsured patients (S-10 line 23 column 1).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "charity_care_cost_insured",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02300",
+    "clmn_num": "00200",
+    "description": "Cost of charity care for insured patients (S-10 line 23 column 2).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "medicaid_net_revenue",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "00200",
+    "clmn_num": "00100",
+    "description": "Net revenue from Medicaid (S-10 line 2), net of provider taxes; includes DSH/supplemental payments when not separately identifiable.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "medicaid_dsh_supplemental_payments",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "00500",
+    "clmn_num": "00100",
+    "description": "Medicaid DSH and supplemental payments not already in line 2, net of associated provider taxes or assessments (S-10 line 5). Negative when provider taxes exceed the payments.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "medicaid_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "00700",
+    "clmn_num": "00100",
+    "description": "Medicaid cost, the cost-to-charge ratio times Medicaid charges (S-10 line 7).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "medicaid_shortfall",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "00800",
+    "clmn_num": "00100",
+    "description": "Medicaid cost minus Medicaid net revenue and DSH/supplemental payments, floored at zero (S-10 line 8).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "unreimbursed_means_tested_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "01900",
+    "clmn_num": "00100",
+    "description": "Total unreimbursed cost for Medicaid, CHIP and state/local indigent care programs (S-10 line 19).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "unreimbursed_and_uncompensated_care_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "03100",
+    "clmn_num": "00100",
+    "description": "Total unreimbursed and uncompensated care cost, line 19 plus line 30 (S-10 line 31).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "charity_care_initial_charges",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02000",
+    "clmn_num": "00300",
+    "description": "Initial obligation-of-patients charges for charity care and uninsured discounts.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "charity_care_cost_before_payments",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02100",
+    "clmn_num": "00300",
+    "description": "Cost of charity care and uninsured discounts before subtracting partial patient payments.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "charity_care_partial_payments",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02200",
+    "clmn_num": "00300",
+    "description": "Partial payments received from patients approved for charity care.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "medicare_bad_debt_reimbursable",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02700",
+    "clmn_num": "00100",
+    "description": "Portion of bad debt that is Medicare-reimbursable.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "non_medicare_bad_debt_expense",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02800",
+    "clmn_num": "00100",
+    "description": "Non-Medicare bad debt expense (total bad debt minus Medicare-reimbursable portion).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "non_medicare_bad_debt_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "S100001",
+    "line_num": "02900",
+    "clmn_num": "00100",
+    "description": "Cost of non-Medicare bad debt after applying the cost-to-charge ratio.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "cost_to_charge_ratio",
+    "source": "nmrc",
+    "type": "ratio",
+    "wksht_cd": "S100001",
+    "line_num": "00100",
+    "clmn_num": "00100",
+    "description": "Hospital-wide cost-to-charge ratio used to translate Worksheet S-10 charges into costs.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": [
+      "S100000"
+    ]
+  },
+  {
+    "name": "inpatient_revenue_hospital",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "00100",
+    "clmn_num": "00100",
+    "description": "Inpatient hospital revenue (acute-care component of the facility).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_revenue_general",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01000",
+    "clmn_num": "00100",
+    "description": "Inpatient general service revenue (hospital + IPF + IRF + SNF + subproviders).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_revenue_intensive_care",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01600",
+    "clmn_num": "00100",
+    "description": "Inpatient intensive-care-type revenue (ICU, CCU, burn, surgical IC, and others).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_revenue_routine",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01700",
+    "clmn_num": "00100",
+    "description": "Inpatient routine-care revenue (sum of general and intensive-care routine revenue).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_revenue_ancillary",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01800",
+    "clmn_num": "00100",
+    "description": "Inpatient ancillary services revenue.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_revenue_other",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01900",
+    "clmn_num": "00100",
+    "description": "Inpatient outpatient-services revenue (services rendered to inpatients through outpatient departments).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "inpatient_total_revenue",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "02800",
+    "clmn_num": "00100",
+    "description": "Inpatient total patient revenue across all service lines.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "outpatient_revenue_ancillary",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01800",
+    "clmn_num": "00200",
+    "description": "Outpatient ancillary services revenue.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "outpatient_revenue_other",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "01900",
+    "clmn_num": "00200",
+    "description": "Outpatient outpatient-services revenue (non-ancillary outpatient visits).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "outpatient_total_revenue",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "02800",
+    "clmn_num": "00200",
+    "description": "Outpatient total patient revenue.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "total_patient_revenue",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G200000",
+    "line_num": "02800",
+    "clmn_num": "00300",
+    "description": "Grand total patient revenue (sum of inpatient and outpatient).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "donations",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G300000",
+    "line_num": "00600",
+    "clmn_num": "00100",
+    "description": "Charitable donations reported on Worksheet G-3.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "investment_income",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "G300000",
+    "line_num": "00700",
+    "clmn_num": "00100",
+    "description": "Investment income reported on Worksheet G-3.",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "beds_adult_and_pediatric",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "00100",
+    "clmn_num": "00200",
+    "description": "Adult and pediatric beds (Worksheet S-3 Part I line 1).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "icu_beds",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "00800",
+    "clmn_num": "00200",
+    "description": "Total intensive-care-unit beds, summed across all ICU subcategory lines.",
+    "line_num_end": "00899",
+    "aggregation": "sum",
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "ccu_beds",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "00900",
+    "clmn_num": "00200",
+    "description": "Total coronary-care-unit beds, summed across all CCU subcategory lines.",
+    "line_num_end": "00999",
+    "aggregation": "sum",
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "burn_icu_beds",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "01000",
+    "clmn_num": "00200",
+    "description": "Total burn-intensive-care-unit beds.",
+    "line_num_end": "01099",
+    "aggregation": "sum",
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "surgical_icu_beds",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "01100",
+    "clmn_num": "00200",
+    "description": "Total surgical-intensive-care-unit beds.",
+    "line_num_end": "01199",
+    "aggregation": "sum",
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "other_special_care_beds",
+    "source": "nmrc",
+    "type": "int",
+    "wksht_cd": "S300001",
+    "line_num": "01200",
+    "clmn_num": "00200",
+    "description": "Total other special-care beds (NICU, pediatric ICU, trauma, etc.).",
+    "line_num_end": "01299",
+    "aggregation": "sum",
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "medicare_inpatient_operating_cost",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "D10A181",
+    "line_num": "05300",
+    "clmn_num": "00100",
+    "description": "Medicare inpatient program operating cost (Worksheet D-1 Part II).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "medicare_inpatient_routine_charges",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "D30A180",
+    "line_num": "03000",
+    "clmn_num": "00200",
+    "description": "Medicare inpatient program routine service charges, summed across department lines.",
+    "line_num_end": "03599",
+    "aggregation": "sum",
+    "wksht_cd_aliases": []
+  },
+  {
+    "name": "medicare_inpatient_ancillary_net_charges",
+    "source": "nmrc",
+    "type": "currency_usd",
+    "wksht_cd": "D30A180",
+    "line_num": "20200",
+    "clmn_num": "00200",
+    "description": "Medicare inpatient program ancillary service net charges (Worksheet D-3).",
+    "line_num_end": null,
+    "aggregation": null,
+    "wksht_cd_aliases": []
+  }
+]

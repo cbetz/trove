@@ -36,6 +36,7 @@ uv run python scripts/build_gap_dataset.py   # artifacts CSV + sources JSON (sou
 uv run python scripts/build_gap_index.py     # ranked index + summary: artifacts MD + data/charity_care_gap_index_2022.json
 uv run python scripts/build_web_data.py      # data/community_benefit_gap_2022.json (site lookup)
 uv run python scripts/build_web_bundles.py    # data/*.parquet + the CSV copy for the site
+uv run python scripts/build_hcris_dictionary.py # data/hcris_dictionary_2552-10.json (reads only the dictionary YAML)
 uv run python scripts/build_hospital_pages.py # hospitals/<state>/ + hospitals/<slug>/ (HTML + MD), static top-25 & state links in hospitals/index.html, and /hospitals/ entries in sitemap.xml
 uv run python scripts/build_fda_index.py      # data/fda_approvals_nme_recent.{json,parquet} + data/fda_nme_compilation.{csv,parquet}
 uv run python scripts/build_drug_pages.py     # drugs/<slug>/, drugs/<year>/, hubs, statistics & compilation (HTML + MD), static list in drugs/index.html, /drugs/ sitemap entries, and llms.txt + llms-full.txt
