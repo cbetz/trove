@@ -20,6 +20,8 @@ import json
 import re
 from pathlib import Path
 
+from fda_site_common import PLUGIN_INSTALL
+
 SITE = "https://troveproject.com"
 DATA = Path("web/data")
 OUT = Path("web/llms.txt")
@@ -304,11 +306,10 @@ WHERE name IN ('charity_care_cost', 'icu_beds');
 
 ## 4. Claude Code Plugin & Skills
 
-Install both `hcris-analyst` and `fda-analyst` in Claude Code from Anthropic's public community marketplace:
+Install both `hcris-analyst` and `fda-analyst` in Claude Code from trove's GitHub repository:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+{PLUGIN_INSTALL}
 ```
 
 ## 5. Primary Federal Sources & Citations

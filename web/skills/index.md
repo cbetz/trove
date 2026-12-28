@@ -6,14 +6,16 @@ trove ships two [Claude Code skills](https://docs.claude.com/en/docs/claude-code
 
 ## Install the trove Claude Code plugin
 
-Add Anthropic's public community marketplace, then install the plugin:
+Add trove's GitHub repository as a plugin marketplace, then install the plugin:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
 
-trove is listed in the community marketplace, not the separate official `claude-plugins-official` marketplace. The current plugin version is 1.3.0; both skills ship in it.
+The current plugin version is 1.3.0; both skills ship in it.
+
+If you installed trove from Anthropic's community marketplace, switch to this copy. Anthropic has deprecated that marketplace and plans to delete it, and the trove there is version 1.0.1. Run the two commands above, then `/plugin uninstall trove@claude-community`.
 
 The skills' source, and instructions for installing them without the plugin, are at [github.com/cbetz/trove/tree/main/skills](https://github.com/cbetz/trove/tree/main/skills).
 

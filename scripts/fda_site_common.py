@@ -17,6 +17,11 @@ from build_og_image import FILENAME as OG_FILENAME
 
 SITE = "https://troveproject.com"
 REPO_URL = "https://github.com/cbetz/trove"
+# The repo is its own plugin marketplace; both names come from .claude-plugin/.
+# Hand-written pages repeat these two lines, and test_site_pages.py checks that
+# every copy on the site and in the READMEs matches.
+PLUGIN_INSTALL = """/plugin marketplace add cbetz/trove
+/plugin install trove@trove"""
 # Single-sourced from build_og_image so regenerating pages can't silently
 # revert them to a stale, cache-busted card filename.
 OG_IMAGE = f"{SITE}/{OG_FILENAME}"

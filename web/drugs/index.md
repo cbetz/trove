@@ -116,11 +116,9 @@ Source pages: [2026](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-dr
 The [`fda-analyst`](https://troveproject.com/skills/fda-analyst/) Claude Code skill answers natural-language questions about a specific approval by fetching the relevant PDFs from FDA and reading them at query time.
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
-
-trove is listed in Anthropic's public community marketplace.
 
 Then ask things like:
 

@@ -164,6 +164,27 @@ def test_llms_txt_is_generated_from_the_bundles(index) -> None:
     assert "hcris_dictionary_2552-10.json" in full_text
 
 
+def test_every_plugin_install_command_is_the_current_one() -> None:
+    """Pages and READMEs repeat the install commands; one stale copy is a failed install."""
+    manifest = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text())
+    plugin = manifest["plugins"][0]
+    repo = plugin["repository"].removeprefix("https://github.com/")
+    current = {
+        f"/plugin marketplace add {repo}",
+        f"/plugin install {plugin['name']}@{manifest['name']}",
+    }
+    assert set(fda_site_common.PLUGIN_INSTALL.split("\n")) == current
+
+    pages = [ROOT / "README.md", ROOT / "skills" / "README.md"]
+    pages += [p for ext in ("html", "md", "txt") for p in WEB.rglob(f"*.{ext}")]
+    command = re.compile(r"/plugin (?:marketplace add|install) [\w@/-]+")
+    found = {p: set(command.findall(p.read_text())) for p in pages}
+    stale = {str(p.relative_to(ROOT)): c - current for p, c in found.items() if c - current}
+    assert not stale
+    for name in ("README.md", "skills/README.md", "web/skills/index.html", "web/llms-full.txt"):
+        assert found[ROOT / name] == current, name
+
+
 def test_every_hand_written_page_has_a_markdown_twin() -> None:
     import build_markdown_twins
 

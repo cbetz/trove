@@ -177,11 +177,11 @@ WHERE name IN ('charity_care_cost', 'icu_beds');
 
 ## 4. Claude Code Plugin & Skills
 
-Install both `hcris-analyst` and `fda-analyst` in Claude Code from Anthropic's public community marketplace:
+Install both `hcris-analyst` and `fda-analyst` in Claude Code from trove's GitHub repository:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
 
 ## 5. Primary Federal Sources & Citations

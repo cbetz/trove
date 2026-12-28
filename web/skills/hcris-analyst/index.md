@@ -8,14 +8,14 @@ Nonprofit hospitals publish a financial-assistance figure on their IRS Form 990 
 
 ## Install
 
-Install the trove plugin (version 1.3.0) from Anthropic's public community marketplace:
+Install the trove plugin (version 1.3.0) from trove's GitHub repository:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
 
-trove is listed in the community marketplace, not the separate official `claude-plugins-official` marketplace. The skill's source, and instructions for installing it without the plugin, are at [github.com/cbetz/trove/tree/main/skills](https://github.com/cbetz/trove/tree/main/skills).
+The skill's source, and instructions for installing it without the plugin, are at [github.com/cbetz/trove/tree/main/skills](https://github.com/cbetz/trove/tree/main/skills).
 
 ## Example prompts
 
