@@ -198,8 +198,8 @@ Each detail card shows a Social Vulnerability Index value for the hospital's hom
 The [`hcris-analyst`](https://troveproject.com/skills/hcris-analyst/) Claude Code skill answers questions about hospital financials by querying the published data files directly. Install the trove plugin:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
 
 Restart Claude Code, then ask things like:

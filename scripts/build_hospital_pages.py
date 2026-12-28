@@ -30,6 +30,7 @@ from pathlib import Path
 
 from fda_site_common import (
     PERSON,
+    PLUGIN_INSTALL,
     PUBLISHER,
     REPO_URL,
     SITE,
@@ -49,9 +50,6 @@ INDEX_SRC = Path("web/data/charity_care_gap_index_2022.json")
 FULL_SRC = Path("web/data/community_benefit_gap_2022.json")
 OUT_DIR = Path("web/hospitals")
 HOSPITALS_INDEX = OUT_DIR / "index.html"
-
-PLUGIN_INSTALL = """/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community"""
 
 CMS_DATASET = {
     2022: "8457c184-a531-40db-8597-2497fec80c7a",

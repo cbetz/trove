@@ -5,10 +5,18 @@ are approximate to the month; see `git log` for exact commits.
 
 ## Unreleased
 
-Hospital and state pages, a Markdown copy of every page, one more 2026 approval, and two
-contributions to the HCRIS dictionary from Brian Thompson. No published hospital figure
-changed. The plugin is still 1.3.0; the skill reference changes below ship with the next
-release.
+Hospital and state pages, a Markdown copy of every page, one more 2026 approval, a new
+install path for the plugin, and two contributions to the HCRIS dictionary from Brian
+Thompson. No published hospital figure changed. The plugin is still 1.3.0; the skill
+reference changes below ship with the next release.
+
+**The plugin installs from this repository.** The commands are now
+`/plugin marketplace add cbetz/trove` and `/plugin install trove@trove`. On December 8
+Anthropic deprecated the community marketplace the README and the site used to point at, and
+said it will be archived and then deleted. Its copy of trove was still 1.0.1. If you installed
+from there, run the two commands and then `/plugin uninstall trove@claude-community`. The
+drug and hospital pages keep their dates, because nothing else on them changed. The plugin
+also has an icon now, `.claude-plugin/icon.png`, drawn from the site's favicon.
 
 **Hospital and state pages.** Each of the 493 single-facility hospitals in the ranked index
 has its own page at `/hospitals/<hospital>/`: Schedule H line 7a and S-10 line 23 side by

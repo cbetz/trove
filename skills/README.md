@@ -16,13 +16,15 @@ Every query in `hcris-analyst/references/` is run against the current bundles be
 trove is packaged as a Claude Code plugin in this repo (`.claude-plugin/plugin.json` + `.claude-plugin/marketplace.json`). Inside Claude Code:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
 
-This is the canonical install path through Anthropic's public community marketplace. Plugin install gives you versioning, namespaced commands (`/trove:hcris-analyst`, `/trove:fda-analyst`), and marketplace-managed updates. This is the community marketplace (`claude-community`), not the separate official `claude-plugins-official` marketplace.
+The repo is its own plugin marketplace, named `trove`. Plugin install gives you versioning and namespaced commands (`/trove:hcris-analyst`, `/trove:fda-analyst`).
 
-Already installed? Refresh the marketplace with `/plugin marketplace update claude-community`, then update trove from the `/plugin` menu. The version is set in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`; bump both together.
+**Updating.** Claude Code does not update plugins from third-party marketplaces on its own unless you turn that on. In `/plugin`, open the **Marketplaces** tab, select `trove` and choose **Update marketplace**, or turn on auto-update there. The version is set in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`; bump both together.
+
+**Installed from Anthropic's community marketplace?** Anthropic has deprecated that marketplace and plans to delete it, and the trove there is version 1.0.1. Run the two commands above, then `/plugin uninstall trove@claude-community`.
 
 ## Install (Claude Code, filesystem path)
 

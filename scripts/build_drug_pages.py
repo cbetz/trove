@@ -31,6 +31,7 @@ from fda_site_common import (
     DRUGS_AT_FDA_URL,
     NOVEL_APPROVALS_URL,
     PERSON,
+    PLUGIN_INSTALL,
     PUBLISHER,
     REPO_URL,
     SITE,
@@ -54,9 +55,6 @@ from fda_site_common import (
 
 SRC = Path("web/data/fda_approvals_nme_recent.json")
 OUT_DIR = Path("web/drugs")
-# Keep in step with README.md "Install the skills" and web/skills/index.html.
-PLUGIN_INSTALL = """/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community"""
 # How many same-sponsor / same-year links to show before deferring to the index.
 MAX_RELATED = 8
 # A CBER indication this short is quoted in the opening sentence; a longer one
@@ -593,7 +591,7 @@ def render_drug(
 {build_related(r, ordered)}
 
   <h2>Ask Claude about {esc(name)}</h2>
-  <p>The <a href="/skills/fda-analyst/"><code>fda-analyst</code> skill</a> answers natural-language questions about this approval by fetching the relevant FDA review PDFs at query time. It ships in the trove Claude Code plugin. Add Anthropic's public community marketplace, then install the plugin:</p>
+  <p>The <a href="/skills/fda-analyst/"><code>fda-analyst</code> skill</a> answers natural-language questions about this approval by fetching the relevant FDA review PDFs at query time. It ships in the trove Claude Code plugin. Add trove's GitHub repository as a plugin marketplace, then install the plugin:</p>
 <pre><code>{esc(PLUGIN_INSTALL)}</code></pre>
   <p>Other install options are on the <a href="/skills/">skills page</a>; the source is at <a href="{REPO_URL}">github.com/cbetz/trove</a>.</p>
   <p>Example prompts for {esc(name)}:</p>

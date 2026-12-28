@@ -12,7 +12,7 @@ Open-source parsers, published Parquet/CSV/JSON data files, and Claude Code skil
 |---|---|
 | **Browse on the web** | [Hospital charity care lookup & 51 state tables](https://troveproject.com/hospitals/) · [FDA novel drug approvals (1985–2026)](https://troveproject.com/drugs/) |
 | **Query in one line** | Read Parquet directly over HTTPS in DuckDB, pandas, or R — no API key, no download |
-| **Ask Claude Code** | `/plugin marketplace add anthropics/claude-plugins-community` then `/plugin install trove@claude-community` |
+| **Ask Claude Code** | `/plugin marketplace add cbetz/trove` then `/plugin install trove@trove` |
 | **AI agents / LLMs** | [`llms.txt`](https://troveproject.com/llms.txt) · [`llms-full.txt`](https://troveproject.com/llms-full.txt) · `Accept: text/markdown` on every page |
 
 **Hospital charity care: the IRS figure and the CMS figure, side by side.** Nonprofit hospitals publish a financial-assistance figure on IRS Form 990 Schedule H (Part I, line 7a) and a charity-care figure on the CMS cost report (Worksheet S-10, line 23). trove puts the two next to each other for 2,099 matched hospital systems, tax year 2022, with the components from each filing that show what is in the difference. The two lines are defined differently, so they can differ when both are filed correctly.
@@ -146,14 +146,14 @@ Sources: FDA's annual *Novel Drug Approvals* lists (CDER); *Approved Cellular an
 
 trove is packaged as a Claude Code plugin (`.claude-plugin/plugin.json`, version 1.3.0) containing both skills.
 
-**Plugin install** — Anthropic's community marketplace:
+**Plugin install** — this repo is its own plugin marketplace:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
 
-That's the public community marketplace, not the separate official `claude-plugins-official` one.
+If you installed trove from Anthropic's community marketplace, switch to this copy. Anthropic has deprecated that marketplace and plans to delete it, and the trove there is version 1.0.1. Run the two commands above, then `/plugin uninstall trove@claude-community`.
 
 Restart Claude Code and both skills are loaded. Each skill's `description` tells Claude when to invoke it — you don't call them by name.
 

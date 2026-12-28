@@ -11,14 +11,12 @@ More areas coming. [Suggestions welcome.](https://github.com/cbetz/trove/issues)
 
 ## Claude Code skills
 
-Each area ships with a [Claude Code skill](https://troveproject.com/skills/) that translates natural-language questions into queries over the area's published data. The skills are bundled as a single Claude Code plugin in Anthropic's community marketplace:
+Each area ships with a [Claude Code skill](https://troveproject.com/skills/) that translates natural-language questions into queries over the area's published data. The skills are bundled as a single Claude Code plugin, installed from trove's GitHub repository:
 
 ```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install trove@claude-community
+/plugin marketplace add cbetz/trove
+/plugin install trove@trove
 ```
-
-Listed in Anthropic's community plugin marketplace.
 
 Skill details and example prompts:
 
