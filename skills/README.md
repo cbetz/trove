@@ -9,7 +9,7 @@ Claude skill bundles that wrap trove's data so an agent can answer natural-langu
 | [`hcris-analyst/`](../plugin/skills/hcris-analyst/) | Hospital reporting | CMS cost reports (HCRIS form 2552-10, FY2022 and FY2023 files, incl. Worksheet S-10), IRS 990 Schedule H (tax year 2022), CCN↔EIN crosswalk, CDC SVI | A hospital's IRS line 7a and CMS S-10 line 23 side by side with the components each filing publishes; the ranked index; a hospital's cost-report profile; glossary lookups (worksheet/line/column); NL→SQL over the published Parquet bundles |
 | [`fda-analyst/`](../plugin/skills/fda-analyst/) | FDA drug approvals | Index of 332 FDA novel drug approvals 2021–2026 (296 CDER + 36 CBER); reads approval-package PDFs at query time | "What was the basis for [drug] approval?", "What adverse events did the FDA flag?", "Was this drug approved via accelerated approval?" |
 
-Each skill is self-contained: a `SKILL.md` (frontmatter + instructions), a `references/` directory (data layout, glossary, examples, etc.), and no Python dependencies. The skills query trove's published bundles at `https://troveproject.com/data/` with DuckDB (or `curl` and the Python standard library), and fetch FDA PDFs at runtime. No local trove install is required.
+Each skill is self-contained: a `SKILL.md` (frontmatter + instructions), a `references/` directory (data layout, glossary, examples, etc.), and no Python dependencies. The skills query trove's published bundles at `https://troveproject.com/data/` with DuckDB (or the Python standard library), and fetch FDA PDFs at runtime. No local trove install is required.
 
 Every query in `plugin/skills/hcris-analyst/references/` is run against the current bundles before a release. The skill checks that the bundle it reaches has the current columns and says so if it meets an older build.
 
@@ -57,7 +57,7 @@ cd plugin/skills && zip -r hcris-analyst.zip hcris-analyst
 Both skills read trove's public bundles served from troveproject.com. No local trove repo or Python environment is required.
 
 - **Network.** The skills need to reach `troveproject.com`; `fda-analyst` also needs `www.accessdata.fda.gov` and `www.fda.gov`. Some sandboxes (claude.ai and Cowork code execution among them) only reach allow-listed domains. The fallback for the data bundles is the copy on GitHub, at `https://raw.githubusercontent.com/cbetz/trove/main/web/data/`; FDA documents have no mirror.
-- **A query engine.** DuckDB (`duckdb` CLI, or `uv run --with duckdb python`). Without it, `hcris-analyst` falls back to the JSON bundles with `curl` and `python3`.
+- **A query engine.** DuckDB (`duckdb` CLI, or `uv run --with duckdb python`). Without it, `hcris-analyst` falls back to the JSON bundles with Python's standard library.
 - **Local data.** With the repo cloned, both skills can read `web/data/` by path instead of over HTTPS.
 
 ## Authoring conventions

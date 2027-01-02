@@ -26,7 +26,7 @@ Invoke when the user asks about:
 
 ## How to query
 
-The data lives as a JSON/Parquet bundle served from troveproject.com. DuckDB can query the Parquet over HTTPS; you can also fetch the JSON directly (see `references/sources.md` for a `curl` + `python3` path that needs no DuckDB).
+The data lives as a JSON/Parquet bundle served from troveproject.com. DuckDB can query the Parquet over HTTPS; you can also fetch the JSON directly (see `references/sources.md` for a Python standard-library path that needs no DuckDB).
 
 **Bash + DuckDB CLI for the index:**
 

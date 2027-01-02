@@ -70,7 +70,7 @@ The whole compilation (every CDER novel approval, 1985–2025, 1,387 rows, same 
 
 ## Query patterns
 
-DuckDB is the canonical query path, but **don't assume it's installed.** Many environments have only `curl` and `python3` stdlib. The fallback below is fully equivalent for lookup-style queries.
+DuckDB is the canonical query path, but **don't assume it's installed.** Many environments have only Python's standard library. The fallback below is fully equivalent for lookup-style queries.
 
 ### With DuckDB (CLI or Python)
 
@@ -91,22 +91,15 @@ WHERE LOWER(indication) LIKE '%cystic fibrosis%'
 ORDER BY approval_date DESC;
 ```
 
-### Without DuckDB (curl + python3 stdlib only)
+### Without DuckDB (Python standard library)
 
 Equally fast for the lookup queries this skill does most often. **Note the JSON envelope** — iterate `data["rows"]`, not `data`.
 
-Save the JSON to a file:
-
-```bash
-curl -sSfL -o fda_index.json 'https://troveproject.com/data/fda_approvals_nme_recent.json'
-```
-
-Then search it in Python:
-
 ```python
 import json
+from urllib.request import urlopen
 
-with open('fda_index.json') as f:
+with urlopen('https://troveproject.com/data/fda_approvals_nme_recent.json') as f:
     data = json.load(f)
 needle = 'tryngolza'
 for r in data['rows']:
@@ -114,7 +107,7 @@ for r in data['rows']:
         print(r['drug_name'], r['application_type'], r['application_number'], r['approval_date'])
 ```
 
-`-f` makes curl fail on an HTTP error instead of saving an error page as if it were the index. If curl cannot connect at all, download the GitHub copy listed above instead.
+If it cannot connect, use the URL of the GitHub copy listed above instead.
 
 ## The actual approval-package documents
 

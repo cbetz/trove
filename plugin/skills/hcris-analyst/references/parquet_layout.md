@@ -28,7 +28,7 @@ Expect 3. If it returns 0 you have the older build (20 columns, about 1,334 rows
 
 ## If the site is unreachable
 
-1. **Download, then query locally.** `curl -fsSL -o gap.parquet https://troveproject.com/data/community_benefit_gap_2022.parquet`, then `read_parquet('gap.parquet')`. This also avoids DuckDB's `httpfs` extension, which some environments cannot install.
+1. **Download, then query locally.** Save `https://troveproject.com/data/community_benefit_gap_2022.parquet` as `gap.parquet`, then use `read_parquet('gap.parquet')`. This also avoids DuckDB's `httpfs` extension, which some environments cannot install.
 2. **Read the copy on GitHub.** The same files are in the repository's `web/data/` folder:
 
    ```sql
@@ -198,20 +198,13 @@ Top-level keys: `tax_year`, `totals`, `rows`, `rows_not_computable`. It is an ob
 - Row keys: `ein`, `system` (990 filer name), `facility` (cost report name), `city`, `state`, `ccns`, `ccn_list` (array), `crosswalk_ccns`, `period_begin`, `period_end`, `hcris_fy_begin`, `hcris_fy_end`, `aligned`, `computable`, `hcris_status`, `s10_filed`, `hcris_charity` (S-10 line 23 col 3), `hcris_charity_uninsured`, `hcris_charity_insured`, `hcris_charity_reporting_ccns`, `ccns_missing_s10_charity`, `hcris_dsh_supplemental` (line 5), `hcris_uncomp`, `hcris_opex`, `fa_990` (7a col e), `fa_990_gross` (col c), `fa_990_offset` (col d), `fa_990_consistent`, `medicaid_990`, `medicaid_990_gross`, `medicaid_990_offset`, `cb_990` (7k), `exp_990`, `cb_pct`, `gap`, `gap_gross`, `gap_pct` (signed, −1 to 1), `object_id`, `release_year`, `amended_990`, and the five `svi_*` fields.
 - `totals`: `matched`, `computable`, `aligned`, `aligned_material`, `s10_charity_missing`, `fa_990_missing`, and summary statistics for the aligned subset with both figures at least $500K.
 
-## Without DuckDB (curl and the Python standard library)
-
-Save the JSON to a file:
-
-```bash
-curl -fsSL -o gap.json 'https://troveproject.com/data/community_benefit_gap_2022.json'
-```
-
-Then search it in Python:
+## Without DuckDB (Python standard library)
 
 ```python
 import json, sys
+from urllib.request import urlopen
 
-with open('gap.json') as f:
+with urlopen('https://troveproject.com/data/community_benefit_gap_2022.json') as f:
     data = json.load(f)
 if 'rows_not_computable' not in data:
     sys.exit('Older build of the data: it has no rows_not_computable and shows a missing S-10 line as 0. Use the copy on GitHub instead.')

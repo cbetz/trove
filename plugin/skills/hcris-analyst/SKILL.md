@@ -58,7 +58,7 @@ FROM read_parquet('https://troveproject.com/data/community_benefit_gap_2022.parq
 WHERE ein = '060646652'"
 ```
 
-The `duckdb` Python module runs the same queries. If neither is installed, use the JSON bundles with `curl` and the Python standard library (recipe in `parquet_layout.md`).
+The `duckdb` Python module runs the same queries. If neither is installed, use the JSON bundles with the Python standard library (recipe in `parquet_layout.md`).
 
 **If the site cannot be reached** (some sandboxes, including claude.ai and Cowork code execution, block outbound requests to domains that are not on an allow-list), read the same files from GitHub. Use `https://raw.githubusercontent.com/cbetz/trove/main/web/data/<file>` in place of `https://troveproject.com/data/<file>`; DuckDB reads it the same way. If only `github.com` itself is reachable, the files are in the `web/data/` folder of the `cbetz/trove` repository.
 

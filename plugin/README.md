@@ -24,7 +24,7 @@ The plugin is instructions and reference text. It has no hooks, no MCP server, n
 
 These are ordinary web requests. They can include the drug application number or hospital identifier being looked up. The plugin doesn't send your files or your conversation to trove, and trove gets no usage reports from it.
 
-[DuckDB](https://duckdb.org/docs/installation/) gives the best results. Without it, the skills use `curl` and Python's standard library.
+[DuckDB](https://duckdb.org/docs/installation/) gives the best results. Without it, the skills use Python's standard library. FDA documents are fetched with `curl`.
 
 ## Limits
 

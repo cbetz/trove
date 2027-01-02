@@ -44,8 +44,7 @@ The drugs@FDA overview links to a JS-rendered TOC page that you can't reliably s
 ```bash
 # Step 0: define UA, fda_probe, fda_package_base and fda_get — copy them from document_types.md
 
-# Step 1: download the index, then look the drug up in it (Python recipe in sources.md)
-curl -sSfL -o fda_index.json 'https://troveproject.com/data/fda_approvals_nme_recent.json'
+# Step 1: look the drug up in the index (DuckDB or Python recipe in sources.md)
 
 # Step 2: read the package location from the overview page, then probe for the review
 BASE=$(fda_package_base 218614)    # https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218614Orig1s000
