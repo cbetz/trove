@@ -195,11 +195,11 @@ Each detail card shows a Social Vulnerability Index value for the hospital's hom
 
 ## Ask Claude about any hospital's filings
 
-The [`hcris-analyst`](https://troveproject.com/skills/hcris-analyst/) Claude Code skill answers questions about hospital financials by querying the published data files directly. Install the trove plugin:
+The [`hcris-analyst`](https://troveproject.com/skills/hcris-analyst/) Claude Code skill answers questions about hospital financials by querying the published data files directly. Install the trove-healthcare plugin:
 
 ```
 /plugin marketplace add cbetz/trove
-/plugin install trove@trove
+/plugin install trove-healthcare@trove
 ```
 
 Restart Claude Code, then ask things like:
@@ -208,7 +208,7 @@ Restart Claude Code, then ask things like:
 - *"Which hospitals in the index report offsetting revenue on line 7a, and how much?"*
 - *"Why can S-10 charity care differ from Schedule H 7a for the same hospital?"*
 
-Source at [github.com/cbetz/trove/tree/main/skills/hcris-analyst](https://github.com/cbetz/trove/tree/main/skills/hcris-analyst).
+Source at [github.com/cbetz/trove/tree/main/plugin/skills/hcris-analyst](https://github.com/cbetz/trove/tree/main/plugin/skills/hcris-analyst).
 
 ## Get the data
 

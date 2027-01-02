@@ -1,6 +1,6 @@
 # Example queries for hcris-analyst
 
-Each example is a question, the approach, and a DuckDB query that runs against the published bundles. All of them were run against the November 2026 build. Swap `https://troveproject.com/data/` for a local path (`trove/web/data/`) when working from a clone.
+Each example is a question, the approach, and a DuckDB query that runs against the published bundles. All of them were run against the November 2026 build. If the site can't be reached, swap `https://troveproject.com/data/` for `https://raw.githubusercontent.com/cbetz/trove/main/web/data/`.
 
 Before the first cross-form query in a session, run the bundle check in `parquet_layout.md` ("Is this the current build?").
 

@@ -15,7 +15,7 @@ Each area ships with a [Claude Code skill](https://troveproject.com/skills/) tha
 
 ```
 /plugin marketplace add cbetz/trove
-/plugin install trove@trove
+/plugin install trove-healthcare@trove
 ```
 
 Skill details and example prompts:

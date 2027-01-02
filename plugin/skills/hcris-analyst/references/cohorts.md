@@ -37,9 +37,9 @@ From the CMS Provider Reimbursement Manual, Part 2, chapter 40, section 4004.1 (
 
 For a nonprofit cohort use `ownership_type IN ('1', '2')`. The code is what the hospital entered on its cost report; it is not the same test as "files a Form 990".
 
-## Dimensions that need the repository clone
+## Dimensions that need the crosswalk file
 
-The CCN-to-EIN crosswalk carries per-CCN flags that are not published under `/data/`. After `git clone --depth 1 https://github.com/cbetz/trove` they are in `trove/packages/crosswalk/src/crosswalk/data/cbi.parquet`:
+The CCN-to-EIN crosswalk carries per-CCN flags that are not published under `/data/`. They are in the repository, and DuckDB can read the file directly from `https://raw.githubusercontent.com/cbetz/trove/main/packages/crosswalk/src/crosswalk/data/cbi.parquet`:
 
 - `teaching_hospital`, `children_hospital`, `urban`, `church_affiliated` (boolean)
 - `bed_size_band`, `bed_count`, `state`, `county_fips`

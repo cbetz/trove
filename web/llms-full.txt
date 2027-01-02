@@ -181,7 +181,7 @@ Install both `hcris-analyst` and `fda-analyst` in Claude Code from trove's GitHu
 
 ```
 /plugin marketplace add cbetz/trove
-/plugin install trove@trove
+/plugin install trove-healthcare@trove
 ```
 
 ## 5. Primary Federal Sources & Citations

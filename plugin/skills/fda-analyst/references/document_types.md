@@ -138,7 +138,7 @@ pdftotext -f 20 -l 45 -layout review.pdf -            # then read only the secti
 Without poppler (`pdftotext`/`pdfinfo`), use Python:
 
 ```python
-from pypdf import PdfReader          # pip install pypdf
+from pypdf import PdfReader          # needs the pypdf package
 r = PdfReader("review.pdf")
 print(len(r.pages))
 print("\n".join(r.pages[i].extract_text() for i in range(19, 45)))   # pages 20–45

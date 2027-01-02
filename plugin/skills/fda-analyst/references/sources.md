@@ -7,14 +7,13 @@
 
 332 rows covering FDA novel drug approvals whose original approval falls in calendar years 2021–2026. Both regulatory centers are included: 296 CDER (NMEs + novel antibody BLAs from the annual *Novel Drug Approvals* pages) plus 36 CBER (cell and gene therapies from the *Approved Cellular and Gene Therapy Products* page). 2026 is in progress: its CDER rows run to the "current as of" date on FDA's 2026 list (`totals.year_in_progress.cder_list_current_as_of`, 2026-12-03 in this build), and FDA lists that year's drugs without links, so each is matched to its application in openFDA's Drugs@FDA data by brand name and approval date.
 
-**If `troveproject.com` is unreachable** (sandboxes commonly block it — the symptom is a DNS or connection error, not an HTTP status), the same files are in the GitHub repo, which sandboxes normally allow:
+**If `troveproject.com` is unreachable** (sandboxes commonly block it — the symptom is a DNS or connection error, not an HTTP status), the same files are on GitHub:
 
-```bash
-git clone --depth 1 https://github.com/cbetz/trove
-# trove/web/data/fda_approvals_nme_recent.json      (same JSON envelope as below)
-# trove/web/data/fda_approvals_nme_recent.parquet
-# trove/artifacts/fda_approvals_nme_recent.csv
-```
+- `https://raw.githubusercontent.com/cbetz/trove/main/web/data/fda_approvals_nme_recent.json` (same JSON envelope as below)
+- `https://raw.githubusercontent.com/cbetz/trove/main/web/data/fda_approvals_nme_recent.parquet`
+- `https://raw.githubusercontent.com/cbetz/trove/main/artifacts/fda_approvals_nme_recent.csv`
+
+If only `github.com` itself is reachable, they are in the `cbetz/trove` repository under the same paths.
 
 ## JSON envelope shape
 
@@ -71,7 +70,7 @@ The whole compilation (every CDER novel approval, 1985–2025, 1,387 rows, same 
 
 ## Query patterns
 
-DuckDB is the canonical query path, but **don't assume it's installed.** Many environments have only `curl` and `python3` stdlib. The fallback below is fully equivalent for lookup-style queries.
+DuckDB is the canonical query path, but **don't assume it's installed.** Many environments have only Python's standard library. The fallback below is fully equivalent for lookup-style queries.
 
 ### With DuckDB (CLI or Python)
 
@@ -92,32 +91,23 @@ WHERE LOWER(indication) LIKE '%cystic fibrosis%'
 ORDER BY approval_date DESC;
 ```
 
-### Without DuckDB (curl + python3 stdlib only)
+### Without DuckDB (Python standard library)
 
 Equally fast for the lookup queries this skill does most often. **Note the JSON envelope** — iterate `data["rows"]`, not `data`.
 
-```bash
-UA='trove-fda-analyst/1.0 (+https://troveproject.com)'
-curl -sSfL -A "$UA" 'https://troveproject.com/data/fda_approvals_nme_recent.json' \
-  | python3 -c "
-import json, sys
-data = json.load(sys.stdin)
-hits = [r for r in data['rows']
-        if 'hemophilia' in (r.get('drug_name') or '').lower()
-        or 'hemophilia' in (r.get('active_ingredient') or '').lower()]
-for r in hits:
-    print(r['drug_name'], r['application_type'], r['application_number'], r['approval_date'])
-"
+```python
+import json
+from urllib.request import urlopen
+
+with urlopen('https://troveproject.com/data/fda_approvals_nme_recent.json') as f:
+    data = json.load(f)
+needle = 'tryngolza'
+for r in data['rows']:
+    if needle in (r.get('drug_name') or '').lower() or needle in (r.get('active_ingredient') or '').lower():
+        print(r['drug_name'], r['application_type'], r['application_number'], r['approval_date'])
 ```
 
-For a single drug lookup, the smallest working invocation:
-
-```bash
-curl -sSfL -A "$UA" 'https://troveproject.com/data/fda_approvals_nme_recent.json' \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print([r for r in d['rows'] if 'tryngolza' in (r.get('drug_name') or '').lower()])"
-```
-
-`-f` makes curl fail on an HTTP error instead of piping an error page into the JSON parser. If curl cannot connect at all, use the `git clone` fallback above and `python3 -c "import json; d=json.load(open('trove/web/data/fda_approvals_nme_recent.json')) ..."`.
+If it cannot connect, use the URL of the GitHub copy listed above instead.
 
 ## The actual approval-package documents
 
@@ -156,5 +146,5 @@ If FDA cannot be reached at all (DNS failure, timeout, or a proxy `403`), the sa
 ## What's NOT in the bundle
 
 - **Document text content.** The bundle is metadata; document text is in the PDFs at FDA. Fetch at query time.
-- **Approvals before 2021 or after 2025.** Not in the bundle. 2025–2026 approvals have not been ingested yet.
+- **Approvals before 2021, or after the index was built.** `totals.year_in_progress.cder_list_current_as_of` is the date FDA's list for the current year ran to.
 - **Generic (ANDA) and supplemental (sNDA) approvals.** The bundle covers FDA's "Novel Drug Approvals" curated lists only.

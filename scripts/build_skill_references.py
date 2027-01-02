@@ -1,7 +1,7 @@
 """Render skill reference docs from the canonical dictionary YAML.
 
 Outputs:
-- ``skills/hcris-analyst/references/dictionary.md`` — every HCRIS variable
+- ``plugin/skills/hcris-analyst/references/dictionary.md`` — every HCRIS variable
   with its (worksheet, line, column) and description, grouped by
   worksheet so it's scannable when the skill needs to look something up.
 
@@ -15,7 +15,7 @@ from pathlib import Path
 
 from hcris import load_dictionary
 
-OUT = Path("skills/hcris-analyst/references/dictionary.md")
+OUT = Path("plugin/skills/hcris-analyst/references/dictionary.md")
 
 
 def main() -> None:

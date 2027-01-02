@@ -44,9 +44,7 @@ The drugs@FDA overview links to a JS-rendered TOC page that you can't reliably s
 ```bash
 # Step 0: define UA, fda_probe, fda_package_base and fda_get — copy them from document_types.md
 
-# Step 1: confirm it's in the index
-curl -sSfL -A "$UA" 'https://troveproject.com/data/fda_approvals_nme_recent.json' \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print([r for r in d['rows'] if 'tryngolza' in (r.get('drug_name') or '').lower()])"
+# Step 1: look the drug up in the index (DuckDB or Python recipe in sources.md)
 
 # Step 2: read the package location from the overview page, then probe for the review
 BASE=$(fda_package_base 218614)    # https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218614Orig1s000
@@ -62,7 +60,7 @@ pdftotext -f 1 -l 12 -layout review.pdf -          # table of contents → find 
 pdftotext -f 7 -l 30 -layout review.pdf -          # e.g. the benefit-risk framework and executive summary
 ```
 
-If step 1 fails to connect, the sandbox is blocking `troveproject.com`: use `git clone --depth 1 https://github.com/cbetz/trove` and read `trove/web/data/fda_approvals_nme_recent.json` instead. If step 2 prints `BLOCKED`, or cannot connect, see the fetching rules and "If the network is blocked" in `SKILL.md`.
+If step 1 fails to connect, the sandbox is blocking `troveproject.com`: use `https://raw.githubusercontent.com/cbetz/trove/main/web/data/fda_approvals_nme_recent.json` instead. If step 2 prints `BLOCKED`, or cannot connect, see the fetching rules and "If the network is blocked" in `SKILL.md`.
 
 ## 4. Adverse events FDA flagged
 
