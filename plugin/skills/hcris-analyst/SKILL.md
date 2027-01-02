@@ -58,18 +58,13 @@ FROM read_parquet('https://troveproject.com/data/community_benefit_gap_2022.parq
 WHERE ein = '060646652'"
 ```
 
-If `duckdb` is not installed, `uv run --with duckdb python` or `pip install duckdb` gives the same engine in Python. If neither is possible, use the JSON bundles with `curl` and the Python standard library (recipe in `parquet_layout.md`).
+The `duckdb` Python module runs the same queries. If neither is installed, use the JSON bundles with `curl` and the Python standard library (recipe in `parquet_layout.md`).
 
-**If the site cannot be reached** (some sandboxes, including claude.ai and Cowork code execution, block outbound requests to domains that are not on an allow-list), get the same files from the repository and query them by local path:
+**If the site cannot be reached** (some sandboxes, including claude.ai and Cowork code execution, block outbound requests to domains that are not on an allow-list), read the same files from GitHub. Use `https://raw.githubusercontent.com/cbetz/trove/main/web/data/<file>` in place of `https://troveproject.com/data/<file>`; DuckDB reads it the same way. If only `github.com` itself is reachable, the files are in the `web/data/` folder of the `cbetz/trove` repository.
 
-```bash
-git clone --depth 1 https://github.com/cbetz/trove
-# then use trove/web/data/<file> in place of https://troveproject.com/data/<file>
-```
+If all of these are blocked, tell the user the sandbox cannot reach the data and that they can either allow `troveproject.com` or upload the file. Do not answer from memory.
 
-If both are blocked, tell the user the sandbox cannot reach the data and that they can either allow `troveproject.com` or upload the file. Do not answer from memory.
-
-**Check the bundle version before the first cross-form answer.** Plugin 1.3.0 expects the November 2026 build of the data. An older cached or not-yet-updated bundle lacks the columns this skill relies on and publishes a missing S-10 figure as 0. Run this once:
+**Check the bundle version before the first cross-form answer.** Plugin 1.3.1 expects the November 2026 build of the data. An older cached or not-yet-updated bundle lacks the columns this skill relies on and publishes a missing S-10 figure as 0. Run this once:
 
 ```sql
 SELECT COUNT(*) AS has_new_columns
@@ -77,7 +72,7 @@ FROM (DESCRIBE SELECT * FROM read_parquet('https://troveproject.com/data/communi
 WHERE column_name IN ('period_aligned', 'hcris_medicaid_dsh_supplemental', 'sched_h_financial_assistance_gross');
 ```
 
-It should return 3. If it returns 0, say plainly: "The data file I reached is an older build. It does not have the component columns, and it shows a missing S-10 line as $0, so I can't give a reliable side-by-side from it." Then use the repository clone instead, or stop.
+It should return 3. If it returns 0, say plainly: "The data file I reached is an older build. It does not have the component columns, and it shows a missing S-10 line as $0, so I can't give a reliable side-by-side from it." Then use the GitHub copy instead, or stop.
 
 ## Reference docs (read before answering)
 
@@ -114,4 +109,4 @@ It should return 3. If it returns 0, say plainly: "The data file I reached is an
 
 ## Skill version
 
-Shipped in trove plugin 1.3.0 (November 2026). Corrections and questions: https://github.com/cbetz/trove/issues
+Shipped in the trove-healthcare plugin 1.3.1 (January 2027). Corrections and questions: https://github.com/cbetz/trove/issues

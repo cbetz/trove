@@ -60,7 +60,7 @@ FDA's document servers (`www.accessdata.fda.gov`, `www.fda.gov`) are not a plain
 
 Code-execution sandboxes often allow only a short list of domains. By default `troveproject.com`, `www.accessdata.fda.gov`, and `www.fda.gov` may not be on it; the symptom is `Could not resolve host`, a connection timeout, or a `403` from the sandbox proxy. This is different from the FDA apology page above, and a User-Agent will not fix it.
 
-- **The index** has a supported fallback that uses GitHub, which sandboxes normally allow: `git clone --depth 1 https://github.com/cbetz/trove`, then read `trove/web/data/fda_approvals_nme_recent.json` (or `.parquet`, or `trove/artifacts/fda_approvals_nme_recent.csv`). Same data as the hosted bundle.
+- **The index** has a copy on GitHub: read `https://raw.githubusercontent.com/cbetz/trove/main/web/data/fda_approvals_nme_recent.json` (or the `.parquet` next to it). Same data as the hosted bundle. If only `github.com` itself is reachable, the files are in the `web/data/` folder of the `cbetz/trove` repository.
 - **The FDA documents** have no mirror. Tell the user plainly that the sandbox cannot reach FDA, give them the exact document URL, and offer the two things that work: (a) they allow the domains `troveproject.com`, `www.accessdata.fda.gov`, and `www.fda.gov` in their Claude settings for code-execution network access (on Team/Enterprise plans an admin controls this), or (b) they open the URL in a browser, download the PDF, and upload it to the conversation.
 - If a web-fetch or web-search tool is available, it may reach FDA when the sandbox cannot — but check the result the same way (rule 2).
 - Do not answer from memory as a substitute. Say what could not be fetched.
@@ -98,4 +98,4 @@ When you produce output that quotes data values, cite the source.
 
 ## Skill version
 
-Shipped in trove plugin 1.3.0 (November 2026). Corrections and questions: https://github.com/cbetz/trove/issues
+Shipped in the trove-healthcare plugin 1.3.1 (January 2027). Corrections and questions: https://github.com/cbetz/trove/issues

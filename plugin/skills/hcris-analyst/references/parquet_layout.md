@@ -24,19 +24,18 @@ FROM (DESCRIBE SELECT * FROM read_parquet('https://troveproject.com/data/communi
 WHERE column_name IN ('period_aligned', 'hcris_medicaid_dsh_supplemental', 'sched_h_financial_assistance_gross');
 ```
 
-Expect 3. If it returns 0 you have the older build (20 columns, about 1,334 rows). In that build a missing S-10 line was published as `0`, there are no component columns, no `period_aligned`, no `state`, and `hcris_2022_wide.parquet` and `rows_not_computable` do not exist. Tell the user the file is an older build and that you cannot give a reliable side-by-side from it; then use a repository clone (below) or stop. Do not work around it by treating zeros as real.
+Expect 3. If it returns 0 you have the older build (20 columns, about 1,334 rows). In that build a missing S-10 line was published as `0`, there are no component columns, no `period_aligned`, no `state`, and `hcris_2022_wide.parquet` and `rows_not_computable` do not exist. Tell the user the file is an older build and that you cannot give a reliable side-by-side from it; then use the GitHub copy (below) or stop. Do not work around it by treating zeros as real.
 
 ## If the site is unreachable
 
 1. **Download, then query locally.** `curl -fsSL -o gap.parquet https://troveproject.com/data/community_benefit_gap_2022.parquet`, then `read_parquet('gap.parquet')`. This also avoids DuckDB's `httpfs` extension, which some environments cannot install.
-2. **Clone the repository.** The same files are in `web/data/`:
+2. **Read the copy on GitHub.** The same files are in the repository's `web/data/` folder:
 
-   ```bash
-   git clone --depth 1 https://github.com/cbetz/trove
-   duckdb -c "SELECT COUNT(*) FROM read_parquet('trove/web/data/community_benefit_gap_2022.parquet')"
+   ```sql
+   SELECT COUNT(*) FROM read_parquet('https://raw.githubusercontent.com/cbetz/trove/main/web/data/community_benefit_gap_2022.parquet');
    ```
 
-3. **Neither works.** Some sandboxes (claude.ai and Cowork code execution among them) only reach allow-listed domains. Say that the sandbox cannot reach `troveproject.com` or `github.com`, and that the user can allow the domain or upload the file. Do not answer from memory.
+3. **Neither works.** Some sandboxes (claude.ai and Cowork code execution among them) only reach allow-listed domains. Say that the sandbox cannot reach `troveproject.com` or GitHub, and that the user can allow the domain or upload the file. Do not answer from memory.
 
 ## The two HCRIS files
 
@@ -201,21 +200,29 @@ Top-level keys: `tax_year`, `totals`, `rows`, `rows_not_computable`. It is an ob
 
 ## Without DuckDB (curl and the Python standard library)
 
+Save the JSON to a file:
+
 ```bash
-curl -fsSL 'https://troveproject.com/data/community_benefit_gap_2022.json' | python3 -c "
+curl -fsSL -o gap.json 'https://troveproject.com/data/community_benefit_gap_2022.json'
+```
+
+Then search it in Python:
+
+```python
 import json, sys
-data = json.load(sys.stdin)
+
+with open('gap.json') as f:
+    data = json.load(f)
 if 'rows_not_computable' not in data:
-    sys.exit('Older build of the data: it has no rows_not_computable and shows a missing S-10 line as 0. Use a clone of github.com/cbetz/trove instead.')
+    sys.exit('Older build of the data: it has no rows_not_computable and shows a missing S-10 line as 0. Use the copy on GitHub instead.')
 needle = 'johns hopkins'
-fmt = lambda v: 'not reported on this line' if v is None else f'\${v:,.0f}'
+fmt = lambda v: 'not reported on this line' if v is None else f'${v:,.0f}'
 for r in data['rows'] + data['rows_not_computable']:
     if needle in (r.get('system') or '').lower() or needle in (r.get('facility') or '').lower():
         print(r['facility'], '|', r['city'], r['state'], '| EIN', r['ein'], '| CCN', ','.join(r['ccn_list']))
         print('  IRS 7a (e) net:', fmt(r['fa_990']), '| (c):', fmt(r['fa_990_gross']), '| (d):', fmt(r['fa_990_offset']))
         print('  CMS S-10 line 23 col 3:', fmt(r['hcris_charity']), '| line 5:', fmt(r['hcris_dsh_supplemental']), '| S-10 filed:', r['s10_filed'])
         print('  CMS minus IRS:', fmt(r['gap']), '| period aligned:', r['aligned'])
-"
 ```
 
 ## Joining the matched table to the cost report rows
@@ -239,6 +246,6 @@ FROM sys JOIN hcris h ON h.rpt_rec_num = CAST(sys.rpt_rec_num AS BIGINT)
 ORDER BY h.total_operating_expenses DESC NULLS LAST;
 ```
 
-## Local Python packages (optional)
+## The full crosswalk
 
-With the repository cloned and `uv sync --all-packages` run, the parsers are importable (`hcris`, `form990`, `crosswalk`, `analytics`). The full CCN-to-EIN crosswalk, with `teaching_hospital`, `children_hospital`, `urban` and `bed_size_band` flags per CCN, is at `packages/crosswalk/src/crosswalk/data/cbi.parquet` in the clone; it is not published under `/data/`. Rebuilding the matched table from raw CMS and IRS files is `uv run python scripts/build_gap_dataset.py`; it downloads several gigabytes and is not needed to answer questions.
+The CCN-to-EIN crosswalk, with `teaching_hospital`, `children_hospital`, `urban` and `bed_size_band` flags per CCN, is not published under `/data/`. Read it from GitHub: `https://raw.githubusercontent.com/cbetz/trove/main/packages/crosswalk/src/crosswalk/data/cbi.parquet`. The parsers and the script that builds the matched table are in the same repository; they are not needed to answer questions.

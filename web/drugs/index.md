@@ -117,7 +117,7 @@ The [`fda-analyst`](https://troveproject.com/skills/fda-analyst/) Claude Code sk
 
 ```
 /plugin marketplace add cbetz/trove
-/plugin install trove@trove
+/plugin install trove-healthcare@trove
 ```
 
 Then ask things like:

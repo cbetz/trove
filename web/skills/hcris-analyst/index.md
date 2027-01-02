@@ -8,11 +8,11 @@ Nonprofit hospitals publish a financial-assistance figure on their IRS Form 990 
 
 ## Install
 
-Install the trove plugin (version 1.3.0) from trove's GitHub repository:
+Install the trove-healthcare plugin (version 1.3.1) from trove's GitHub repository:
 
 ```
 /plugin marketplace add cbetz/trove
-/plugin install trove@trove
+/plugin install trove-healthcare@trove
 ```
 
 The skill's source, and instructions for installing it without the plugin, are at [github.com/cbetz/trove/tree/main/skills](https://github.com/cbetz/trove/tree/main/skills).
@@ -139,7 +139,7 @@ The skill reports these as "not reported on this line": The Johns Hopkins Hospit
 
 ## Source and license
 
-MIT-licensed. Skill source: [github.com/cbetz/trove/tree/main/skills/hcris-analyst](https://github.com/cbetz/trove/tree/main/skills/hcris-analyst). Parsers and build scripts: [github.com/cbetz/trove](https://github.com/cbetz/trove). The data is U.S. government work, public domain: CMS HCRIS, IRS Form 990 e-file, and CDC/ATSDR SVI. The CCN-to-EIN crosswalk is from Community Benefit Insight: RTI Press DOI 10.3768/rtipress.2023.op.0080.2302.
+MIT-licensed. Skill source: [github.com/cbetz/trove/tree/main/plugin/skills/hcris-analyst](https://github.com/cbetz/trove/tree/main/plugin/skills/hcris-analyst). Parsers and build scripts: [github.com/cbetz/trove](https://github.com/cbetz/trove). The data is U.S. government work, public domain: CMS HCRIS, IRS Form 990 e-file, and CDC/ATSDR SVI. The CCN-to-EIN crosswalk is from Community Benefit Insight: RTI Press DOI 10.3768/rtipress.2023.op.0080.2302.
 
 Dataset explainers: [What is HCRIS?](https://troveproject.com/docs/hcris/) · [What is IRS Form 990 Schedule H?](https://troveproject.com/docs/schedule-h/)
 

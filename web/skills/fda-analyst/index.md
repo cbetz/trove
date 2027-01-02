@@ -8,11 +8,11 @@ The FDA publishes an *approval package* for each newly approved drug — medical
 
 ## Install
 
-Install the trove plugin (version 1.3.0) from trove's GitHub repository:
+Install the trove-healthcare plugin (version 1.3.1) from trove's GitHub repository:
 
 ```
 /plugin marketplace add cbetz/trove
-/plugin install trove@trove
+/plugin install trove-healthcare@trove
 ```
 
 The skill's source, and instructions for installing it without the plugin, are at [github.com/cbetz/trove/tree/main/skills](https://github.com/cbetz/trove/tree/main/skills).

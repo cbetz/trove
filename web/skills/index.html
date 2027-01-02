@@ -37,7 +37,7 @@
     "sameAs": "https://github.com/cbetz/trove",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Cross-platform (Claude Code)",
-    "softwareVersion": "1.3.0",
+    "softwareVersion": "1.3.1",
     "license": "https://opensource.org/licenses/MIT",
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
     "author": {
@@ -91,7 +91,7 @@
         "name": "How do I install the trove Claude Code skills?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Run /plugin marketplace add cbetz/trove followed by /plugin install trove@trove in Claude Code, then restart Claude Code. Both fda-analyst and hcris-analyst ship in the trove plugin."
+          "text": "Run /plugin marketplace add cbetz/trove followed by /plugin install trove-healthcare@trove in Claude Code, then restart Claude Code. Both fda-analyst and hcris-analyst ship in the trove-healthcare plugin."
         }
       },
       {
@@ -197,16 +197,17 @@
     <h2>Install the trove Claude Code plugin</h2>
     <p>Add trove's GitHub repository as a plugin marketplace, then install the plugin:</p>
 <pre><code>/plugin marketplace add cbetz/trove
-/plugin install trove@trove</code></pre>
-    <p>The current plugin version is 1.3.0; both skills ship in it.</p>
+/plugin install trove-healthcare@trove</code></pre>
+    <p>The current plugin version is 1.3.1; both skills ship in it.</p>
     <p>If you installed trove from Anthropic's community marketplace, switch to this copy. Anthropic has deprecated that marketplace and plans to delete it, and the trove there is version 1.0.1. Run the two commands above, then <code>/plugin uninstall trove@claude-community</code>.</p>
+    <p>The plugin was named <code>trove</code> through version 1.3.0. If you have <code>trove@trove</code>, update the <code>trove</code> marketplace in <code>/plugin</code> and Claude Code moves you to the new name.</p>
     <p>The skills' source, and instructions for installing them without the plugin, are at <a href="https://github.com/cbetz/trove/tree/main/skills">github.com/cbetz/trove/tree/main/skills</a>.</p>
   </section>
 
   <section>
     <h2>The two healthcare data skills</h2>
     <a class="skill-card" href="/skills/fda-analyst/">
-      <span class="skill-tag">plugin 1.3.0 · 332 FDA approvals indexed (296 CDER + 36 CBER)</span>
+      <span class="skill-tag">plugin 1.3.1 · 332 FDA approvals indexed (296 CDER + 36 CBER)</span>
       <p class="skill-name">fda-analyst</p>
       <p class="skill-desc">Answer questions about FDA novel drug approvals (2021–2026) — the basis for approval, the trials, the endpoints, the regulatory pathway, adverse events the FDA flagged in the medical review. The skill fetches the actual approval-package PDFs at query time rather than relying on training data.</p>
       <ul class="skill-examples">
@@ -216,7 +217,7 @@
       </ul>
     </a>
     <a class="skill-card" href="/skills/hcris-analyst/">
-      <span class="skill-tag">plugin 1.3.0 · 2,099 hospital systems · tax year 2022</span>
+      <span class="skill-tag">plugin 1.3.1 · 2,099 hospital systems · tax year 2022</span>
       <p class="skill-name">hcris-analyst</p>
       <p class="skill-desc">Look up what a U.S. nonprofit hospital reports on IRS Form 990 Schedule H line 7a and on CMS cost report Worksheet S-10 line 23, side by side for the same fiscal period, with the components from each filing that show what is in the difference. Also answers questions about cost-report figures such as beds, revenue, expenses and uncompensated care.</p>
       <ul class="skill-examples">

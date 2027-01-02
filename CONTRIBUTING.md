@@ -91,7 +91,7 @@ worksheet per PR. The rules, as settled in
 - **Regenerate the skill reference and the export.** Run
   `uv run python scripts/build_skill_references.py` and
   `uv run python scripts/build_hcris_dictionary.py`, and commit
-  `skills/hcris-analyst/references/dictionary.md` and
+  `plugin/skills/hcris-analyst/references/dictionary.md` and
   `web/data/hcris_dictionary_2552-10.json` with the YAML change.
 
 ## Security

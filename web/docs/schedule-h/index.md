@@ -87,7 +87,7 @@ The [hospitals page](https://troveproject.com/hospitals/) shows line 7a next to 
 - **Part I line 7, rows 7a to 7k:** for each row, column (e) under the row's name (for example `financial_assistance_at_cost`, `unreimbursed_medicaid`, `total_community_benefit`), column (c) with the suffix `_gross`, and column (d) with the suffix `_offset_revenue`.
 - **Other:** `total_community_benefit_pct` (line 7k column (f), as a fraction), `bad_debt_expense` (Part III), `hospital_facility_count` (Part V).
 
-A blank cell on the return is missing in the file; a reported 0 is 0. The full field list is in the [Schedule H field reference on GitHub](https://github.com/cbetz/trove/blob/main/skills/hcris-analyst/references/schedule_h.md).
+A blank cell on the return is missing in the file; a reported 0 is 0. The full field list is in the [Schedule H field reference on GitHub](https://github.com/cbetz/trove/blob/main/plugin/skills/hcris-analyst/references/schedule_h.md).
 
 ## Citations
 
